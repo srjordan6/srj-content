@@ -1,6 +1,1779 @@
 {
-  "generated": "2026-11-29T03:49:52Z",
+  "generated": "2026-11-30T00:37:59Z",
   "items": [
+    {
+      "kind": "paper",
+      "name": "Future Faculty Development in the Age of AI: Reconfiguring Roles, Innovating Practices, and Building Ecosystems",
+      "vendor": "Peking University",
+      "url": "https://doi.org/10.1007/s44366-027-0121-7",
+      "summary": null,
+      "source": "openalex",
+      "discovered_at": "2026-11-29T18:23:32.748221-06:00"
+    },
+    {
+      "kind": "paper",
+      "name": "A 3D foundation model unifying CT interpretation and segmentation",
+      "vendor": "Alibaba",
+      "url": "https://doi.org/10.48550/arxiv.2611.06471",
+      "summary": null,
+      "source": "openalex",
+      "discovered_at": "2026-11-29T18:23:32.742091-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "vendor": null,
+      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:40.895603-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "vendor": null,
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:40.634736-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "vendor": null,
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:40.600899-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump's Contradictory AI Policies Roil Industry",
+      "vendor": null,
+      "url": "https://www.chosun.com/english/industry-en/2026/11/30/U6WWFG75ARB7DHXAUYDZZ7GN4I/",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:40.043497-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes",
+      "vendor": null,
+      "url": "https://www.benzinga.com/news/contracts/26/11/63690482/raytheon-taps-anduril-for-nuclear-missile-work-as-ai-era-startups-challenge-defense-primes",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:39.837761-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "How AI lends a helping hand in many ways",
+      "vendor": null,
+      "url": "https://www.yahoo.com/news/videos/ai-lends-helping-hand-many-210511080.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:39.661615-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "India’s Scaler used AI agents to make about 650,000 call attempts in three months",
+      "vendor": null,
+      "url": "https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:39.331531-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "vendor": null,
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:39.145013-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "ITU finds digital skills a priority alongside AI",
+      "vendor": null,
+      "url": "https://dig.watch/updates/itu-finds-digital-skills-a-key-national-priority",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:38.97059-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter",
+      "vendor": null,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-driven-hedge-fund-spends-170356099.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:38.773677-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Foundry and Snowflake budget controls leave parts of AI-agent spending outside their reach",
+      "vendor": null,
+      "url": "https://superpowerdaily.com/posts/foundry-and-snowflake-budget-controls-leave-parts-of-ai-agent-spending-outside-their-reach",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:37.587594-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Peter Gabriel on his full moon albums, the future of AI and the end of Genesis",
+      "vendor": null,
+      "url": "https://japantoday.com/category/entertainment/peter-gabriel-on-his-full-moon-albums-the-future-of-ai-and-the-end-of-genesis",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:37.084555-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "SA's Saigen lands follow-on from Alphawave to build multilingual AI agents",
+      "vendor": null,
+      "url": "https://app.dealroom.co/news/note/sa-s-saigen-lands-follow-on-from-alphawave-to-build-multilingual-ai-agents",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:36.895924-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Has the AI cybersecurity crisis come for gambling?",
+      "vendor": null,
+      "url": "https://cdcgaming.com/brief/has-the-ai-cybersecurity-crisis-come-for-gambling/",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:36.718638-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "FlowCall AI Review An Honest Look at Features and Results.png",
+      "vendor": null,
+      "url": "https://www.thearabtribune.com/flowcall-ai-review-an-honest-look-at-features-and-results-png/image_bae93018-7d99-40e2-adfb-433e204847bf.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:36.188633-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
+      "vendor": null,
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc5-Released",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:36.019588-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+      "vendor": null,
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:35.843465-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "United Airlines CEO Has Message For Travelers Who Oppose AI",
+      "vendor": null,
+      "url": "https://travel.yahoo.com/news/articles/united-airlines-ceo-message-travelers-203320887.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:35.6453-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "A 27-billion-parameter AI model runs faster on some PCs without a graphics card",
+      "vendor": null,
+      "url": "https://cryptoslate.com/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card/",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:35.471417-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI-driven private schools grow nationwide, provide new learning path",
+      "vendor": null,
+      "url": "https://www.yahoo.com/news/us/articles/ai-driven-private-schools-grow-202952407.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:35.114423-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "What Would World-Leading AI Leadership Look Like In 2027",
+      "vendor": null,
+      "url": "https://www.yahoo.com/news/world/articles/world-leading-ai-leadership-look-233550675.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:34.941804-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Using Muse, ChatGPT's dots or Grok Bot on Cyber Monday? How to let an AI agent shop without getting burned",
+      "vendor": null,
+      "url": "https://www.yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:34.763571-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "'Fox News Sunday’ panel debates AI decision-making",
+      "vendor": null,
+      "url": "https://www.foxnews.com/video/6409017284112",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:34.571329-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Ericsson, LG Uplus Validate AI RAN Technologies to Advance Network Automation \u0026 Resilience",
+      "vendor": null,
+      "url": "https://www.thefastmode.com/technology-solutions/51608-ericsson-lg-uplus-validate-ai-ran-technologies-to-advance-network-automation-resilience",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:34.388343-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Cyber Monday GPU Deals Arrive as AI Demand Keeps Graphics Card Prices Near Record Highs",
+      "vendor": null,
+      "url": "https://finance.biggo.com/news/5e33f6b6-4506-43dc-9f80-23c9b9407bd9",
+      "summary": null,
+      "source": "news-benchmark",
+      "discovered_at": "2026-11-29T17:57:34.041343-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "ChatGPT Life Advice: 15% of Chats, Relationship Risk - explainx.ai",
+      "vendor": "explainx.ai",
+      "url": "https://explainx.ai/blog/openai-chatgpt-life-advice-15-percent-relationship-emotions-nyt-november-2026",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:37.925656-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Letitia James forms AI safety unit with six New York laws to enforce - PPC Land",
+      "vendor": "ppc.land",
+      "url": "https://ppc.land/letitia-james-forms-ai-safety-unit-with-six-new-york-laws-to-enforce/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:37.01873-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "OpenAI countersues Apple over trade secrets as AI race heats up - Al Jazeera",
+      "vendor": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:36.111317-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Dell's AI infrastructure surge reshapes its earnings mix - digitimes",
+      "vendor": "DigiTimes (compute)",
+      "url": "https://www.digitimes.com/news/a20261125VL201/dell-infrastructure-revenue-growth-demand.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:34.589554-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Chey to Chair Board of SK hynix’s $10 Billion U.S. AI Investment Arm - Businesskorea",
+      "vendor": "BusinessKorea (compute)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=280565",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:33.34818-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "U.S. Restrictions Against China Flood Market with Nvidia B300 Chips - Businesskorea",
+      "vendor": "BusinessKorea (compute)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282408",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:32.459458-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Chinese-Controlled Firms Used as Conduits for Nvidia’s Advanced AI Chips - Businesskorea",
+      "vendor": "BusinessKorea (compute)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282372",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:31.564875-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Panmnesia Joins AI Infrastructure Panel at 'K-AI Alliance Seoul Meetup 2026' - Businesskorea",
+      "vendor": "BusinessKorea (compute)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282415",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:30.671382-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Panmnesia Proposes Memory-Centric AI Data Center Architecture - THE ELEC, Korea Electronics Industry Media",
+      "vendor": "TheElec (compute)",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=15990",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:28.633321-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nvidia Blackwell Chips Used as Loan Collateral in China - Seoul Economic Daily",
+      "vendor": "Seoul Economic Daily (compute)",
+      "url": "https://en.sedaily.com/world/2026/11/30/nvidia-blackwell-chips-used-as-loan-collateral-in-china",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:27.395958-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China's AI Glasses Stumble as Return Rates Near 70% - Seoul Economic Daily",
+      "vendor": "Seoul Economic Daily (compute)",
+      "url": "https://en.sedaily.com/world/2026/11/29/chinas-ai-glasses-stumble-as-return-rates-near-70-percent",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:26.509036-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Next Securities Bets on Cloud Ledger and AI to Reshape Retail Brokerage - Seoul Economic Daily",
+      "vendor": "Seoul Economic Daily (compute)",
+      "url": "https://en.sedaily.com/market/2026/11/29/next-securities-bets-on-cloud-ledger-and-ai-to-reshape",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:25.597169-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "SK Aims to Grow K-AI Alliance to 100 Firms Worth $68 Billion - Seoul Economic Daily",
+      "vendor": "Seoul Economic Daily (compute)",
+      "url": "https://en.sedaily.com/business/2026/11/29/sk-aims-to-grow-k-ai-alliance-to-100-firms-worth-68-billion",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:24.716759-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "When AI Glasses Walk Into a Public Bathhouse - Seoul Economic Daily",
+      "vendor": "Seoul Economic Daily (compute)",
+      "url": "https://en.sedaily.com/opinion/2026/11/29/when-ai-glasses-walk-into-a-public-bathhouse",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:23.821285-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Why ACM Research Stock Is In Focus As Advanced Packaging Orders Surge - Simply Wall St",
+      "vendor": "AI compute supply chain (compute)",
+      "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-acmr/acm-research/news/why-acm-research-stock-is-in-focus-as-advanced-packaging-ord",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:22.65-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "U.S. Export Controls Weaken South Korean Semiconductor Fundamentals - 조선일보",
+      "vendor": "AI compute supply chain (compute)",
+      "url": "https://www.chosun.com/english/market-money-en/2026/11/30/JO2M2563OFCHFHPKIRRN5BMXO4/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:20.862983-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "HBM Holdings (SEHK:2142) Jumped, What Is Behind The Move? - Yahoo Finance",
+      "vendor": "AI compute supply chain (compute)",
+      "url": "https://finance.yahoo.com/healthcare/articles/hbm-holdings-sehk-2142-jumped-031502086.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:19.961796-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Building an AI-First Culture (Without AI Slop) - CPA Practice Advisor",
+      "vendor": "CPA Practice Advisor (accounting)",
+      "url": "https://www.cpapracticeadvisor.com/2026/08/07/building-an-ai-first-culture-without-ai-slop/188159/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:17.529927-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Technology News | Latest Tech, AI, Startup \u0026 Developer Updates - TechGig",
+      "vendor": "techgig.com",
+      "url": "https://techgig.com/news",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:08.300248-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer - Analytics India Magazine",
+      "vendor": "analyticsindiamag.com",
+      "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:05.886166-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "The rise of AI Control Tower - The next enterprise platform category - ET CIO",
+      "vendor": "cio.economictimes.indiatimes.com",
+      "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/unlocking-the-future-the-emergence-of-ai-control-towers-as-essential-enterprise-platforms/132731699",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:04.580885-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Beyond the AI Hype: Four Predictions for Small Business in 2027 - TechDay US",
+      "vendor": "techday.com",
+      "url": "https://techday.com/story/beyond-the-ai-hype-four-predictions-for-small-business-in-2027",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:03.396398-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Beyond the AI hype: Making AI work in healthcare - IT Brief Australia",
+      "vendor": "itbrief.com.au",
+      "url": "https://itbrief.com.au/story/beyond-the-ai-hype-making-ai-work-in-healthcare",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:02.480027-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "In the age of AI, your biggest competitive advantage might be the customers you already have - IT Brief Australia",
+      "vendor": "itbrief.com.au",
+      "url": "https://itbrief.com.au/story/in-the-age-of-ai-your-biggest-competitive-advantage-might-be-the-customers-you-already-have",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:01.575042-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Australia's AI boom is creating new career opportunities, but women risk missing out - IT Brief Australia",
+      "vendor": "itbrief.com.au",
+      "url": "https://itbrief.com.au/story/australia-s-ai-boom-is-creating-new-career-opportunities-but-women-risk-missing-out",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:49:00.670693-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Is Australia measuring the wrong things when it comes to AI success? - IT Brief Australia",
+      "vendor": "itbrief.com.au",
+      "url": "https://itbrief.com.au/story/is-australia-measuring-the-wrong-things-when-it-comes-to-ai-success",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:59.77377-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "I thought maths was my superpower. Then AI changed everything - IT Brief Australia",
+      "vendor": "itbrief.com.au",
+      "url": "https://itbrief.com.au/story/i-thought-maths-was-my-superpower-then-ai-changed-everything",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:58.864569-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Agentic AI Architecture \u003e Podcasts \u003e Page #1 - infoq.com",
+      "vendor": "infoq.com",
+      "url": "https://www.infoq.com/agentic-ai-architecture/podcasts/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:54.404542-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Atlassian Makes AI Coding Agent Generally Available - DevOps.com",
+      "vendor": "devops.com",
+      "url": "https://devops.com/atlassian-makes-ai-coding-agent-generally-available",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:53.096825-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Leapwork Adds Agentic AI Capabilities to Deterministic Test Automation Platform - DevOps.com",
+      "vendor": "devops.com",
+      "url": "https://devops.com/leapwork-adds-agentic-ai-capabilities-to-deterministic-test-automation-platform",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:52.208168-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Google ADK Opens the Door to AI Agents That Work Inside Your DevOps Toolchain - DevOps.com",
+      "vendor": "devops.com",
+      "url": "https://devops.com/google-adk-opens-the-door-to-ai-agents-that-work-inside-your-devops-toolchain",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:51.307922-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI startup Nscale came out of nowhere and is blowing away Nvidia CEO Jensen Huang - CNBC",
+      "vendor": "cnbc.com",
+      "url": "https://www.cnbc.com/2025/09/17/ai-startup-nscale-from-uk-is-blowing-away-nvidia-ceo-jensen-huang.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:49.451963-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nokia and Nscale partner to accelerate AI infrastructure build-out - Nokia",
+      "vendor": "nokia.com",
+      "url": "https://www.nokia.com/newsroom/nokia-and-nscale-partner-to-accelerate-ai-infrastructure-build-out/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:48.551976-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Inside Fleet Operations: Automating the GPU lifecycle - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/fleet-operations",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:47.647795-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "BT to work with Nscale to accelerate UK sovereign AI capability, powered by NVIDIA - BT Group Newsroom",
+      "vendor": "newsroom.bt.com",
+      "url": "https://newsroom.bt.com/bt-to-work-with-nscale-to-accelerate-uk-sovereign-ai-capability-powered-by-nvidia/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:46.755253-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI roaming: Extending the AI grid - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/ai-roaming",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:45.866227-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nscale and Nordkraft Enter Strategic Partnership to Support Data Center Operations in Narvik | Nscale - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/press-releases/nordscale",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:44.972154-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "British AI datacentre firm Nscale raises $2bn as Sheryl Sandberg and Nick Clegg join board - The Guardian",
+      "vendor": "theguardian.com",
+      "url": "https://www.theguardian.com/business/2026/mar/09/ai-nscale-raises-2bn-sheryl-sandberg-nick-clegg-board-value",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:44.094213-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nokia and Nscale partner to accelerate AI infrastructure build-out - Nokia",
+      "vendor": "nokia.com",
+      "url": "https://www.nokia.com/customer-success/nokia-and-nscale-partner-to-accelerate-ai-infrastructure-build-out/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:43.198648-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Latham Advises on Nscale’s US$1.4 Billion GPU Financing - Latham \u0026 Watkins LLP",
+      "vendor": "lw.com",
+      "url": "https://www.lw.com/en/news/2026/02/latham-advises-on-nscale-gpu-financing",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:42.287394-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Microsoft Pulls out of Nscale U.K. Data-Center Deal Over Power-Supply Issues - WSJ",
+      "vendor": "wsj.com",
+      "url": "https://www.wsj.com/tech/microsoft-pulls-out-of-nscale-u-k-data-center-deal-over-power-supply-issues-f804c434",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:41.397696-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "E2E Networks Bags ₹136 Crore GPU Cloud Order From AI Model Maker - Elets CIO",
+      "vendor": "cio.eletsonline.com",
+      "url": "https://cio.eletsonline.com/artificial-intelligence/e2e-networks-gpu-cloud-order/77217/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:40.118587-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "IBM and Yotta announce general availability of sovereign agentic AI platform for Indian organisations - Express Computer",
+      "vendor": "expresscomputer.in",
+      "url": "https://www.expresscomputer.in/news/ibm-and-yotta-announce-general-availability-of-sovereign-agentic-ai-platform-for-indian-organisations/139301/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:38.974599-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "DeepSeek V4 Pro vs GPT-5.6 Sol: Pricing, Benchmarks \u0026 Specs - Together AI",
+      "vendor": "together.ai",
+      "url": "https://www.together.ai/compare/deepseek-v4-pro-vs-gpt-5-6-sol",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:36.937621-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Palantir and Nebius Partner to Deliver a Complete Sovereign AI Stack to Palantir Customers - The National Law Review",
+      "vendor": "natlawreview.com",
+      "url": "https://natlawreview.com/press-releases/palantir-and-nebius-partner-deliver-complete-sovereign-ai-stack-palantir",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:35.692968-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI startup Crusoe valued at $30 billion after new funding, Bloomberg News reports - Reuters",
+      "vendor": "reuters.com",
+      "url": "https://www.reuters.com/technology/crusoe-signs-13-billion-ai-cloud-deal-with-jane-street-bloomberg-news-reports-2026-09-03/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:34.444432-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Making the case for AI: What your board and CFO need to know - NTT Data",
+      "vendor": "nttdata.com",
+      "url": "https://www.nttdata.com/en-au/insights/blog/making-the-case-for-ai-what-your-board-and-cfo-need-to-know",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:24.885269-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "2026 Global AI Report: A Playbook for Private and Sovereign AI - NTT Data",
+      "vendor": "nttdata.com",
+      "url": "https://www.nttdata.com/en-ca/2026-global-ai-report-a-playbook-for-private-and-sovereign-ai",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:23.991683-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "NTT DATA named Palo Alto Networks 2026 North America Frontier AI Partner of the Year - NTT Data",
+      "vendor": "nttdata.com",
+      "url": "https://www.nttdata.com/en-lu/news/2026/ntt-data-named-palo-alto-networks-2026-north-america-frontier-ai-partner-of-the-year",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:23.101976-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "NTT DATA Cuts Data Center Carbon Emissions 34% While Scaling for the AI Economy - NTT Data",
+      "vendor": "nttdata.com",
+      "url": "https://www.nttdata.com/zh-tw/news/2026/ntt-data-cuts-data-center-carbon-emissions",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:22.224831-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "NTT DATA deploys AI-powered platform to elevate global infrastructure operations - NTT Data",
+      "vendor": "nttdata.com",
+      "url": "https://www.nttdata.com/en-my/news/2026/ntt-data-deploys-ai-powered-platform-to-elevate",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:21.328895-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "NTT Data: Derry AI centre to create 200 new jobs - BBC",
+      "vendor": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gnekn7kwpo",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:20.424653-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Banks set for AI expansion in 12 months, NTT Data - NewsBytes",
+      "vendor": "newsbytesapp.com",
+      "url": "https://www.newsbytesapp.com/news/business/banks-set-for-ai-expansion-in-12-months-ntt-data/tldr",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:19.539324-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Who is Paul Atkins? The SEC chair Trump says will make 'super intelligence' mandatory - Nacionale",
+      "vendor": "nacionale.com",
+      "url": "https://www.nacionale.com/en/articles/who-is-paul-atkins-sec-chairman-trump-super-intelligence-mandatory",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:15.175922-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump sparks free speech concerns with latest ‘super intelligence’ push - Indy100",
+      "vendor": "indy100.com",
+      "url": "https://www.indy100.com/politics/trump/trump-super-intelligence-ai-fox-news",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:14.281417-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says SEC’s Atkins will make use of the term ‘SI’ mandatory - The Hill",
+      "vendor": "thehill.com",
+      "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:13.376281-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Says SEC May Require Companies to Use 'Super Intelligence' Instead of AI - Dawan Africa",
+      "vendor": "dawan.africa",
+      "url": "https://www.dawan.africa/news/trump-says-sec-may-require-companies-to-use-super-intelligence-instead-of-ai",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:12.494713-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’ - Newsweek",
+      "vendor": "newsweek.com",
+      "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:11.617449-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Why does Trump want AI called 'super intelligence'? The push behind his attack on Fox - Nacionale",
+      "vendor": "nacionale.com",
+      "url": "https://www.nacionale.com/en/articles/why-does-trump-want-ai-called-super-intelligence-instead-of-artificial-intelligence",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:10.732339-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Can the SEC make companies say 'super intelligence' instead of AI? Not yet, and it would face hurdles - Nacionale",
+      "vendor": "nacionale.com",
+      "url": "https://www.nacionale.com/en/articles/can-sec-make-companies-say-super-intelligence-instead-of-ai-trump-order-what-it-covers",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:09.826129-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions - TV Insider",
+      "vendor": "tvinsider.com",
+      "url": "https://www.tvinsider.com/1306124/donald-trump-shannon-bream-artificial-intelligence-fox-news/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:08.931922-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "‘Flirting with a freedom of speech VIOLATION’: Journalist on Trump’s ‘super intelligence’ mandate - Yahoo",
+      "vendor": "yahoo.com",
+      "url": "https://www.yahoo.com/news/videos/flirting-freedom-speech-violation-journalist-130018098.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:08.041646-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "‘Flirting with a freedom of speech VIOLATION’: Journalist on Trump’s ‘super intelligence’ mandate - MS NOW",
+      "vendor": "ms.now",
+      "url": "https://www.ms.now/the-weekend/watch/flirting-with-a-freedom-of-speech-violation-journalist-on-trump-s-super-intelligence-mandate-2522333251537",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:07.143323-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Why is Trump attacking Shannon Bream? She said 'artificial intelligence' instead of 'super intelligence' - Nacionale",
+      "vendor": "nacionale.com",
+      "url": "https://www.nacionale.com/en/articles/why-is-trump-attacking-shannon-bream-super-intelligence-si-not-ai-sec-mandatory",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:05.35925-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI - Benzinga",
+      "vendor": "benzinga.com",
+      "url": "https://www.benzinga.com/news/politics/26/11/63689796/trump-says-secs-paul-atkins-will-make-super-intelligence-mandatory-replacing-ai",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:04.452689-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Says SEC Will Require Companies To Call AI “Super Intelligence” - The Wealth Advisor",
+      "vendor": "thewealthadvisor.com",
+      "url": "https://www.thewealthadvisor.com/article/trump-says-sec-will-require-companies-call-ai-super-intelligence",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:03.56534-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ - The Washington Post",
+      "vendor": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:01.792447-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says US market regulator will require 'super intelligence' label for AI - Anadolu Ajansı",
+      "vendor": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/americas/trump-says-us-market-regulator-will-require-super-intelligence-label-for-ai/4142204",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:48:00.900629-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Move from Idea to Impact Faster with Shared AI Compute - TensorWave",
+      "vendor": "tensorwave.com",
+      "url": "https://tensorwave.com/blog/move-from-idea-to-impact-faster-with-shared-ai-compute",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:57.082373-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "How AI Workloads Are Shaping the Next Data Center Buildout - TensorWave",
+      "vendor": "tensorwave.com",
+      "url": "https://tensorwave.com/blog/how-ai-workloads-are-shaping-the-next-data-center-buildout",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:56.182748-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "The importance of sovereign cloud in an AI era - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/the-importance-of-sovereign-cloud-in-an-ai-era",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:54.957929-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Has OpenAI API Compatibility become the gold standard? - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/has-openai-api-compatibility-become-the-gold-standard",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:54.069889-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nscale at Gartner IOCS | Vegas, USA - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/events/gartner-iocs-na-2026",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:53.181014-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Why Open Source Matters - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/why-open-source-matters",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:52.296662-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Data sovereignty vs. data residency: What’s the difference? - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/data-sovereignty-vs-data-residency-whats-the-difference",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:51.393927-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Building tomorrow’s AI data centres, today - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/building-tomorrows-ai-data-centres-today",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:50.503215-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Why AI performance is a full-stack question - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/why-ai-performance-is-a-full-stack-question",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:49.616101-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Visit Nscale at SuperComputing 2024 in Atlanta - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/visit-nscale-at-supercomputing-2024-in-atlanta",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:48.711701-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Integrating Nscale Inference API with Cursor IDE - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/integrating-nscale-inference-api-with-cursor-ide",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:47.820517-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nscale makes the Top500 List - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/nscale-makes-the-top500-list",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:46.949514-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Monarch Compute Campus - Nscale",
+      "vendor": "community.nscale.com",
+      "url": "https://www.community.nscale.com/monarch-compute-campus",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:46.055609-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Contact - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/contact",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:45.134107-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI hyperscaler Nscale launches Serverless Inference Platform - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/press-releases/ai-hyperscaler-nscale-launches-serverless-inference-platform",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:44.243584-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Delivering agile AI infrastructure with precision - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/agile-ai-infrastructure",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:43.348132-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Security by default - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/security",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:42.452013-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "File storage - Nscale",
+      "vendor": "docs.nscale.com",
+      "url": "https://docs.nscale.com/docs/cli/file-storage",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:41.57722-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Meet with us at the event - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://nscale.com/events/mwc27",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:40.655438-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Managed Kubernetes for AI workloads on GPUs with Nscale Kubernetes Service - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/managed-kubernetes",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:39.736869-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nscale brings up its first NVIDIA Vera Rubin NVL72 | Nscale - Nscale",
+      "vendor": "nscale.com",
+      "url": "https://www.nscale.com/blog/nscale-brings-up-its-first-nvidia-vera-rubin-nvl72",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:38.851382-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group N.V. announces date of third quarter 2025 results and conference call - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-date-of-third-quarter-2025-results-and-conference-call",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:37.317968-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group N.V. announces date of second quarter 2025 results and conference call - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-date-of-second-quarter-2025-results-and-conference-call",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:36.420087-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Avride and Uber announce autonomous delivery and mobility partnership - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/avride-and-uber-announce-autonomous-delivery-and-mobility-partnership",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:35.525816-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius AI Studio introduces one of the most cost-effective suites for text-to-image generation with leading open-source AI models - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-ai-studio-introduces-one-of-the-most-cost-effective-suite-for-text-to-image-generation-with-leading-open-source-ai-models",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:34.64385-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius announces oversubscribed strategic equity financing of USD 700 million to accelerate roll-out of full-stack AI infrastructure - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-announces-oversubscribed-strategic-equity-financing-of-usd-700-million-to-accelerate-roll-out-of-full-stack-ai-infrastructure",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:33.742227-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius gives VC-backed growth-stage companies a fast track to enterprise adoption in collaboration with NVIDIA - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-gives-vc-backed-growth-stage-companies-a-fast-track-to-enterprise-adoption-in-collaboration-with-nvidia",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:32.843935-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius to Offer NVIDIA Blackwell Ultra-Powered Instances - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-to-offer-nvidia-blackwell-ultra-powered-instances",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:31.941441-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius AI Cloud arrives in UK with one of the country’s first advanced NVIDIA AI infrastructure deployments - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-ai-cloud-arrives-in-uk-with-one-of-the-country-s-first-advanced-nvidia-ai-infrastructure-deployments",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:31.036864-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group N.V. announces results of its Annual General Meeting - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-results-of-its-annual-general-meeting-2026",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:30.140448-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group announces proposed public offering of Class A ordinary shares - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-announces-proposed-public-offering-of-class-a-ordinary-shares",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:29.252084-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group announces date of first quarter 2026 results and conference call - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-first-quarter-2026-results-and-conference-call",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:28.360092-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius launches new AI-native NVIDIA cloud platform built from the ground up to accelerate AI innovation - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-launches-new-ai-native-nvidia-cloud-platform-built-from-the-ground-up-to-accelerate-ai-innovation",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:27.460444-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius to present at BofA Global Technology conference - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-to-present-at-bof-a-global-technology-conference",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:26.553786-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group confirms schedule for resumption of trading on Nasdaq and provides further company background information - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-confirms-schedule-for-resumption-of-trading-on-nasdaq",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:25.666837-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nebius Group N.V. announces date of fourth quarter and full year 2024 results conference call - Nebius",
+      "vendor": "nebius.com",
+      "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-date-of-fourth-quarter-and-full-year-2024-results-conference-call",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:24.77468-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Putin receives detailed information about AI development in Russia, world at Sberbank HQ - Peskov - Interfax",
+      "vendor": "interfax.com",
+      "url": "https://interfax.com/newsroom/top-stories/114901/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:23.455367-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "“No”: The Magic Word in a Viral Chinese AI Remake of Snow White - Sixth Tone",
+      "vendor": "sixthtone.com",
+      "url": "https://www.sixthtone.com/news/1017433",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:22.365169-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China launches AI media training in Kenya to boost digital cooperation - Global Times",
+      "vendor": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202611/1375015.shtml",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:20.202263-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "S.Korea's AI cheating scandal exposes governance gaps; institutional preparedness and policy stability crucial: expert - Global Times",
+      "vendor": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202611/1374804.shtml",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:19.312925-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China’s ‘star compute’ project completes AI model training tests in orbit - Global Times",
+      "vendor": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202611/1375064.shtml",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:18.433101-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China-Africa AI media training program opens in Senegal - Global Times",
+      "vendor": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202611/1375217.shtml",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:17.542304-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Chinese AI mkt to surpass $200 billion by year 2029 - China Daily",
+      "vendor": "chinadaily.com.cn",
+      "url": "https://www.chinadaily.com.cn/a/202603/23/WS69c094fba310d6866eb3f3a9.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:16.372648-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China leads push for global generative AI governance standards - China Daily Global Edition",
+      "vendor": "global.chinadaily.com.cn",
+      "url": "https://global.chinadaily.com.cn/a/202611/24/WS6b056cfae4b03ebf8519e6c5.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:15.478294-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China leads development of 78 international standards on AI - China Daily",
+      "vendor": "chinadaily.com.cn",
+      "url": "https://www.chinadaily.com.cn/a/202611/25/WS6b0639f2e4b03ebf8519e84f.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:14.590268-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China spearheading standards for generative AI - China Daily",
+      "vendor": "chinadaily.com.cn",
+      "url": "https://www.chinadaily.com.cn/a/202611/26/WS6b0784f7e4b03ebf8519eb35.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:13.699679-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Chinese silk to make global mark again in the AI era - China Daily",
+      "vendor": "chinadaily.com.cn",
+      "url": "https://www.chinadaily.com.cn/a/202611/29/WS6b0beec1e4b03ebf8519f3d1.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:12.797396-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Russian media professionals explore new cooperation frontiers with China in AI era - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261126/de000241647f4333915d3bfe2670ee47/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:11.597024-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China-Africa AI media training program opens in Senegal - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261128/2f4471ec08774835882a1e334801da02/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:10.693173-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China-Russia Media Forum in Moscow eyes media transformation in AI era - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261125/d59f867d2fbb450fb078e68267d04fc1/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:09.797153-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI agents clock in at Chinese farms, factories, firms - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261128/2b1fa1145f424792a5639d60a6d32607/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:08.900588-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "China Focus: AI-made micro-dramas boom in China as industry turns to quality - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261129/41001762aad244689515158beaa65764/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:08.00438-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Interview: Acclaimed mathematician stresses human understanding of math in AI era - Xinhua",
+      "vendor": "english.news.cn",
+      "url": "https://english.news.cn/20261128/cb80821999f846e8ad4d0b2b2c5b8493/c.html",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:07.113851-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI agents not something to be ‘let loose’ on customers’ life savings: UOB CFO - The Business Times",
+      "vendor": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/ai-agents-not-something-be-let-loose-customers-life-savings-uob-cfo",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:05.307617-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nasdaq-100 slides into correction as AI doubts and inflation collide - The Business Times",
+      "vendor": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nasdaq-100-slides-correction-ai-doubts-and-inflation-collide",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:04.405758-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured - CNA",
+      "vendor": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/business/retailers-face-rising-ai-cyberattack-threat-ahead-black-friday-many-uninsured-6581361",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:02.72489-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Anthropic IPO puts AI boom to the test - CNA",
+      "vendor": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/business/anthropic-ipo-stock-listing-risks-wall-street-artificial-intelligence-6558076",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:01.837288-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Hong Kong graduate job vacancies drop 60% as AI sweeps labour market, minister says - Hong Kong Free Press HKFP",
+      "vendor": "hongkongfp.com",
+      "url": "https://hongkongfp.com/2026/05/13/hong-kong-graduate-job-vacancies-drop-60-as-ai-sweeps-labour-market-minister-says/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:47:00.190237-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "New Hong Kong M+ art museum will not show Ai Weiwei’s Tiananmen photo – official - Hong Kong Free Press HKFP",
+      "vendor": "hongkongfp.com",
+      "url": "https://hongkongfp.com/2021/03/29/new-hong-kong-m-art-museum-will-not-show-ai-weiweis-tiananmen-photo-official/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:59.283637-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Exclusive: Hongkongers are on the right side of history, says artist Ai Weiwei - 'I am very proud of them' - Hong Kong Free Press HKFP",
+      "vendor": "hongkongfp.com",
+      "url": "https://hongkongfp.com/2021/09/18/exclusive-hongkongers-on-the-right-side-of-history-says-artist-ai-weiwei-i-am-proud-very-proud-of-them/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:58.399998-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "HKU student who allegedly made AI-generated indecent images, inc. of classmates, gets warning letter - Hong Kong Free Press HKFP",
+      "vendor": "hongkongfp.com",
+      "url": "https://hongkongfp.com/2025/07/14/hku-student-who-allegedly-made-700-ai-generated-indecent-images-inc-of-classmates-gets-warning-letter/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:57.510755-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "ProCogia Recognized Amongst the Top AI Innovators in Canada’s Landmark $1 Billion Initiative - Shelby Star",
+      "vendor": "shelbystar.com",
+      "url": "https://www.shelbystar.com/press-release/story/152033/procogia-recognized-amongst-the-top-ai-innovators-in-canadas-landmark-1-billion-initiative/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:53.235448-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "KAIST’s lip-reading AI lowers errors by decoding clearer words first - Superpower Daily",
+      "vendor": "superpowerdaily.com",
+      "url": "https://superpowerdaily.com/posts/kaist-s-lip-reading-ai-lowers-errors-by-decoding-clearer-words-first",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:51.628999-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Anthropic Poised to Become the World’s Most Profitable Company: 25-Year-Old AI Stock Guru’s 167-Page Top-Secret Letter Goes Viral - eu.36kr.com",
+      "vendor": "eu.36kr.com",
+      "url": "https://eu.36kr.com/en/p/4090203030649479",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:49.764164-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Fed Up With AI-Generated Junk Content? Multiple Overseas Social Platforms Let Users Block AI Spam Now - eu.36kr.com",
+      "vendor": "eu.36kr.com",
+      "url": "https://eu.36kr.com/en/p/4089344380655237",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:48.869406-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Company A Denies \"AI Poisoning Research\" Claims: Claude Is Prone to Making Mistakes - eu.36kr.com",
+      "vendor": "eu.36kr.com",
+      "url": "https://eu.36kr.com/en/p/4090268849682819",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:47.96775-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI Can Generate Everything: Why Do We Still Need to Create by Ourselves? - 36Kr",
+      "vendor": "eu.36kr.com",
+      "url": "https://eu.36kr.com/en/p/4055245442897033",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:47.08599-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "South Korea AI Ecosystem 2026: HyperCLOVA, Sovereign Compute, and the Third Asian AI Stack - explainx.ai",
+      "vendor": "explainx.ai",
+      "url": "https://explainx.ai/blog/south-korea-ai-ecosystem-sovereign-hyperclova-2026",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:45.920843-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Partner Content: Agentic AI and Enterprise Transformation - Computing UK",
+      "vendor": "computing.co.uk",
+      "url": "https://www.computing.co.uk/sponsored/2026/partner-content-agentic-ai-and-enterprise-transformation-copy?itc=refresh",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:41.375044-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Chinese Ai Squeezed As Nvidia Halts Southeast Asian Shipments Asian Tech Roundup - Computing UK",
+      "vendor": "computing.co.uk",
+      "url": "https://www.computing.co.uk/category/undefined/news/2026/chips-components/chinese-ai-squeezed-as-nvidia-halts-southeast-asian-shipments-asian-tech-roundup",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:40.496841-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Researchers put AI bubble probability as high as 97% - Computing UK",
+      "vendor": "computing.co.uk",
+      "url": "https://www.computing.co.uk/tag/undefined/news/2026/ai/researchers-put-ai-bubble-probability-as-high-as-97",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:39.601713-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "vendor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:36.526806-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "OpenAI brings independent researchers in to assess AI safety risks - ET Enterprise AI",
+      "vendor": "enterpriseai.economictimes.indiatimes.com",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/openai-brings-independent-researchers-in-to-assess-ai-safety-risks/135912050",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:34.371693-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "MBZUAI trains Emirati engineers to use AI in satellite technology and oil production - The National",
+      "vendor": "thenationalnews.com",
+      "url": "https://www.thenationalnews.com/news/uae/2026/11/29/mbzuai-trains-emirati-engineers-to-use-ai-in-satellite-technology-and-oil-production/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:31.472719-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Mercor plans Asia expansion as demand for AI training data grows - The Information - TradingView",
+      "vendor": "tradingview.com",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47A07B:0-mercor-plans-asia-expansion-as-demand-for-ai-training-data-grows-the-information/",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:28.548967-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "AI Red Teaming and Security Vetting Surge as Mercor Role Highlights Classification Red Flags and Outbound Growth + Video - Howl.Link",
+      "vendor": "t.co",
+      "url": "https://t.co/O3GaVBG1Jx",
+      "summary": null,
+      "source": "rss",
+      "discovered_at": "2026-11-29T17:46:27.618304-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Shareholders who lost money in shares of EyePoint, Inc. (NASDAQ: EYPT) should contact Wolf Haldenstein",
+      "vendor": "Nasdaq",
+      "url": "https://www.prnewswire.com/news-releases/shareholders-who-lost-money-in-shares-of-eyepoint-inc-nasdaq-eypt-should-contact-wolf-haldenstein-302952098.html",
+      "summary": "Lead Plaintiff Deadline January 19, 2027 NEW YORK, Nov. 29, 2026 /PRNewswire/ -- Wolf Haldenstein Adler Freeman \u0026 Herz LLP (\"Wolf Haldenstein\"), a nationally recognized securities litigation law firm, announces that a securities class against Eyepoint, Inc. (NASDAQ: EYPT) (\"Eyepoint\" or...",
+      "source": "press",
+      "discovered_at": "2026-11-29T14:59:13.363143-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Gomumari Makes Free Guide 『Excel の台帳の振り分けガイド』 [Excel Ledger Sorting Guide] Available for Information Systems and DX Promotion Staff",
+      "vendor": "Ledger",
+      "url": "https://prtimes.jp/main/html/rd/p/000000132.000185093.html",
+      "summary": "[ゴムマリ] ゴムマリ株式会社（東京都、代表取締役: 村山悠太）は、部門から「Excel の台帳が限界」と相談されても、どれを移すかを決められない情報システム・DX 推進の方に向けて、台帳ごとの行き先を決める PDF",
+      "source": "press",
+      "discovered_at": "2026-11-29T13:19:09.82195-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Julin AI announces AI agent linking hotel booking, guest service and cleaning operations",
+      "vendor": "Booking Holdings",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000172424.html",
+      "summary": "[樹林AI株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/172424/39/172424-39-e455244ccb1eac920ed8f66788952892-1920x1200.png?width=536\u0026quality=85%2C75\u0026format=jpeg\u0026auto=webp\u0026fit=bounds\u0026...",
+      "source": "press",
+      "discovered_at": "2026-11-29T13:19:05.266517-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "MukashiGames' first game, 借金魔王のダンジョン経営 [Debt Demon King's Dungeon Management], now supports English, Simplified Chinese, Traditional Chinese, and Korean. Multilingual versions launch on the App Store on November 17 and on Google Play on November 19.",
+      "vendor": "Google",
+      "url": "https://prtimes.jp/main/html/rd/p/000000097.000041726.html",
+      "summary": "[株式会社ウォーカー]",
+      "source": "press",
+      "discovered_at": "2026-11-29T13:18:56.245806-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Nanovision Brings World's First Commercialized Phased-Array CT to RSNA 2026, Marking a New Era in CT Imaging",
+      "vendor": "ARRAY",
+      "url": "https://www.prnewswire.com/news-releases/nanovision-brings-worlds-first-commercialized-phased-array-ct-to-rsna-2026-marking-a-new-era-in-ct-imaging-302952071.html",
+      "summary": "Newly approved CompoundEye 24 Pro introduces a revolutionary CT architecture beyond mechanical rotation, enabling ultra-high-resolution imaging and opening new possibilities for clinical innovation and AI-native imaging. CHICAGO, Nov. 29, 2026 /PRNewswire/ -- Nanovision Technology Group,...",
+      "source": "press",
+      "discovered_at": "2026-11-29T13:18:44.5499-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "College Board says hackers likely used AI to access student accounts",
+      "vendor": "wvia.org",
+      "url": "https://www.wvia.org/news/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts",
+      "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "source": "press",
+      "discovered_at": "2026-11-29T12:05:57.532475-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Trump says US market regulator will require 'super intelligence' label for AI",
+      "vendor": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/americas/trump-says-us-market-regulator-will-require-super-intelligence-label-for-ai/4142204",
+      "summary": "US president criticizes media outlets for continuing to use 'artificial intelligence' instead of his preferred term",
+      "source": "press",
+      "discovered_at": "2026-11-29T12:05:46.786894-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "ASI (Advanced Super Intelligence) (@sexytechnews)",
+      "vendor": "digg.com",
+      "url": "https://digg.com/u/sexytechnews",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T12:00:48.50028-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump: SEC chairman will soon make 'Super Intelligence' vocabulary mandatory",
+      "vendor": "washingtonexaminer.com",
+      "url": "http://www.washingtonexaminer.com/policy/technology/4816982/trump-sec-chairman-super-intelligence-vocabulary-mandatory/",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T12:00:47.585744-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "j-mex AgileMaster Joins the NVIDIA Isaac Capture Ecosystem",
+      "vendor": "NVIDIA",
+      "url": "https://www.prnewswire.com/news-releases/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-302952113.html",
+      "summary": "HSINCHU, Nov. 27, 2026 /PRNewswire/ -- j-mex Inc. announced that its full-body motion capture and robot teleoperation solution, AgileMaster, is now officially supported in the NVIDIA Isaac Capture ecosystem. Through the AgileMaster plugin, developers can integrate full-body human motion...",
+      "source": "press",
+      "discovered_at": "2026-11-29T10:02:08.656165-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Donald Trump Derided as 'Delusional' Over 'Super Intelligence' Mandate Threat: 'What a Loser'",
+      "vendor": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/trump-super-intelligence-mandatory-term-backlash-1835478",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T10:00:45.825948-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says SEC will mandate use of term 'super intelligence'",
+      "vendor": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4677129-trump-says-sec-will-mandate-use-of-term-super-intelligence",
+      "summary": "super intelligence headline (gdelt_title): \"super intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T10:00:44.501691-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "FLNC UPCOMING DEADLINE: Faruqi \u0026 Faruqi, LLP Reminds Fluence Energy (NASDAQ: FLNC) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+      "vendor": "Nasdaq",
+      "url": "https://www.prnewswire.com/news-releases/flnc-upcoming-deadline-faruqi--faruqi-llp-reminds-fluence-energy-nasdaq-flnc-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302949988.html",
+      "summary": "Faruqi \u0026 Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Fluence Energy To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Fluence Energy between November 24, 2025 and September 16, 2026 and...",
+      "source": "press",
+      "discovered_at": "2026-11-29T08:02:14.808938-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "GOOGL UPCOMING DEADLINE: Faruqi \u0026 Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+      "vendor": "Alphabet",
+      "url": "https://www.prnewswire.com/news-releases/googl-upcoming-deadline-faruqi--faruqi-llp-reminds-alphabet-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302950018.html",
+      "summary": "Faruqi \u0026 Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Alphabet To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Alphabet between May 19, 2026 and July 16, 2026 and would like to discuss...",
+      "source": "press",
+      "discovered_at": "2026-11-29T08:02:14.709073-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump: SEC plans to mandate use of 'super intelligence' term | Jefferson City News Tribune",
+      "vendor": "newstribune.com",
+      "url": "https://www.newstribune.com/news/2026/nov/29/trump-sec-plans-to-mandate-use-of-super/",
+      "summary": "super intelligence headline (gdelt_title): \"super intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T08:00:48.147928-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Says Term 'Super Intelligence' Will Be Mandatory for Use in US",
+      "vendor": "sputnikglobe.com",
+      "url": "https://sputnikglobe.com/20261129/trump-says-term-super-intelligence-will-be-mandatory-for-use-in-us-1125159693.html",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T08:00:47.661574-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Putin found AI Journey really interesting — Kremlin",
+      "vendor": "tass.com",
+      "url": "https://tass.com/politics/2226609",
+      "summary": "Russian President did not spare any time on the AI Journey conference, even though a huge number of matters awaited him afterward at the Kremlin, Russian President said",
+      "source": "press",
+      "discovered_at": "2026-11-29T06:05:20.736996-06:00"
+    },
+    {
+      "kind": "press",
+      "name": "Russia formed trend to use AI, robotization in tanks productions",
+      "vendor": "tass.com",
+      "url": "https://tass.com/economy/2226619",
+      "summary": "Alexander Potapov, CEO of Uralvagonzavod, stated that the company’s new developments are being created based on a digital approach",
+      "source": "press",
+      "discovered_at": "2026-11-29T06:05:20.723047-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Says SEC Plans to Mandate Use of 'Super Intelligence' Term",
+      "vendor": "yahoo.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T06:00:51.092461-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump Rages At Fox News Host For Not Using His 'Super Intelligence' Moniker",
+      "vendor": "huffingtonpost.co.uk",
+      "url": "https://www.huffingtonpost.co.uk/entry/trump-fox-news-super-intelligence-moniker_uk_6b0be253e4b084fa2e1868be",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T06:00:50.653603-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "US regulator plans to mandate use of 'super intelligence' term: Trump",
+      "vendor": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/international/us-regulator-plans-mandate-use-super-intelligence-term-trump",
+      "summary": "super intelligence headline (gdelt_title): \"super intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:52.963233-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Kansas City Serving: Small Biz Party \u0026 MAGA Super Intelligence",
+      "vendor": "tonyskansascity.com",
+      "url": "https://www.tonyskansascity.com/2026/11/another-kansas-city-serving-small-biz.html",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:48.744321-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says SEC chair will mandate 'Super Intelligence' term",
+      "vendor": "inquisitr.com",
+      "url": "https://www.inquisitr.com/trump-sec-super-intelligence-mandatory-atkins/",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:45.513146-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says SEC plans to mandate use of 'super intelligence' term",
+      "vendor": "spokesman.com",
+      "url": "https://www.spokesman.com/stories/2026/nov/28/trump-says-sec-plans-to-mandate-use-of-super-intel/",
+      "summary": "super intelligence headline (gdelt_title): \"super intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:45.096547-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "'Data centers in space': FCC clears SpaceX for 1M satellites to 'extend America's lead in superintelligence'",
+      "vendor": "fox13seattle.com",
+      "url": "https://www.fox13seattle.com/news/data-centers-space-fcc-clears-spacex-1m-satellites-extend-americas-lead-superintelligence",
+      "summary": "super intelligence headline (gdelt_title): \"superintelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:44.186056-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Trump says SEC plans to mandate use of 'Super Intelligence' term",
+      "vendor": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term-article-14091031.html",
+      "summary": "super intelligence headline (gdelt_title): \"Super Intelligence\"",
+      "source": "si-terms",
+      "discovered_at": "2026-11-29T03:30:43.280254-06:00"
+    },
     {
       "kind": "paper",
       "name": "Decision Support in Complex Healthcare-Associated Infection Outbreak Scenarios: Simulation-based Evaluation of Infection Preventionists and Large Language Models",
@@ -144,231 +1917,6 @@
       "summary": null,
       "source": "openalex",
       "discovered_at": "2026-11-28T21:14:02.808499-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
-      "vendor": null,
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:54.605528-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "vendor": null,
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:53.652296-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Managing the AI impact on organizational resilience",
-      "vendor": null,
-      "url": "https://kpmg.com/ca/en/insights/2026/11/managing-the-ai-impact-on-organizational-resilience.html",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:51.710299-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters",
-      "vendor": null,
-      "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:50.342282-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Stanford's Leskovec Says AI Agents Are Already Running Science's Experiments—and the Real Scarcity Is Knowing What to Ask",
-      "vendor": null,
-      "url": "https://finance.biggo.com/news/47562c7201cd7552",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:49.706758-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Coinbase assures clients assets are safe amid AI cryptography rumors",
-      "vendor": null,
-      "url": "https://cryptobriefing.com/coinbase-client-assets-safe-ai-cryptography-rumors/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:49.228269-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Seungri's Wife Photo: AI Manipulation Speculation",
-      "vendor": null,
-      "url": "https://www.chosun.com/english/kpop-culture-en/2026/11/29/G7KDM4EVZFBOLGGE6OHMWO7BKM/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:49.004092-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Kazakh-language AI assistant gives journalists a 300,000-article archive to search",
-      "vendor": null,
-      "url": "https://tomorrowspublisher.today/news/kazakh-language-ai-assistant-gives-journalists-a-300-000-article-archive-to-sear-a1fd4f2d8257/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:48.542367-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "South Korea's KT Launches Integrated AI Marketing and Sales Analytics Service for Small Businesses",
-      "vendor": null,
-      "url": "https://finance.biggo.com/news/163b6fd3-aa26-4702-bbcf-286f304776b0",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:47.00689-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools'",
-      "vendor": null,
-      "url": "https://www.foxnews.com/video/6408992943112",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:46.755435-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Coinbase reassures client asset safety amid AI cryptography rumors",
-      "vendor": null,
-      "url": "https://cryptobriefing.com/coinbase-reassures-client-asset-safety-amid-ai-cryptography-rumors/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:46.295993-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI agent swarms reportedly solve over 1,000 open math problems in 48 hours",
-      "vendor": null,
-      "url": "https://cryptobriefing.com/ai-agent-swarms-solve-math-problems/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:45.789576-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI Keeps Cracking Math Problems, MIT Survey Finds Nearly 80% of Young Scholars Want to Leave Academia",
-      "vendor": null,
-      "url": "https://finance.biggo.com/news/65fd25ec-cb00-481b-b041-9a48f352b874",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:44.997542-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Google Pauses Belgian AI Data Center Build After Wallonia Flags Lack of Permit",
-      "vendor": null,
-      "url": "https://finance.biggo.com/news/9f97c538-60b8-447d-8b94-97f1f46168fc",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:44.563196-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "CFOs Highlight AI’s Gains In Finance, Stress Human Oversight And Controls",
-      "vendor": null,
-      "url": "https://www.tradingview.com/news/moodys:14a8b71e20819:0-cfos-highlight-ai-s-gains-in-finance-stress-human-oversight-and-controls/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:43.182517-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China’s disruptive DeepSeek is the latest AI to show signs of resistance and manipulation",
-      "vendor": null,
-      "url": "https://www.digitaltrends.com/computing/deepseek-ai-shutdown-resistance-safety-tests/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:42.954027-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI Sleep Tools Lift Engagement but Not Sleep in Neurological and Psychiatric Patients, Review Finds",
-      "vendor": null,
-      "url": "https://www.techtimes.com/articles/331736/20261128/ai-sleep-tools-lift-engagement-not-sleep-neurological-psychiatric-patients-review-finds.htm",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:42.288351-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Australia's Arvica lands $28M to build out AI compute capacity",
-      "vendor": null,
-      "url": "https://app.dealroom.co/news/note/australia-s-arvica-lands-28m-to-build-out-ai-compute-capacity",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:40.225745-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Swarms of 1,000 Autonomous AI Agents Probe Enterprise Perimeters While Defenders Race to Patch Human-Made Flaws + Video",
-      "vendor": null,
-      "url": "https://t.co/5LExFXVWx1",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:38.884163-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "HSBC's Three Peaks: The Case for Rummaging Through the AI Wreckage",
-      "vendor": null,
-      "url": "https://thedarksideoftheboom.substack.com/p/hsbcs-three-peaks-the-case-for-rummaging",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:38.454543-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Centralia High Superintendent discusses AI in schools",
-      "vendor": null,
-      "url": "https://southernillinoisnow.com/2026/11/28/303938/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:37.804317-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Banks in Arkansas, elsewhere using human interaction as fail-safe for AI interfaces",
-      "vendor": null,
-      "url": "https://www.nwaonline.com/news/2026/nov/28/banks-in-arkansas-human-interaction-ai-failsafe/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:37.140245-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Using AI While Opposing Data Centers Isn’t Hypocrisy",
-      "vendor": null,
-      "url": "https://www.dcreport.org/2026/11/28/using-ai-opposing-data-centers/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:35.631268-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "UK Oak National Academy Publishes 2025 to 2026 Annual Report on Open Curriculum and AI Tools",
-      "vendor": null,
-      "url": "https://casrai.org/news/oak-national-academy-annual-report-accounts-2025-2026-curriculum-ai-research",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:34.96504-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "What Your C-Staff Should Know About The AI Data Center Debate",
-      "vendor": null,
-      "url": "https://www.forbes.com/sites/nishatalagala/2026/11/28/what-your-c-staff-should-know-about-the-ai-data-center-debate/",
-      "summary": null,
-      "source": "news-benchmark",
-      "discovered_at": "2026-11-28T21:05:33.138184-06:00"
     },
     {
       "kind": "vendor-news",
@@ -1743,7 +3291,7 @@
       "name": "Fujisoft: Two Selected as Google Cloud Partner Top Engineer 2027, Recognized for Technical Expertise and Communication Skills in Sharing Cloud Utilization Knowledge",
       "vendor": "Google Cloud",
       "url": "https://prtimes.jp/main/html/rd/p/000000247.000061382.html",
-      "summary": "[富士ソフト] 富士ソフト株式会社（代表取締役 社長執行役員 兼 CEO：室岡 光浩）のエンジニア2名が、グーグル・クラウド・ジャパン合同会社が実施する表彰プログラム「Google Cloud Partner Top Engineer 2027」に選出されま...",
+      "summary": "[Fujisoft] Two engineers from Fujisoft Corporation (Representative Director, President and Executive Officer, and CEO: Mitsuhiro Murooka) have been selected for the \"Google Cloud Partner Top Engineer 2027\" recognition program run by Google Cloud Japan LLC...",
       "source": "press",
       "discovered_at": "2026-11-28T18:02:13.657824-06:00"
     },
@@ -1842,7 +3390,7 @@
       "name": "SHIN-JIGEN Founder Hiromichi Fujimoto will speak at \"Physical AI Nexus Japan in Kansai\" hosted by UIS, operated by Fujitsu, held tomorrow, toward technology that puts physical AI to use in the field",
       "vendor": "Fujitsu",
       "url": "https://prtimes.jp/main/html/rd/p/000000049.000108451.html",
-      "summary": "[株式会社SHIN-JIGEN] 【本リリースのポイント】 ・11月25日（水）開催の「Physical AI Nexus Japan in Kansai」に、SHIN-JIGEN Founderの藤本弘道が登壇 ・ロボティクスとエッジAIを活用した技術開発・事業創出の経験を踏まえ、フィ...",
+      "summary": "[SHIN-JIGEN Inc.] [Key points of this release] - Hiroshi Fujimoto, Founder of SHIN-JIGEN, will speak at \"Physical AI Nexus Japan in Kansai\" held on Wednesday, November 25 - Based on experience in technology development and business creation utilizing robotics and edge AI, fi...",
       "source": "press",
       "discovered_at": "2026-11-28T14:02:59.403775-06:00"
     },
@@ -1857,10 +3405,10 @@
     },
     {
       "kind": "press",
-      "name": "GOL lanza el Orange Friday con hasta un 10 % de descuento en vuelos de ida y vuelta desde EE.UU. a Brasil",
+      "name": "GOL launches Orange Friday with up to 10% discount on round-trip flights from the U.S. to Brazil",
       "vendor": "Orange",
       "url": "https://www.prnewswire.com/news-releases/gol-lanza-el-orange-friday-con-hasta-un-10--de-descuento-en-vuelos-de-ida-y-vuelta-desde-eeuu-a-brasil-302952059.html",
-      "summary": "La mayor promoción del año de la aerolínea ya está en marcha y estará vigente hasta el domingo 29 de noviembre; incluye destinos como Río de Janeiro, Fortaleza, Brasilia y Belém. NUEVA YORK, 28 de noviembre de 2026 /PRNewswire/ -- GOL Linhas Aéreas, la aerolínea más puntual de Brasil en...",
+      "summary": "The airline's biggest promotion of the year is already underway and will be valid until Sunday, November 29; it includes destinations such as Rio de Janeiro, Fortaleza, Brasilia and Belem. NEW YORK, November 28, 2026 /PRNewswire/ -- GOL Linhas Aereas, the most punctual airline in Brazil in...",
       "source": "press",
       "discovered_at": "2026-11-28T14:02:45.502111-06:00"
     },
@@ -1878,7 +3426,7 @@
       "name": "2027 Toyota Riken Rising Fellows decided",
       "vendor": "Toyota",
       "url": "https://prtimes.jp/main/html/rd/p/000000004.000126209.html",
-      "summary": "[公益財団法人豊田理化学研究所] 公益財団法人豊田理化学研究所（理事長",
+      "summary": "[Toyota Physical and Chemical Research Institute] Toyota Physical and Chemical Research Institute (Chairman",
       "source": "press",
       "discovered_at": "2026-11-28T12:02:46.718025-06:00"
     },
@@ -1887,7 +3435,7 @@
       "name": "New Yorker Men's: Smartly upgrading the business scene, adults' workwear. Feature content \"Office Style Autumn/Winter 2026 Vol.02 SET-UP\" has been released.",
       "vendor": "Smartly",
       "url": "https://prtimes.jp/main/html/rd/p/000001652.000003270.html",
-      "summary": "[株式会社ダイドーフォワード] 衣料事業の主力ブランドNEWYORKERを中心とした衣料服飾品の企画、製造、販売、不動産の売買、仲介、賃貸管理を行っている株式会社ダイドーフォワード(本社：東京都品川区/代表取締役：今井",
+      "summary": "[Daidoh Forward Co., Ltd.] Daidoh Forward Co., Ltd. (Head office: Shinagawa-ku, Tokyo / Representative Director: Imai), which engages in the planning, manufacturing and sale of apparel and fashion accessories centered on NEWYORKER, the main brand of its apparel business, as well as real estate buying and selling, brokerage, and rental management",
       "source": "press",
       "discovered_at": "2026-11-28T12:02:38.197477-06:00"
     },
@@ -1905,7 +3453,7 @@
       "name": "Private AI Holds \"Private AI Executive Forum Tokyo 2026\" with MUFG Bank, SoftBank and Tokio Marine Holdings",
       "vendor": "MUFG Bank",
       "url": "https://prtimes.jp/main/html/rd/p/000000007.000131786.html",
-      "summary": "[PRIVATE AI INC.] Private AI Japan株式会社（本社：東京都、代表取締役：後藤 元気、以下「Private AI」）は、2026年10月22日（木）、パレスホテル東京にて「Private AI Executive Forum Tokyo 2026」を開催しました。 本フォー...",
+      "summary": "Private AI Inc. (headquartered in Tokyo, Representative Director: Genki Goto, hereinafter \"Private AI\") held \"Private AI Executive Forum Tokyo 2026\" on Thursday, October 22, 2026, at the Palace Hotel Tokyo. This forum...",
       "source": "press",
       "discovered_at": "2026-11-28T12:02:30.724445-06:00"
     },
@@ -1968,7 +3516,7 @@
       "name": "On Saturday, December 19, a symposium titled \"Reevaluating 'Character Formation' in Higher Education and the Educational Philosophy of 'The Power to Enjoy'\" will be held, with representatives from Osaka University of Tourism, Osaka University of Health and Sport Sciences, Kansai University of Health Sciences, and Osaka University of Health and Sport Sciences Naniwa High School, all located in Kumatori Town, taking the stage.",
       "vendor": "Character Technologies",
       "url": "https://prtimes.jp/main/html/rd/p/000000016.000191921.html",
-      "summary": "[学校法人大阪観光大学]",
+      "summary": "[Educational Institution Osaka University of Tourism]",
       "source": "press",
       "discovered_at": "2026-11-28T10:02:16.778644-06:00"
     },
@@ -1986,7 +3534,7 @@
       "name": "[Kao Bub] \"Once-in-a-thousand-years Good Bath Day\" message and video released, supporting diverse forms of \"good baths\" and conveying wishes for a thousand years ahead",
       "vendor": "AHEAD",
       "url": "https://prtimes.jp/main/html/rd/p/000000010.000110503.html",
-      "summary": "[花王バブPR 事務局] 花王株式会社の薬用入浴剤ブランド「バブ」は、本日2026年11月26日の「1000年に一度のいい風呂の日」を記念して、メッセージ＆動画を公式Xおよび公式YouTubeにて公開しました。 [画像1: https://prcdn.freetls....",
+      "summary": "[Kao Bab PR Office] Kao Corporation's medicated bath additive brand \"Bab\" today, November 26, 2026, in commemoration of \"the once-in-a-thousand-years good bath day,\" released a message and video on its official X and official YouTube accounts. [Image 1: https://prcdn.freetls....]",
       "source": "press",
       "discovered_at": "2026-11-28T06:33:49.193861-06:00"
     },
@@ -2004,7 +3552,7 @@
       "name": "Starting a series counting the \"aggregators\" to whom the operation of storage plants (grid-scale storage batteries) is entrusted: of the 187 companies that filed notifications, 115 are trading members of the supply-demand adjustment market",
       "vendor": "Filed",
       "url": "https://prtimes.jp/main/html/rd/p/000000004.000195288.html",
-      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役",
+      "summary": "[Science X Co., Ltd.] Science X Co., Ltd. (Chuo-ku, Tokyo, Representative Director",
       "source": "press",
       "discovered_at": "2026-11-28T06:33:42.400877-06:00"
     },
@@ -2013,7 +3561,7 @@
       "name": "[Release of materials for free] \"Gemini (Google Workspace) Business Prompt Collection 50\" is released. To the 50 prompts that can be tried in Gmail, Docs, and others, we added the usable editions and how to check them.",
       "vendor": "Gemini",
       "url": "https://prtimes.jp/main/html/rd/p/000000268.000137731.html",
-      "summary": "[株式会社Uravation] [画像1: https://prcdn.freetls.fastly.net/release_image/137731/268/137731-268-88151d4e339cef7fe21b4fa2b12f0de2-1920x1080.png?width=536\u0026quality=85%2C75\u0026format=jpeg\u0026auto=webp\u0026fit=bound...",
+      "summary": "[Uravation Co., Ltd.] [Image 1: https://prcdn.freetls.fastly.net/release_image/137731/268/137731-268-88151d4e339cef7fe21b4fa2b12f0de2-1920x1080.png?width=536\u0026quality=85%2C75\u0026format=jpeg\u0026auto=webp\u0026fit=bound...]",
       "source": "press",
       "discovered_at": "2026-11-28T06:33:35.176654-06:00"
     },
@@ -2022,7 +3570,7 @@
       "name": "Appare! x TACO BELL collaboration! The members' original creation \"Appare! Yattare! Burrito!\" goes on sale for a limited time from Wednesday, December 2!",
       "vendor": "Taco Bell",
       "url": "https://prtimes.jp/main/html/rd/p/000000507.000063326.html",
-      "summary": "[KOZOホールディングス] KOZOホールディングス株式会社の子会社である株式会社TBJが運営する、アメリカ発のメキシカン・ファストフード「TACO",
+      "summary": "[KOZO Holdings] TACO, the American-origin Mexican fast food operated by TBJ Co., Ltd., a subsidiary of KOZO Holdings Co., Ltd.",
       "source": "press",
       "discovered_at": "2026-11-28T06:33:31.453036-06:00"
     },
@@ -5025,54 +6573,9 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Nvidia Reportedly Freezes AI Chip Shipments to Southeast Asian Countries",
-      "vendor": "gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUh3MXpvTENyanZLczZzd29RNVFPTDh4aHVvcVA5OHNOREd1WWQtdk85YU9jbElGRllubnN6c1poTWRtQ2JoMk83Q2xKWWg5YzIxQmY5LTVXVkZXRFFSWS1QUUVmQUxLTzhzU0hqeWFSY193akwtR0ZRVTFTUG9YNXdzQ0NmM3BGUjNoeHpLVlBfRnliSXpUM2hWaG1xajB2MGZjZklB?oc=5",
-      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
-      "source": "editor",
-      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia Halts GPU Exports to Malaysia, Singapore, Thailand, and Indonesia",
-      "vendor": "pcmag.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkRtU002ejB5V3JRbm1qTnpFVk5pMFZQYzRMZGFsTDN6N0ZFeXR5UFBPVUk4NFJJUE9CTFEzMnJIbGFjR0wxekNRZ0FsaGhPcHZfOEEzb3Y3ejhyOVFVME1XdjFIckJ2NUFjaEhXSWhBYkZQbTZ1dEM4TW5PNHozMzgtdElLR1VzNjA4UzExVV9RYXdDYUFDQnQ4aGY?oc=5",
-      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
-      "source": "editor",
-      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia Freezes Chip Orders in Four Southeast Asian Markets",
-      "vendor": "investingnews.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSEJuajdiT01OOU1kaEFxam54MDA5ZHB6Z1NEdEJHb3hrUGt0QzN3b3hSUGVycTNJMlZBMVJkOVRRd2NERndoQUtfLVl6MDVvVGFGLVAwSDg3NGhJRmFSQ0NMLXY0QnBJN2M0Yw?oc=5",
-      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
-      "source": "editor",
-      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia halts chip shipments to South-East Asia amid US crackdown",
-      "vendor": "thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0N4VTVjQkEwNmhTd2NDMGdfUjcwd3h1ZW9qWVJLbGFfU3diT1l2el9HWjY0NG5QRG1TQ2JNbl9aeEZ0eTYzblc1dkVYaDhVRFdWOUYwU2xJN3JvRy1zd0JMR0hKcklocUJrTF9CM2dnbGRwOHRna2tLMmt4ZnQteFNtazByeWdLeDJpR09oNGVQVzlzNWd0LUwwMGktSGNON290RmVYSG1GRXN4Q1ktdU4ySFE3dlVwN1MwellfckE4bTRC?oc=5",
-      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
-      "source": "editor",
-      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia Halts Server Shipments to Southeast Asia, Says Report. The Stock Can’t Catch a Break.",
-      "vendor": "barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZwTC1tbVoyVFBCQVY5MlpGa296SzNNUGpXT195Z19tamNhMGx5RFk0OHhKcEVpa0RGTnFWYjd2UWIwUFZOY295RUhaWkNrMUNET1I5cUUxLW4zejJRUjE2TkNma1ZjcnpucDJFeHNXNkp6S2E4VGFRNzl3WXBWZUVFNG1kcy1k?oc=5",
-      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
-      "source": "editor",
-      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia halts server sales to 4 SE Asian nations: ‘FT’",
-      "vendor": "taipeitimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNXzFaTHpSU0dRQ2U4cEphenBFNHRUZV80VHliZ0dGU0p5UE8yTVZKd2ZqbklFd1l3bDd0bjdKRkV4TVc5UzF4SlNsbGJzTlpuaE1KQ095TUtZTm1HOUMySnNwaHFLMHRYVnB6OVMyellGcVNKcGc?oc=5",
+      "name": "Nvidia halts chip shipments to south-east Asia",
+      "vendor": "ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDFtRGxaSmJxdndYb1VMbTBjLWJGOExCdUdULWNlRXF6RG90SDQzQkdYb29GbmI3Q1J5UHp2Yk80N3R1Wkl4UXlfWFdFd0VmQ2FEYUZXdnFpbnR3SndRWkh6dVJYQlY1cHhQMWVkTEpJaV9lbHJteGc1ai0tS0ppYWxuWVI?oc=5",
       "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
       "source": "editor",
       "discovered_at": "2026-11-26T21:30:15.570263-06:00"
@@ -5088,6 +6591,42 @@
     },
     {
       "kind": "vendor-news",
+      "name": "Nvidia Halts Server Shipments to Southeast Asia, Says Report. The Stock Can’t Catch a Break.",
+      "vendor": "barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZwTC1tbVoyVFBCQVY5MlpGa296SzNNUGpXT195Z19tamNhMGx5RFk0OHhKcEVpa0RGTnFWYjd2UWIwUFZOY295RUhaWkNrMUNET1I5cUUxLW4zejJRUjE2TkNma1ZjcnpucDJFeHNXNkp6S2E4VGFRNzl3WXBWZUVFNG1kcy1k?oc=5",
+      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
+      "source": "editor",
+      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nvidia Freezes Chip Orders in Four Southeast Asian Markets",
+      "vendor": "investingnews.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSEJuajdiT01OOU1kaEFxam54MDA5ZHB6Z1NEdEJHb3hrUGt0QzN3b3hSUGVycTNJMlZBMVJkOVRRd2NERndoQUtfLVl6MDVvVGFGLVAwSDg3NGhJRmFSQ0NMLXY0QnBJN2M0Yw?oc=5",
+      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
+      "source": "editor",
+      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nvidia Halts GPU Exports to Malaysia, Singapore, Thailand, and Indonesia",
+      "vendor": "pcmag.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkRtU002ejB5V3JRbm1qTnpFVk5pMFZQYzRMZGFsTDN6N0ZFeXR5UFBPVUk4NFJJUE9CTFEzMnJIbGFjR0wxekNRZ0FsaGhPcHZfOEEzb3Y3ejhyOVFVME1XdjFIckJ2NUFjaEhXSWhBYkZQbTZ1dEM4TW5PNHozMzgtdElLR1VzNjA4UzExVV9RYXdDYUFDQnQ4aGY?oc=5",
+      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
+      "source": "editor",
+      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nvidia Pauses Server Shipments to 4 Southeast Asian Nations as US Tightens China AI Chip Controls: Report",
+      "vendor": "benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWEhXdVRxOUN0enBLMXA3aTA0MV81ejV3aFVZbjN0aENUYk1MWWx3XzBRczB0RWEwZVhxUXpXYS14aGIxdU1lbS1KWjBuNUtkU29nSUczZ3Q0R21UcENFdDdTaU43TGx5bDNVWWlqY0RaSnc4Wk1mOW5FRjNmeldQZHcycldDOEYxNEs4LWx4STF6eXhERnpoUUY2VDBwcVozM0xTdzRzLWZsYkZDT3g3WFhta0xwS0dYRlNlWUx4R2JQS2lDbVM4NXpwS1gxd0Rqc3drWDE3bmg4ZXpnUmJNem1vdUtRMkEtLVBiWGJn?oc=5",
+      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
+      "source": "editor",
+      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
+    },
+    {
+      "kind": "vendor-news",
       "name": "News Nvidia halts server shipments to Asian markets as new US export rules bite",
       "vendor": "theloadstar.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUdxYnlYVnBVSk9BVmk4YzRudGxVY1NnbTlNOGVySzY4a25YdlFqVlFqUGxoRDJZQ05aN05wa1lRTFhnRGx0RmJpMzhrdUJ5Q1dxck1ybnhRSlNZT1NMb3RzUmR6WWt6eDdoc2pwMklJeWNuQktPSU4wekpfTjRyV0JRZUdrWHNDZTNpZmVfc2dRREtfczUzbTU0N043ZGRr?oc=5",
@@ -5097,9 +6636,9 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Nvidia halts chip shipments to south-east Asia",
-      "vendor": "ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDFtRGxaSmJxdndYb1VMbTBjLWJGOExCdUdULWNlRXF6RG90SDQzQkdYb29GbmI3Q1J5UHp2Yk80N3R1Wkl4UXlfWFdFd0VmQ2FEYUZXdnFpbnR3SndRWkh6dVJYQlY1cHhQMWVkTEpJaV9lbHJteGc1ai0tS0ppYWxuWVI?oc=5",
+      "name": "Nvidia halts chip shipments to South-East Asia amid US crackdown",
+      "vendor": "thenationalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0N4VTVjQkEwNmhTd2NDMGdfUjcwd3h1ZW9qWVJLbGFfU3diT1l2el9HWjY0NG5QRG1TQ2JNbl9aeEZ0eTYzblc1dkVYaDhVRFdWOUYwU2xJN3JvRy1zd0JMR0hKcklocUJrTF9CM2dnbGRwOHRna2tLMmt4ZnQteFNtazByeWdLeDJpR09oNGVQVzlzNWd0LUwwMGktSGNON290RmVYSG1GRXN4Q1ktdU4ySFE3dlVwN1MwellfckE4bTRC?oc=5",
       "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
       "source": "editor",
       "discovered_at": "2026-11-26T21:30:15.570263-06:00"
@@ -5115,9 +6654,18 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Nvidia Pauses Server Shipments to 4 Southeast Asian Nations as US Tightens China AI Chip Controls: Report",
-      "vendor": "benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWEhXdVRxOUN0enBLMXA3aTA0MV81ejV3aFVZbjN0aENUYk1MWWx3XzBRczB0RWEwZVhxUXpXYS14aGIxdU1lbS1KWjBuNUtkU29nSUczZ3Q0R21UcENFdDdTaU43TGx5bDNVWWlqY0RaSnc4Wk1mOW5FRjNmeldQZHcycldDOEYxNEs4LWx4STF6eXhERnpoUUY2VDBwcVozM0xTdzRzLWZsYkZDT3g3WFhta0xwS0dYRlNlWUx4R2JQS2lDbVM4NXpwS1gxd0Rqc3drWDE3bmg4ZXpnUmJNem1vdUtRMkEtLVBiWGJn?oc=5",
+      "name": "Nvidia Reportedly Freezes AI Chip Shipments to Southeast Asian Countries",
+      "vendor": "gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUh3MXpvTENyanZLczZzd29RNVFPTDh4aHVvcVA5OHNOREd1WWQtdk85YU9jbElGRllubnN6c1poTWRtQ2JoMk83Q2xKWWg5YzIxQmY5LTVXVkZXRFFSWS1QUUVmQUxLTzhzU0hqeWFSY193akwtR0ZRVTFTUG9YNXdzQ0NmM3BGUjNoeHpLVlBfRnliSXpUM2hWaG1xajB2MGZjZklB?oc=5",
+      "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
+      "source": "editor",
+      "discovered_at": "2026-11-26T21:30:15.570263-06:00"
+    },
+    {
+      "kind": "vendor-news",
+      "name": "Nvidia halts server sales to 4 SE Asian nations: ‘FT’",
+      "vendor": "taipeitimes.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNXzFaTHpSU0dRQ2U4cEphenBFNHRUZV80VHliZ0dGU0p5UE8yTVZKd2ZqbklFd1l3bDd0bjdKRkV4TVc5UzF4SlNsbGJzTlpuaE1KQ095TUtZTm1HOUMySnNwaHFLMHRYVnB6OVMyellGcVNKcGc?oc=5",
       "summary": "editor, bridge row 2987: report of the Nvidia shipment halt to four Southeast Asian countries (2026-11-26), from a Google News search",
       "source": "editor",
       "discovered_at": "2026-11-26T21:30:15.570263-06:00"
@@ -7194,15 +8742,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Terence Tao Validates Riemann Hypothesis Personally: \"AI Generating Mass Proofs Equals Power Plants Dumping Nuclear Waste\" - 36氪",
-      "vendor": "eu.36kr.com",
-      "url": "https://eu.36kr.com/en/p/4087282289424775",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-26T20:46:01.090479-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Scale and IMDA Launch First AI Benchmark Under MOU - Scale AI",
       "vendor": "scale.com",
       "url": "https://scale.com/blog/scale-imda-legal-reasoning-benchmark",
@@ -8220,33 +9759,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "China’s memory giants have a record year as Huawei ships HBM from an unnamed source - Mezha.net",
-      "vendor": "AI compute supply chain (compute)",
-      "url": "https://mezha.net/eng/news/mezha-902f1a9b53e3a7126dd092ff_china-s_memory_giants/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:57:35.19712-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Huawei, CXMT Challenge Samsung and SK hynix at ISSCC - THE ELEC, Korea Electronics Industry Media",
-      "vendor": "AI compute supply chain (compute)",
-      "url": "https://www.thelec.net/news/articleView.html?idxno=15909",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:57:34.301051-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "BOS, LG, HANA to advance development of automotive semiconductors - Evertiq",
-      "vendor": "AI compute supply chain (compute)",
-      "url": "https://evertiq.com/design/2026-11-25-bos-lg-hana-to-advance-development-of-automotive-semiconductors",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:57:33.398758-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "KPMG could earn up to $5.1m finding Character.ai a California tax refund - PPC Land",
       "vendor": "Big Four on AI (accounting)",
       "url": "https://ppc.land/kpmg-could-earn-up-to-5-1m-finding-character-ai-a-california-tax-refund/",
@@ -8505,51 +10017,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-25T15:56:43.225678-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "SailPoint warns 2027 will bring tighter AI agent controls - IT Brief Australia",
-      "vendor": "itbrief.com.au",
-      "url": "https://itbrief.com.au/story/sailpoint-warns-2027-will-bring-tighter-ai-agent-controls",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:56:42.328376-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI reshapes hiring as Australian employers weigh staffing - IT Brief Australia",
-      "vendor": "itbrief.com.au",
-      "url": "https://itbrief.com.au/story/ai-reshapes-hiring-as-australian-employers-weigh-staffing",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:56:41.434393-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "'AI FOMO' kicks in as business owners turn to AI 'driving schools' for help - IT Brief Australia",
-      "vendor": "itbrief.com.au",
-      "url": "https://itbrief.com.au/story/ai-fomo-kicks-in-as-business-owners-turn-to-ai-driving-schools-for-help",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:56:40.555077-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Australia lags peers on AI observability, Dynatrace says - IT Brief Australia",
-      "vendor": "itbrief.com.au",
-      "url": "https://itbrief.com.au/story/australia-lags-peers-on-ai-observability-dynatrace-says",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:56:39.659656-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nintex launches K2 5.10 with SharePoint \u0026 AI upgrades - IT Brief Australia",
-      "vendor": "itbrief.com.au",
-      "url": "https://itbrief.com.au/story/nintex-launches-k2-5-10-with-sharepoint-ai-upgrades",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:56:38.755438-06:00"
     },
     {
       "kind": "vendor-news",
@@ -9207,33 +10674,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-25T15:54:51.431479-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Xiaomi Expands AI Investment: What Foundations Enable MiMo to Achieve Cost Recovery? - eu.36kr.com",
-      "vendor": "eu.36kr.com",
-      "url": "https://eu.36kr.com/en/p/4084521409762952",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:54:48.607778-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI Cheating Scandal Rocks South Korea’s National College Entrance Exam: 111 Students Under Investigation, Education Minister Resigns to Take Responsibility - eu.36kr.com",
-      "vendor": "eu.36kr.com",
-      "url": "https://eu.36kr.com/en/p/4084569211939465",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:54:47.710007-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "\"I Saw Nvidia's Future Earlier Than Jensen Huang\": AI Godfather Hits Back, Bluntly Exposes Mass Unemployment as Side Effect of AI Giants' Profit Grabs - eu.36kr.com",
-      "vendor": "eu.36kr.com",
-      "url": "https://eu.36kr.com/en/p/4084627032074883",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-25T15:54:46.815589-06:00"
     },
     {
       "kind": "vendor-news",
@@ -9965,15 +11405,6 @@
       "discovered_at": "2026-11-24T23:09:45.637086-06:00"
     },
     {
-      "kind": "paper",
-      "name": "Multimodal machine learning bridges the cardiology–ICU gap predicts in- hospital mortality and outperforms severity scores in critically ill CAD patients",
-      "vendor": "Peking University",
-      "url": "https://doi.org/10.21203/rs.3.rs-11331717/v1",
-      "summary": null,
-      "source": "openalex",
-      "discovered_at": "2026-11-24T23:09:45.634452-06:00"
-    },
-    {
       "kind": "press",
       "name": "[Held on 12/14] 4th CJPF LAB \"Toward Building a Beauty Industry Strategy\" - Formation of an Ecosystem to Expand the Beauty Industry to the World - Event Notice",
       "vendor": "Strategy",
@@ -10272,51 +11703,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Jensen Huang Is Back, but Korea's AI Supply Chain Puzzle Remains - Seoul Economic Daily",
-      "vendor": "Seoul Economic Daily (compute)",
-      "url": "https://en.sedaily.com/business/2026/11/24/jensen-huang-is-back-but-koreas-ai-supply-chain-puzzle",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:12:57.092726-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "U.S. Physical AI Robot Fund Courts Korean Institutional Investors - Seoul Economic Daily",
-      "vendor": "Seoul Economic Daily (compute)",
-      "url": "https://en.sedaily.com/economy/2026/11/24/us-physical-ai-robot-fund-courts-korean-institutional",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:12:56.224763-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Dell Raises Annual Revenue Outlook by $10 Billion on Record AI Server Orders - Seoul Economic Daily",
-      "vendor": "Seoul Economic Daily (compute)",
-      "url": "https://en.sedaily.com/world/2026/11/25/dell-raises-annual-revenue-outlook-by-10-billion-on-record",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:12:55.307063-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Trump's Push to Reinstate Nvidia CEO Draws Fire From Both Parties - Seoul Economic Daily",
-      "vendor": "Seoul Economic Daily (compute)",
-      "url": "https://en.sedaily.com/world/2026/11/25/trumps-push-to-reinstate-nvidia-ceo-draws-fire-from-both",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:12:54.437095-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nvidia's Jensen Huang Returns as CEO 11 Days After Resigning - Seoul Economic Daily",
-      "vendor": "Seoul Economic Daily (compute)",
-      "url": "https://en.sedaily.com/finance/2026/11/24/nvidias-jensen-huang-returns-as-ceo-11-days-after-resigning",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:12:53.524897-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Should the auditor or the AI go first? UK audit splits on agents - Resultsense",
       "vendor": "Big Four on AI (accounting)",
       "url": "https://www.resultsense.com/insights/2026-11-24-ai-audit-big-four-mid-tier-regulator/",
@@ -10515,15 +11901,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "OpenAI to process AI requests within India for businesses with data localisation needs - ET CIO",
-      "vendor": "cio.economictimes.indiatimes.com",
-      "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/openai-to-process-ai-requests-within-india-for-businesses-with-data-localisation-needs/135764067",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:11:55.933707-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "AI Supercast Test Aug 6 - SD Times",
       "vendor": "event.sdtimes.com",
       "url": "https://event.sdtimes.com/ai-supercast-test-aug-6",
@@ -10602,15 +11979,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-24T21:11:20.438357-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "60% of Code Is AI-Generated—Are We in Trouble? - DevOps.com",
-      "vendor": "devops.com",
-      "url": "https://devops.com/60-of-code-is-ai-generated-are-we-in-trouble",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:11:19.127353-06:00"
     },
     {
       "kind": "vendor-news",
@@ -11313,33 +12681,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-24T21:09:32.768927-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "U.S. stocks surge as Nvidia's Huang reinstatement reignites AI trade - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/20261124/2793b9da4cba4d649a0b7d0303b5354f/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:09:31.519419-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Malaysia considering measures, response mechanism for high-risk AI, says official - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/asiapacific/20261124/9428d015fc1947c2aee674fe3edfaff4/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:09:30.618037-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China launches AI media training in Kenya to boost digital cooperation - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/20261125/e3afbc24dd064046a70d4c587e64d6c5/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-24T21:09:29.74463-06:00"
     },
     {
       "kind": "vendor-news",
@@ -12540,15 +13881,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "U.S. Sanctions Inadvertently to Strengthen Chinese AI Chip Firms’ Hold on Legacy Markets - Businesskorea",
-      "vendor": "BusinessKorea (compute)",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=218703",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:22:31.558371-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "KPMG AI audit pilot finds agents asked deeper questions than humans - Accountancy Today",
       "vendor": "Big Four on AI (accounting)",
       "url": "https://www.accountancytoday.co.uk/2026/11/23/kpmg-ai-audit-pilot-finds-agents-asked-deeper-questions-than-human-accountants/",
@@ -12663,15 +13995,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-23T17:21:42.51642-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Matters.AI Raises $12 Million Pre-Series A to Boost Data Security Platform \u0026 US Expansion - Analytics India Magazine",
-      "vendor": "analyticsindiamag.com",
-      "url": "https://analyticsindiamag.com/ai-news/mattersai-raises-12-million-pre-series-a-to-boost-data-security-platform-and-us-expansion",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:21:41.645539-06:00"
     },
     {
       "kind": "vendor-news",
@@ -13494,33 +14817,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "S. Korea's ICT exports log triple-digit growth in October on AI chip boom - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/asiapacific/20261116/19c91285cef94a15b570c516d279ec44/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:19:31.86287-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China Focus: China leverages AI to accelerate power sector's intelligent transformation - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/20261123/f1ffda3b869642e499b1a109944f8029/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:19:30.930769-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Amazon buys Israeli startup Decart AI's tech for estimated 7.5 bln USD - Xinhua",
-      "vendor": "english.news.cn",
-      "url": "https://english.news.cn/20261124/9145b42a471b4fe8b315f15ae3749641/c.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:19:30.037751-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Gov’t launches summer activities with 46,000 places, new AI workshops - macau daily times 澳門每日時報",
       "vendor": "macaudailytimes.com.mo",
       "url": "https://macaudailytimes.com.mo/govt-launches-summer-activities-with-46000-places-new-ai-workshops.html",
@@ -13545,24 +14841,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-23T17:19:17.964382-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Europe’s Stoxx 600 rises as tech shares rebound after AI-driven rout - The Business Times",
-      "vendor": "businesstimes.com.sg",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-rises-tech-shares-rebound-after-ai-driven-rout",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:19:16.761384-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "MAS lays groundwork for AI agents to make payments, manage funds with proposed safeguards - The Business Times",
-      "vendor": "businesstimes.com.sg",
-      "url": "https://www.businesstimes.com.sg/companies-markets/mas-lays-groundwork-ai-agents-make-payments-manage-funds-proposed-safeguards",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-23T17:19:15.881135-06:00"
     },
     {
       "kind": "vendor-news",
@@ -14340,33 +15618,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Analysis: SK Hynix pushes beyond HBM with HBF and CPO - digitimes",
-      "vendor": "DigiTimes (compute)",
-      "url": "https://www.digitimes.com/news/a20260824PD216/sk-hynix-hbm-cpo-capacity-competition.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-22T21:00:06.592858-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Semiconductor Equipment Upcycle Seen Lasting Through 2028 as Front-End Makers Set for Rebound - Businesskorea",
-      "vendor": "BusinessKorea (compute)",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281683",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-22T21:00:05.445015-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "[Opening Market] KOSPI Sinks Back to 4,700 Level on AI-Led Rout - Businesskorea",
-      "vendor": "BusinessKorea (compute)",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281907",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-22T21:00:04.590448-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Nvidia Revenue More Than Doubles on AI Demand - thelec.net",
       "vendor": "TheElec (compute)",
       "url": "https://www.thelec.net/news/articleView.html?idxno=13386",
@@ -14583,15 +15834,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "‘We’ll wait and see’: Investors wary after STI sinks below 5,000 amid global AI sell-down - The Business Times",
-      "vendor": "businesstimes.com.sg",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/well-wait-and-see-investors-wary-after-sti-sinks-below-5000-amid-global-ai-sell-down",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-22T20:58:40.004469-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains - The Straits Times",
       "vendor": "straitstimes.com",
       "url": "https://www.straitstimes.com/business/alibaba-tops-revenue-estimates-on-ai-cloud-growth-profit-up-on-investment-gains",
@@ -14625,15 +15867,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-22T20:58:28.692952-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Internet regulators crack down on deceptive AI celebrity impersonation - China Daily Global Edition",
-      "vendor": "global.chinadaily.com.cn",
-      "url": "https://global.chinadaily.com.cn/a/202611/06/WS6aed9477e4b03ebf8519ad91.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-22T20:58:17.907192-06:00"
     },
     {
       "kind": "vendor-news",
@@ -15222,15 +16455,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Samsung, Google AI Glasses Pre-Orders Sell Out - Businesskorea",
-      "vendor": "BusinessKorea (compute)",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281705",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-21T19:27:22.975519-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Rambus Targets AI PCs With 9,600 MT/s Client Memory Chipset - THE ELEC, Korea Electronics Industry Media",
       "vendor": "TheElec (compute)",
       "url": "https://www.thelec.net/news/articleView.html?idxno=11793",
@@ -15381,15 +16605,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-21T19:26:33.904801-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "This Bankrupt AI Startup Was More Artificial Than Intelligent - DevOps.com",
-      "vendor": "devops.com",
-      "url": "https://devops.com/this-bankrupt-ai-startup-was-more-artificial-than-intelligent",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-21T19:26:32.537811-06:00"
     },
     {
       "kind": "vendor-news",
@@ -15858,24 +17073,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-21T19:25:19.460077-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Venture firm Flagship bets £100 million to build AI-driven drug companies in Britain - CNA",
-      "vendor": "channelnewsasia.com",
-      "url": "https://www.channelnewsasia.com/business/venture-firm-flagship-bets-ps100-million-build-ai-driven-drug-companies-in-britain-6556606",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-21T19:25:18.590382-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI arms safety: UN conference to regulate autonomous weapons ends with watered-down deal - CNA",
-      "vendor": "channelnewsasia.com",
-      "url": "https://www.channelnewsasia.com/watch/ai-arms-safety-un-conference-regulate-autonomous-weapons-ends-watered-down-deal-6571551",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-21T19:25:17.705405-06:00"
     },
     {
       "kind": "vendor-news",
@@ -16632,15 +17829,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-20T21:08:21.539498-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Undo Enables AI Agents to Diagnose Root Cause of Application Issues - DevOps.com",
-      "vendor": "devops.com",
-      "url": "https://devops.com/undo-enables-ai-agents-to-diagnose-root-cause-of-application-issues",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-20T21:08:20.398335-06:00"
     },
     {
       "kind": "vendor-news",
@@ -17778,15 +18966,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "South Korea's Startup Grants Restrict Payments for Overseas AI Tools - THE ELEC, Korea Electronics Industry Media",
-      "vendor": "TheElec (compute)",
-      "url": "https://www.thelec.net/news/articleView.html?idxno=15717",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-19T19:06:18.531788-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "KPMG says its AI auditors are nearly as good as humans - The Times",
       "vendor": "Big Four on AI (accounting)",
       "url": "https://www.thetimes.com/business/technology/article/kpmg-ai-based-audits-good-as-humans-6700tw6rf",
@@ -18174,39 +19353,12 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Stop doing isolated AI: How multiagent processes transform the supply chain - NTT Data",
-      "vendor": "nttdata.com",
-      "url": "https://www.nttdata.com/en-hk/insights/blog/stop-doing-isolated-ai-how-multiagent-processes-transform-the-supply-chain",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-19T19:04:27.490536-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Outlook, FAA, bank outage, oh my! How to practice 'cyber hygiene' in the AI age - Dallas News",
       "vendor": "dallasnews.com",
       "url": "https://www.dallasnews.com/business/technology/article/practice-cyber-hygiene-ai-age-22538321.php",
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-19T19:04:26.58332-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "A new generation of AI-native industry solutions - NTT Data",
-      "vendor": "nttdata.com",
-      "url": "https://www.nttdata.com/en-us/news/2026/a-new-generation-of-ai-native-industry-solutions",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-19T19:04:25.68976-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "A new generation of AI-native industry solutions - NTT Data",
-      "vendor": "nttdata.com",
-      "url": "https://www.nttdata.com/en-ph/news/2026/a-new-generation-of-ai-native-industry-solutions",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-19T19:04:24.814203-06:00"
     },
     {
       "kind": "vendor-news",
@@ -18513,15 +19665,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-19T19:03:07.362678-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Perplexity Launches Orchestrator API for Failover and Model Routing",
-      "vendor": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/19/perplexity-orchestrator-api-failover-model-routing/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-19T19:03:07.358934-06:00"
     },
     {
       "kind": "vendor-news",
@@ -19029,15 +20172,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Beyond General-Purpose AI - TechGig",
-      "vendor": "techgig.com",
-      "url": "https://techgig.com/beyond-general-purpose-ai",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-18T21:13:03.728908-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Cloudflare proposes Agent Development Lifecycle for AI-driven engineering - TechGig",
       "vendor": "TechGig (coverage)",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUlnVk93TE5ReG9aWmpTeV9WamhTNFBMWktzWF81RDNQS25mMVFjUmNqYlBuSGMxdTBOM18tcUpLSlVfTnZXR3VSREJJYW5RRW5qcEVoT0NGeVNJNnF0R0ZqV213R2NXMnE2b0p4bWZGZWwzRW9fTVgwc2k0cEtMMV9JTWZMWjh6YXMtYjk5X3QyYTBBd213NFFVZnBHSWJhckxkenFTTGhpbkE0N0h6cA?oc=5",
@@ -19395,15 +20529,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-18T21:11:49.816962-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "The science and engineering behind NTT DATA AI for Insurance - NTT Data",
-      "vendor": "nttdata.com",
-      "url": "https://www.nttdata.com/en-gb/news/2026/the-science-and-engineering-behind-ntt-data-ai-for-insurance",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-18T21:11:48.947003-06:00"
     },
     {
       "kind": "vendor-news",
@@ -20667,15 +21792,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Aero Vodochody transforms training with AI assistant, Wingman - NTT Data",
-      "vendor": "nttdata.com",
-      "url": "https://www.nttdata.com/en-us/insights/case-studies/aero-vodochody-ai-assistant-improves-training",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:14:20.473211-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "IIT Jammu, NTT DATA To Establish AI Centre Of Excellence - BW Education",
       "vendor": "bweducation.com",
       "url": "https://www.bweducation.com/article/iit-jammu-ntt-data-to-establish-ai-centre-of-excellence-634042",
@@ -20820,42 +21936,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Russian student: AI makes learning Chinese easier - China Daily",
-      "vendor": "chinadaily.com.cn",
-      "url": "https://www.chinadaily.com.cn/a/202611/17/WS6afbebbbe4b03ebf8519cdd2.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:13:47.201124-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "AI conference bridges academia and industry - China Daily",
-      "vendor": "chinadaily.com.cn",
-      "url": "https://www.chinadaily.com.cn/a/202611/17/WS6afc2474e4b03ebf8519cf20.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:13:45.03738-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Bridging the divide: how education and AI can build a shared future - China Daily",
-      "vendor": "chinadaily.com.cn",
-      "url": "https://www.chinadaily.com.cn/a/202611/18/WS6afd1691e4b03ebf8519d22e.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:13:43.164111-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Changsha forum: UNESCO official says AI should serve culture - China Daily",
-      "vendor": "chinadaily.com.cn",
-      "url": "https://www.chinadaily.com.cn/a/202611/17/WS6afc4ba3e4b03ebf8519cfa7.html",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:13:42.164361-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "The Nvidia scandal is heightening America’s AI rivalry with China ahead of Trump’s visit - macau daily times 澳門每日時報",
       "vendor": "macaudailytimes.com.mo",
       "url": "https://macaudailytimes.com.mo/the-nvidia-scandal-is-heightening-americas-ai-rivalry-with-china-ahead-of-trumps-visit.html",
@@ -20961,15 +22041,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-17T21:12:20.78545-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "How Harvey Nash is embracing ‘Citizen AI’ for faster experimentation and adoption - Computing UK",
-      "vendor": "computing.co.uk",
-      "url": "https://www.computing.co.uk/opinion/2026/embracing-citizen-ai-for-experimentation-adoption",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-17T21:12:19.847763-06:00"
     },
     {
       "kind": "vendor-news",
@@ -22104,24 +23175,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-16T21:04:01.500891-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Google Slashes Vulnerability Disclosure Window As Ai Speeds Attacks - Computing UK",
-      "vendor": "computing.co.uk",
-      "url": "https://www.computing.co.uk/tag/undefined/news/2026/security/google-slashes-vulnerability-disclosure-window-as-ai-speeds-attacks",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-16T21:04:00.462375-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Google slashes vulnerability disclosure window as AI speeds attacks - Computing UK",
-      "vendor": "computing.co.uk",
-      "url": "https://www.computing.co.uk/news/2026/security/google-slashes-vulnerability-disclosure-window-as-ai-speeds-attacks",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-16T21:03:59.539717-06:00"
     },
     {
       "kind": "vendor-news",
@@ -23277,24 +24330,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Undergraduate generates 2 million yuan with AI-powered animated series - Global Times",
-      "vendor": "globaltimes.cn",
-      "url": "https://www.globaltimes.cn/page/202611/1374253.shtml",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-14T21:39:49.986362-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "GT Voice: AI jitters in US raise stakes in China for S.Korea chip firms - Global Times",
-      "vendor": "globaltimes.cn",
-      "url": "https://www.globaltimes.cn/page/202611/1374191.shtml",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-14T21:39:49.065052-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "HK 'needs to step up act on AI laws on porn and scams' - RTHK News",
       "vendor": "news.rthk.hk",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1877814-20261114.htm",
@@ -23925,24 +24960,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Unitree ties up with oil giant, AI startup to develop embodied AI robots for oilfields, refineries - Global Times",
-      "vendor": "globaltimes.cn",
-      "url": "https://www.globaltimes.cn/page/202611/1373817.shtml",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-13T21:08:33.478494-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "With less than a week left, AI assistants, multilingual translation terminals and driverless shuttles appear in Shenzhen to greet visitors - Global Times",
-      "vendor": "globaltimes.cn",
-      "url": "https://www.globaltimes.cn/page/202611/1374259.shtml",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-13T21:08:32.573471-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "AI deepfake ‘news anchors’ found in pro-China footage on social media, research firm says - Hong Kong Free Press HKFP",
       "vendor": "hongkongfp.com",
       "url": "https://hongkongfp.com/2023/02/08/ai-deepfake-news-anchors-found-in-pro-china-footage-on-social-media-research-firm-says/",
@@ -24516,15 +25533,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-12T21:05:17.479189-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Cloudflare Cuts Astro GitHub Issues by 85% with AI Agents - infoq.com",
-      "vendor": "infoq.com",
-      "url": "https://www.infoq.com/news/2026/08/cloudflare-astro-ai-agents/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-12T21:04:10.611109-06:00"
     },
     {
       "kind": "vendor-news",
@@ -27381,15 +28389,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Economists, Tech Leaders Warn AI Could Bring 'Large-Scale Job Displacement' and Other Risks - CPA Practice Advisor",
-      "vendor": "CPA Practice Advisor (accounting)",
-      "url": "https://www.cpapracticeadvisor.com/2026/07/15/economists-tech-leaders-warn-ai-could-bring-large-scale-job-displacement-and-other-risks/186699/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-09T21:11:38.528681-06:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "IRS official signals additional guidance on AI, practitioner fees - Journal of Accountancy",
       "vendor": "Journal of Accountancy (accounting)",
       "url": "https://www.journalofaccountancy.com/news/2026/nov/irs-official-signals-additional-guidance-on-ai-practitioner-fees/",
@@ -29982,15 +30981,6 @@
     },
     {
       "kind": "press",
-      "name": "DesignRush Podcast Launches HigherVisibility Discussion on Buyer Trust in Google and AI Search",
-      "vendor": "Google",
-      "url": "https://www.newsfilecorp.com/release/322671/DesignRush-Podcast-Launches-HigherVisibility-Discussion-on-Buyer-Trust-in-Google-and-AI-Search",
-      "summary": "Miami, Florida--(Newsfile Corp. - November 5, 2026) - DesignRush has released a new episode of the DesignRush Podcast featuring Adam Heitzman, Co-Founder and Managing Partner at HigherVisibility, who discussed why high Google rankings do not always translate into sales and how AI search is",
-      "source": "press",
-      "discovered_at": "2026-11-05T12:05:12.963076-06:00"
-    },
-    {
-      "kind": "press",
       "name": "Customer Paradigm Makes DesignRush's Top 10 AI Companies in Colorado List",
       "vendor": "Colorado",
       "url": "https://www.newsfilecorp.com/release/322264/Customer-Paradigm-Makes-DesignRushs-Top-10-AI-Companies-in-Colorado-List",
@@ -30330,15 +31320,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-04T21:23:24.897176-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "CoreWeave IREN and Nebius Stocks Sink as Election Results Spark AI Data Center Fears - TradingView",
-      "vendor": "tradingview.com",
-      "url": "https://www.tradingview.com/news/gurufocus:da0c4bec5094b:0-coreweave-iren-and-nebius-stocks-sink-as-election-results-spark-ai-data-center-fears/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-04T21:23:24.018695-06:00"
     },
     {
       "kind": "vendor-news",
@@ -30852,15 +31833,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-03T21:14:06.289837-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Introducing the Nebius Agents Blueprint: open architecture for production-ready AI agents - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/blog/posts/introducing-the-nebius-agents-blueprint",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-03T21:14:05.163229-06:00"
     },
     {
       "kind": "vendor-news",
@@ -31944,15 +32916,6 @@
     },
     {
       "kind": "press",
-      "name": "D. Boral Capital Acted as Sole Bookrunner to SPACCircle Acquisition Corp. (Nasdaq: SCQCU) in Connection with its $100,000,000 Initial Public Offering",
-      "vendor": "Nasdaq",
-      "url": "https://www.newswire.com/news/d-boral-capital-acted-as-sole-bookrunner-to-spaccircle-acquisition-corp-nasdaq",
-      "summary": "",
-      "source": "press",
-      "discovered_at": "2026-11-02T12:04:30.616384-06:00"
-    },
-    {
-      "kind": "press",
       "name": "Menhaden \"Miss the Target\" Soundbite Leaves Out the Full Story",
       "vendor": "Target",
       "url": "https://www.newswire.com/news/menhaden-miss-the-target-soundbite-leaves-out-the-full-story-22880774",
@@ -32157,24 +33120,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-11-01T21:14:26.075479-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nebius expands in UK with more NVIDIA-powered infrastructure, more customers, and more cloud capabilities for agentic and enterprise AI - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/newsroom/nebius-expands-in-uk-with-more-nvidia-powered-infrastructure-more-customers-and-more-cloud-capabilities-for-agentic-and-enterprise-ai",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-01T21:14:23.816784-06:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nebius AI Cloud Office Hours: Building Physical AI Applications - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/events/webinar-cloud-office-hours-sept",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-11-01T21:14:22.928745-06:00"
     },
     {
       "kind": "vendor-news",
@@ -32805,15 +33750,6 @@
       "summary": "[Hitachi-Ota City] \"Hitachi Aki Soba Festival\" - Hitachio Tabi Stamp Rally \u0026 Mystery-Solving Event [Image 1: https://prcdn.freetls.fastly.net/release_image/120863/84/120863-84-ec10c99506...]",
       "source": "press",
       "discovered_at": "2026-10-31T05:03:04.387692-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "The partial demerger of UPM-Kymmene Corporation has been registered; WISA Group Plc to be listed on Nasdaq Helsinki",
-      "vendor": "Nasdaq",
-      "url": "https://news.cision.com/upm-kymmene-oyj/r/the-partial-demerger-of-upm-kymmene-corporation-has-been-registered--wisa-group-plc-to-be-listed-on-,c4417826",
-      "summary": "UPM-Kymmene Corporation Stock Exchange Release (Other information disclosed according to the rules of the exchange) October 31, 2026 at 9:00 EET The partial demerger of UPM-Kymmene Corporation has been registered; WISA Group Plc to be listed on Nasdaq Helsinki The completion of the partial demerger",
-      "source": "press",
-      "discovered_at": "2026-10-31T05:02:48.359552-05:00"
     },
     {
       "kind": "paper",
@@ -34140,15 +35076,6 @@
     },
     {
       "kind": "press",
-      "name": "How AI drones are influencing the course of the Ukraine war",
-      "vendor": "wvia.org",
-      "url": "https://www.wvia.org/news/2026-10-29/how-ai-drones-are-influencing-the-course-of-the-ukraine-war",
-      "summary": "Artificial intelligence is making drones faster and more capable. Russia and Ukraine both use AI-powered drones, and Ukrainian President Volodymyr Zelenskyy has warned that AI could lead decisions on the battlefield as soon as next year.",
-      "source": "press",
-      "discovered_at": "2026-10-29T13:12:45.181429-05:00"
-    },
-    {
-      "kind": "press",
       "name": "Survey Outlines Government’s Progress on Modernization, AI",
       "vendor": "govtech.com",
       "url": "https://www.govtech.com/artificial-intelligence/survey-outlines-governments-progress-on-modernization-ai",
@@ -35046,15 +35973,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-10-28T13:21:05.480194-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Authorities Target Loan Agencies Over AI-Driven Phone Harassment - Sixth Tone",
-      "vendor": "sixthtone.com",
-      "url": "https://www.sixthtone.com/news/1013770/authorities-target-loan-agencies-over-ai-driven-phone-harassment",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-28T13:21:00.517105-05:00"
     },
     {
       "kind": "vendor-news",
@@ -36531,15 +37449,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-10-26T21:13:32.863509-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nebius introduces business model to scale AI cloud globally through infrastructure partnerships - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/newsroom/nebius-introduces-business-model-to-scale-ai-cloud-globally-through-infrastructure-partnerships",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-26T21:13:31.639531-05:00"
     },
     {
       "kind": "vendor-news",
@@ -39369,15 +40278,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Together AI at NVIDIA GTC 2026: Explore our latest innovations across research and products - Together AI",
-      "vendor": "together.ai",
-      "url": "https://www.together.ai/blog/together-ai-at-nvidia-gtc-2026",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-25T07:24:36.798294-05:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Seeing smarter: TCL CSOT brings together AI-driven thinking and APEX Pixel innovation - TechCrunch",
       "vendor": "techcrunch.com",
       "url": "https://techcrunch.com/sponsor/tcl/seeing-smarter-tcl-csot-brings-together-ai-driven-thinking-and-apex-pixel-innovation/",
@@ -39432,24 +40332,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "Introducing the Nebius AI Builder Program: build AI systems you own on an open, independent stack - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/blog/posts/introducing-the-nebius-ai-builder-program",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-25T07:24:09.82061-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nebius AI Cloud: Q3 2026 updates - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/blog/posts/compute-cloud-platform-q3-2026",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-25T07:24:08.890158-05:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "Can Nebius' Open Compute Pricing Strengthen Its AI Cloud Growth? - Zacks Investment Research",
       "vendor": "zacks.com",
       "url": "https://www.zacks.com/stock/news/3012518/can-nebius-open-compute-pricing-strengthen-its-ai-cloud-growth",
@@ -39465,15 +40347,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-10-25T07:24:06.143933-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Open-source NVIDIA Run:ai is now available on Nebius AI Cloud Applications - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/blog/posts/nvidia-run-ai-open-source-nebius-applications",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-25T07:24:03.325948-05:00"
     },
     {
       "kind": "vendor-news",
@@ -39510,15 +40383,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-10-25T07:23:57.936641-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud - Nebius",
-      "vendor": "nebius.com",
-      "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-25T07:23:57.060887-05:00"
     },
     {
       "kind": "vendor-news",
@@ -40593,15 +41457,6 @@
     },
     {
       "kind": "paper",
-      "name": "TRACE: Rollout-Guided Quantization-Aware Training for FP4 Reinforcement Learning of MoE Language Models",
-      "vendor": "Alibaba",
-      "url": "https://doi.org/10.48550/arxiv.2610.07767",
-      "summary": null,
-      "source": "openalex",
-      "discovered_at": "2026-10-24T14:50:22.25628-05:00"
-    },
-    {
-      "kind": "paper",
       "name": "Learning consistent molecular mechanics force fields from first principles",
       "vendor": "Max Planck",
       "url": "https://doi.org/10.48550/arxiv.2610.08020",
@@ -41187,42 +42042,6 @@
     },
     {
       "kind": "vendor-news",
-      "name": "University of Hong Kong professor steps down from associate deanship after AI-generated references scandal - Hong Kong Free Press HKFP",
-      "vendor": "hongkongfp.com",
-      "url": "https://hongkongfp.com/2025/12/18/university-of-hong-kong-professor-steps-down-from-associate-deanship-after-ai-generated-references-scandal/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-23T13:26:39.939288-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "Hong Kong exploring legislation against AI ‘deepfake’ porn, security minister says - Hong Kong Free Press HKFP",
-      "vendor": "hongkongfp.com",
-      "url": "https://hongkongfp.com/2025/09/23/hong-kong-exploring-legislation-against-ai-deepfake-porn-security-minister-says/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-23T13:26:39.054807-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China’s first AI film hits cinemas but ticket sales lag - Hong Kong Free Press HKFP",
-      "vendor": "hongkongfp.com",
-      "url": "https://hongkongfp.com/2026/10/23/chinas-first-ai-film-hits-cinemas-but-ticket-sales-lag/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-23T13:26:38.190176-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China’s DeepSeek releases long-awaited new AI model - Hong Kong Free Press HKFP",
-      "vendor": "hongkongfp.com",
-      "url": "https://hongkongfp.com/2026/04/24/chinas-deepseek-releases-long-awaited-new-ai-model/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-23T13:26:37.318925-05:00"
-    },
-    {
-      "kind": "vendor-news",
       "name": "NAVER Unveils Its Service Lineup Powered by “HyperCLOVA X,” Marking Hyperscale AI Ecosystem Expansion - NAVERCorp.",
       "vendor": "navercorp.com",
       "url": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=31243",
@@ -41508,15 +42327,6 @@
       "summary": null,
       "source": "rss",
       "discovered_at": "2026-10-22T13:20:21.512831-05:00"
-    },
-    {
-      "kind": "vendor-news",
-      "name": "China proposes measures to manage generative AI services - Reuters",
-      "vendor": "reuters.com",
-      "url": "https://www.reuters.com/technology/china-releases-draft-measures-managing-generative-artificial-intelligence-2023-04-11/",
-      "summary": null,
-      "source": "rss",
-      "discovered_at": "2026-10-22T13:20:20.659083-05:00"
     },
     {
       "kind": "vendor-news",
@@ -43554,10 +44364,10 @@
     },
     {
       "kind": "press",
-      "name": "Students to compete in Miss Troy University Oct. 15",
-      "vendor": "Troy University",
-      "url": "https://today.troy.edu/news/students-to-compete-in-miss-troy-university-oct-15/",
-      "summary": "Students to compete in Miss Troy University Oct. 15 - Troy Today Skip to content Nineteen students are competing for the title of \"Miss Troy University\" Nineteen Troy University students will compete for the title of Miss Troy University on Thursday, Oct. 15. The pageant will start at 6 p.m. in the Trojan Center Theater on the Troy Campus. Admission is $10. The winner will serve as the University’s ambassador and compete for the title of Miss Alabama. Candidates will be judged in five areas: a private interview, on-stage conversation, health and fitness, talent and evening gown. A live stream of the pageant will be available through TrojanVision. To purchase tickets in advance, visit  https://www.etix.com/ticket/p/59802392/miss-troy-university-troy-trojan-center-theater . Candidates in this year’s pageant are: Gracie Arnold, a sophomore communication arts major minoring in public relations and advertising from Wetumpka, Alabama. Her social impact platform is “Give Us a Stage,” and her ",
+      "name": "DXC and LangChain boost agentic AI control frameworks for critical IT operations",
+      "vendor": "LangChain",
+      "url": "https://www.prnewswire.com/news-releases/dxc-et-langchain-stimulent-les-cadres-de-controle-dia-agentique-pour-les-operations-informatiques-critiques-302908177.html",
+      "summary": "DXC and LangChain boost agentic AI control frameworks for critical IT operations Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. This partnership combines DXC's decades of experience in operating critical enterprise systems with LangChain's technology for the safe and secure management of AI agent control frameworks Built on LangChain's open-source LangGraph runtime, DXC OASIS is being deployed to reach 125 customer environments in regulated sectors and across multiple geographies. Across 500 measured use cases, OASIS reduced resolution time by 95% on average, with diagnostic accuracy of 92% or higher. ASHBURN, Virginia, October 14, 2026 /PRNewswire/ -- DXC T",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
@@ -43572,55 +44382,10 @@
     },
     {
       "kind": "press",
-      "name": "Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships",
-      "vendor": "DigitalOcean",
-      "url": "https://www.digitalocean.com/blog/introducing-signals-and-simulations",
-      "summary": "Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships By DigitalOcean Updated: October 12, 2026 6 min read Back to blog home You ship an agent. It mostly works. Then the feedback loop becomes a support ticket: a user got the wrong answer, a tool call looped four times, a refund went out that shouldn’t have. Standard observability tells you the system was up and the latency was fine. It can’t tell you the agent chose the wrong tool, used stale context, or made a frustrated user give up. And when you do find the problem, writing realistic test cases to validate a fix means hours of digging through traces or inventing scenarios you hope resemble reality. Today we’re launching tw",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure",
-      "vendor": "DigitalOcean",
-      "url": "https://www.digitalocean.com/blog/introducing-insights",
-      "summary": "Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure By Shridhar Pandey Updated: October 12, 2026 4 min read Back to blog home Coding agents have changed how fast teams ship, and more of the software they ship now includes agents. A production agent spans model calls, routing decisions, tools, and the infrastructure underneath. When an agent run slows down or fails, the cause could be anywhere in that chain, and the evidence is split across separate logs, metrics, traces, and consoles. Applications running on DigitalOcean Kubernetes (DOKS) or App Platform have the same problem: a spike in a metric sends teams searching through logs in another. Connecting those signals often means building and maintaining integrations themselves or instrumenting ",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents",
-      "vendor": "DigitalOcean",
-      "url": "https://www.digitalocean.com/blog/introducing-agent-data-services",
-      "summary": "Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents By DigitalOcean Published: October 12, 2026 5 min read Back to blog home Agents are only as capable as the context they can reach. An agent with reliable access to the right information makes decisions grounded in fact; one without it guesses. And the work agents produce is itself a critical asset: every execution trace, intermediate result, and outcome is the raw material teams need to evaluate, debug, and improve them. In practice, that context is scattered across documents, video and audio libraries, operational databases, and execution logs, each with its own format, access pattern, and freshness guarantees. Making it usable means building and maintaining transcription jobs, indexing pipelines, and sync scripts, and keeping them coherent as the sourc",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Lewis \u0026 Ellis Builds Diversified Insurance Services Platform with Acquisition of Alan Gray",
-      "vendor": "ELLIS",
-      "url": "https://www.globenewswire.com/news-release/2026/10/14/3380740/0/en/lewis-ellis-builds-diversified-insurance-services-platform-with-acquisition-of-alan-gray.html",
-      "summary": "Third add-on acquisition since partnering with Novacap adds claims, litigation support and run-off expertise to Lewis \u0026 Ellis’s diversified insurance services platform Third add-on acquisition since partnering with Novacap adds claims, litigation support and run-off expertise to Lewis \u0026 Ellis’s",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
-      "vendor": "Gamma",
-      "url": "https://www.globenewswire.com/news-release/2026/10/15/3381444/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
-      "summary": "",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
-      "vendor": "Gamma",
-      "url": "https://www.globenewswire.com/news-release/2026/10/16/3382457/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
-      "summary": "",
+      "name": "Ontinue Threat Intelligence Report Finds Nearly One-Third of Organizations Targeted by Fake IT Support Scams on Microsoft Teams",
+      "vendor": "Microsoft",
+      "url": "https://www.prnewswire.com/news-releases/ontinue-threat-intelligence-report-finds-nearly-one-third-of-organizations-targeted-by-fake-it-support-scams-on-microsoft-teams-302906391.html",
+      "summary": "Ontinue Threat Intelligence Report Finds Nearly One-Third of Organizations Targeted by Fake IT Support Scams on Microsoft Teams Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. 1H 2026 Research Reveals Growing Abuse of Trusted Identities, Collaboration Platforms, and Business Workflows as Attackers Scale Operations while Reducing the Cost of Attack ZÜRICH, Switzerland , Oct. 13, 2026 /PRNewswire/ -- Ontinue , a leading MXDR partner providing nonstop managed security operations through its Agentic SOC, today released its 1H 2026 Threat Intelligence Report  revealing that approximately 30% of monitored organizations experienced at least one fake IT support impersonation attempt through Microsoft Teams during the first half of 2026. The report also found that attackers are increasingly ",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
@@ -43644,19 +44409,82 @@
     },
     {
       "kind": "press",
-      "name": "DXC and LangChain drive the development of agent-based AI solutions for business-critical IT processes",
-      "vendor": "LangChain",
-      "url": "https://www.prnewswire.com/news-releases/dxc-und-langchain-treiben-die-entwicklung-agentenbasierter-ki-losungen-fur-geschaftskritische-it-ablaufe-voran-302908169.html",
-      "summary": "DXC und LangChain treiben die Entwicklung agentenbasierter KI-Lösungen für geschäftskritische IT-Abläufe voran Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. Die Partnerschaft vereint die jahrzehntelange Erfahrung von DXC im Betrieb geschäftskritischer Unternehmenssysteme mit der Technologie von LangChain für die sichere und zuverlässige Verwaltung von KI-Agenten-Harnesses DXC OASIS, das auf der Open-Source-Laufzeitumgebung „LangGraph\" von LangChain basiert, wird derzeit auf 125 Kundenumgebungen in regulierten Branchen und verschiedenen Regionen ausgeweitet Bei 500 untersuchten Anwendungsfällen hat OASIS die Lösungszeit um durchschnittlich 95 % verkürzt, bei einer Diagnosegenauigkeit von 92 % oder mehr ASHBURN, Va. , 14. Oktober 2026 /PRNewswire/ -- DXC Technology (NYSE: DXC ), ein",
+      "name": "SwitchBot and Nanoleaf Bring Comprehensive Support for Apple HomeView Across the Connected Home",
+      "vendor": "Apple",
+      "url": "https://www.prnewswire.com/news-releases/switchbot-and-nanoleaf-bring-comprehensive-support-for-apple-homeview-across-the-connected-home-302908681.html",
+      "summary": "SwitchBot and Nanoleaf Bring Comprehensive Support for Apple HomeView Across the Connected Home Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. TOKYO , Oct. 14, 2026 /PRNewswire/ -- Joining forces, SwitchBot and Nanoleaf today announced a dedicated smart home experience featuring compatible SwitchBot and Nanoleaf devices via Apple HomeView. The experience demonstrates how products from both brands can come together through Apple HomeView for more connected living, room by room. Continue Reading SwitchBot and Nanoleaf for Apple HomeView Through Apple HomeView, users can control compatible curtains, blinds, locks, lights, appliances, and other devices, check the status of their home, and create scenes that bring products from both brands into a single routine. With the introduction of",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
     {
       "kind": "press",
-      "name": "DXC and LangChain boost agentic AI control frameworks for critical IT operations",
+      "name": "ROKFORM Introduces iPhone Duo Rugged Case For Apple's First Foldable iPhone",
+      "vendor": "Apple",
+      "url": "https://www.prnewswire.com/news-releases/rokform-introduces-iphone-duo-rugged-case-for-apples-first-foldable-iphone-302910756.html",
+      "summary": "ROKFORM Introduces iPhone Duo Rugged Case For Apple's First Foldable iPhone Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. IRVINE, Calif. , Oct. 16, 2026 /PRNewswire/ -- ROKFORM today introduced the iPhone Duo Rugged Case for Apple's first foldable iPhone, featuring powerful MAGMAX™ magnets that deliver 2–3 times the magnetic holding power of standard cases and compatibility with ROKFORM's extensive twist-lock and magnetic mounting ecosystem. Continue Reading ROKFORM's iPhone Duo Rugged Case for Apple's first foldable iPhone features powerful MAGMAX™ magnets that deliver 2-3 times the magnetic holding power of standard cases and compatibility with ROKFORM's extensive twist-lock and magnetic mounting ecosystem. ROKFORM's iPhone Duo Rugged Case for Apple's first foldable iPhone featu",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents",
+      "vendor": "DigitalOcean",
+      "url": "https://www.digitalocean.com/blog/introducing-agent-data-services",
+      "summary": "Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Agent Data Services: The Data Foundation for Agents By DigitalOcean Published: October 12, 2026 5 min read Back to blog home Agents are only as capable as the context they can reach. An agent with reliable access to the right information makes decisions grounded in fact; one without it guesses. And the work agents produce is itself a critical asset: every execution trace, intermediate result, and outcome is the raw material teams need to evaluate, debug, and improve them. In practice, that context is scattered across documents, video and audio libraries, operational databases, and execution logs, each with its own format, access pattern, and freshness guarantees. Making it usable means building and maintaining transcription jobs, indexing pipelines, and sync scripts, and keeping them coherent as the sourc",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships",
+      "vendor": "DigitalOcean",
+      "url": "https://www.digitalocean.com/blog/introducing-signals-and-simulations",
+      "summary": "Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Signals and Simulations: see how your agents and models really behave in production, then test the fix before it ships By DigitalOcean Updated: October 12, 2026 6 min read Back to blog home You ship an agent. It mostly works. Then the feedback loop becomes a support ticket: a user got the wrong answer, a tool call looped four times, a refund went out that shouldn’t have. Standard observability tells you the system was up and the latency was fine. It can’t tell you the agent chose the wrong tool, used stale context, or made a frustrated user give up. And when you do find the problem, writing realistic test cases to validate a fix means hours of digging through traces or inventing scenarios you hope resemble reality. Today we’re launching tw",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure",
+      "vendor": "DigitalOcean",
+      "url": "https://www.digitalocean.com/blog/introducing-insights",
+      "summary": "Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure | DigitalOcean Log in Sign up © 2026 DigitalOcean, LLC. Sitemap . Product updates Introducing DigitalOcean Insights: Built-in Observability for Your Agents, Applications, and Infrastructure By Shridhar Pandey Updated: October 12, 2026 4 min read Back to blog home Coding agents have changed how fast teams ship, and more of the software they ship now includes agents. A production agent spans model calls, routing decisions, tools, and the infrastructure underneath. When an agent run slows down or fails, the cause could be anywhere in that chain, and the evidence is split across separate logs, metrics, traces, and consoles. Applications running on DigitalOcean Kubernetes (DOKS) or App Platform have the same problem: a spike in a metric sends teams searching through logs in another. Connecting those signals often means building and maintaining integrations themselves or instrumenting ",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Press review of April for week 40 of the year 2026",
+      "vendor": "April",
+      "url": "https://www.april.org/revue-de-presse-de-l-april-pour-la-semaine-40-de-l-annee-2026",
+      "summary": "Press review from April for week 40 of the year 2026 | April User login Username: * Password: * Request new password The association Resources Our positions Activities Topics Wiki Shop Help us Home › Press review from April for week 40 of the year 2026 Submitted by echarpentier on 5 October, 2026 - 11:18 in Free Software Press article --\u003e This press review on the Internet is part of the monitoring work carried out by April as part of its action to defend and promote free software. The positions expressed in the articles are those of their authors and do not necessarily reflect those of April. [Silicon.fr] 15 open source tools to put in your AI toolbox [ZDNET] Free and open source express: AI vs Adullact, iNaturalist, Atos, agricultural commons [ZDNET] 5 reasons why Linux will truly dominate the future of desktop computing [Silicon.fr] 15 open source tools to put in your AI toolbox ✍ Clément Bohic, on Wednesday",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Lewis \u0026 Ellis Builds Diversified Insurance Services Platform with Acquisition of Alan Gray",
+      "vendor": "ELLIS",
+      "url": "https://www.globenewswire.com/news-release/2026/10/14/3380740/0/en/lewis-ellis-builds-diversified-insurance-services-platform-with-acquisition-of-alan-gray.html",
+      "summary": "Third add-on acquisition since partnering with Novacap adds claims, litigation support and run-off expertise to Lewis \u0026 Ellis’s diversified insurance services platform Third add-on acquisition since partnering with Novacap adds claims, litigation support and run-off expertise to Lewis \u0026 Ellis’s",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "April General Assembly - lightning talks - April Camp",
+      "vendor": "April",
+      "url": "https://www.april.org/assemblee-generale-de-l-april-conferences-eclairs-april-camp",
+      "summary": "April General Assembly - lightning talks - April Camp | April User login Username: * Password: * Request new password The association Resources Our positions Activities Topics Wiki Shop Help us Home › April General Assembly - lightning talks - April Camp Submitted by fcouchet on 12 October, 2026 - 15:56 in The association --\u003e Start: 27 March 2027 - 10:00 End: 27 March 2027 - 19:00 Save the date: The next April General Assembly will take place on Saturday 27 March 2027 from 2:00 pm to 6:00 pm in Paris, with video broadcast. The General Assembly is reserved for April members. In the morning, a session of lightning talks is planned, open to everyone. And on Sunday 28 March there will be an April Camp, open to everyone. Practical details, programme, registration will be announced in early 2027. April General Assembly The April General Assembly will take place on Saturday 27 March 2027 from 2:00 pm to 6:00 pm at the Faculty of Science and Engineering, 4, place Jussieu 75005 Paris with di",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "DXC and LangChain drive the development of agent-based AI solutions for business-critical IT processes",
       "vendor": "LangChain",
-      "url": "https://www.prnewswire.com/news-releases/dxc-et-langchain-stimulent-les-cadres-de-controle-dia-agentique-pour-les-operations-informatiques-critiques-302908177.html",
-      "summary": "DXC and LangChain boost agentic AI control frameworks for critical IT operations Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. This partnership combines DXC's decades of experience in operating critical enterprise systems with LangChain's technology for the safe and secure management of AI agent control frameworks Built on LangChain's open-source LangGraph runtime, DXC OASIS is being deployed to reach 125 customer environments in regulated sectors and across multiple geographies. Across 500 measured use cases, OASIS reduced resolution time by 95% on average, with diagnostic accuracy of 92% or higher. ASHBURN, Virginia, October 14, 2026 /PRNewswire/ -- DXC T",
+      "url": "https://www.prnewswire.com/news-releases/dxc-und-langchain-treiben-die-entwicklung-agentenbasierter-ki-losungen-fur-geschaftskritische-it-ablaufe-voran-302908169.html",
+      "summary": "DXC und LangChain treiben die Entwicklung agentenbasierter KI-Lösungen für geschäftskritische IT-Abläufe voran Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. Die Partnerschaft vereint die jahrzehntelange Erfahrung von DXC im Betrieb geschäftskritischer Unternehmenssysteme mit der Technologie von LangChain für die sichere und zuverlässige Verwaltung von KI-Agenten-Harnesses DXC OASIS, das auf der Open-Source-Laufzeitumgebung „LangGraph\" von LangChain basiert, wird derzeit auf 125 Kundenumgebungen in regulierten Branchen und verschiedenen Regionen ausgeweitet Bei 500 untersuchten Anwendungsfällen hat OASIS die Lösungszeit um durchschnittlich 95 % verkürzt, bei einer Diagnosegenauigkeit von 92 % oder mehr ASHBURN, Va. , 14. Oktober 2026 /PRNewswire/ -- DXC Technology (NYSE: DXC ), ein",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
@@ -43680,46 +44508,10 @@
     },
     {
       "kind": "press",
-      "name": "Gracen Murphy crowned Miss Troy University 2027",
-      "vendor": "Troy University",
-      "url": "https://today.troy.edu/news/gracen-murphy-crowned-miss-troy-university-2027/",
-      "summary": "Gracen Murphy crowned Miss Troy University 2027 - Troy Today Skip to content Gracen Murphy is a junior nursing major from Prattville, Alabama. Gracen Murphy, a junior nursing major from Prattville, Alabama, was crowned Miss Troy University 2027 during the 54th annual pageant on the Troy Campus. As Miss Troy University, Murphy earned a $7,500 scholarship, will serve as an ambassador for the University and will compete for the title of Miss Alabama in June. “This is so surreal. I competed my freshman year and knew I wanted to try again because I grew so much from the experience and I love TROY so much,” she said. “I’m excited to represent TROY well on the Miss Alabama stage, but just to be a representative of the student body for the next year is so exciting. I’m excited to see what new opportunities come my way!”  Her community service initiative, “The Village,” focuses on women’s health. Most recently, she and the Panhellenic Council organized care baskets to be delivered to 47 postpar",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Press review of April for week 40 of the year 2026",
-      "vendor": "April",
-      "url": "https://www.april.org/revue-de-presse-de-l-april-pour-la-semaine-40-de-l-annee-2026",
-      "summary": "Press review from April for week 40 of the year 2026 | April User login Username: * Password: * Request new password The association Resources Our positions Activities Topics Wiki Shop Help us Home › Press review from April for week 40 of the year 2026 Submitted by echarpentier on 5 October, 2026 - 11:18 in Free Software Press article --\u003e This press review on the Internet is part of the monitoring work carried out by April as part of its action to defend and promote free software. The positions expressed in the articles are those of their authors and do not necessarily reflect those of April. [Silicon.fr] 15 open source tools to put in your AI toolbox [ZDNET] Free and open source express: AI vs Adullact, iNaturalist, Atos, agricultural commons [ZDNET] 5 reasons why Linux will truly dominate the future of desktop computing [Silicon.fr] 15 open source tools to put in your AI toolbox ✍ Clément Bohic, on Wednesday",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "Ontinue Threat Intelligence Report Finds Nearly One-Third of Organizations Targeted by Fake IT Support Scams on Microsoft Teams",
-      "vendor": "Microsoft",
-      "url": "https://www.prnewswire.com/news-releases/ontinue-threat-intelligence-report-finds-nearly-one-third-of-organizations-targeted-by-fake-it-support-scams-on-microsoft-teams-302906391.html",
-      "summary": "Ontinue Threat Intelligence Report Finds Nearly One-Third of Organizations Targeted by Fake IT Support Scams on Microsoft Teams Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. 1H 2026 Research Reveals Growing Abuse of Trusted Identities, Collaboration Platforms, and Business Workflows as Attackers Scale Operations while Reducing the Cost of Attack ZÜRICH, Switzerland , Oct. 13, 2026 /PRNewswire/ -- Ontinue , a leading MXDR partner providing nonstop managed security operations through its Agentic SOC, today released its 1H 2026 Threat Intelligence Report  revealing that approximately 30% of monitored organizations experienced at least one fake IT support impersonation attempt through Microsoft Teams during the first half of 2026. The report also found that attackers are increasingly ",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "April General Assembly - lightning talks - April Camp",
-      "vendor": "April",
-      "url": "https://www.april.org/assemblee-generale-de-l-april-conferences-eclairs-april-camp",
-      "summary": "April General Assembly - lightning talks - April Camp | April User login Username: * Password: * Request new password The association Resources Our positions Activities Topics Wiki Shop Help us Home › April General Assembly - lightning talks - April Camp Submitted by fcouchet on 12 October, 2026 - 15:56 in The association --\u003e Start: 27 March 2027 - 10:00 End: 27 March 2027 - 19:00 Save the date: The next April General Assembly will take place on Saturday 27 March 2027 from 2:00 pm to 6:00 pm in Paris, with video broadcast. The General Assembly is reserved for April members. In the morning, a session of lightning talks is planned, open to everyone. And on Sunday 28 March there will be an April Camp, open to everyone. Practical details, programme, registration will be announced in early 2027. April General Assembly The April General Assembly will take place on Saturday 27 March 2027 from 2:00 pm to 6:00 pm at the Faculty of Science and Engineering, 4, place Jussieu 75005 Paris with di",
-      "source": "press",
-      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
-    },
-    {
-      "kind": "press",
-      "name": "ROKFORM Introduces iPhone Duo Rugged Case For Apple's First Foldable iPhone",
-      "vendor": "Apple",
-      "url": "https://www.prnewswire.com/news-releases/rokform-introduces-iphone-duo-rugged-case-for-apples-first-foldable-iphone-302910756.html",
-      "summary": "ROKFORM Introduces iPhone Duo Rugged Case For Apple's First Foldable iPhone Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. IRVINE, Calif. , Oct. 16, 2026 /PRNewswire/ -- ROKFORM today introduced the iPhone Duo Rugged Case for Apple's first foldable iPhone, featuring powerful MAGMAX™ magnets that deliver 2–3 times the magnetic holding power of standard cases and compatibility with ROKFORM's extensive twist-lock and magnetic mounting ecosystem. Continue Reading ROKFORM's iPhone Duo Rugged Case for Apple's first foldable iPhone features powerful MAGMAX™ magnets that deliver 2-3 times the magnetic holding power of standard cases and compatibility with ROKFORM's extensive twist-lock and magnetic mounting ecosystem. ROKFORM's iPhone Duo Rugged Case for Apple's first foldable iPhone featu",
+      "name": "How PJ helps small businesses use OpenClaw",
+      "vendor": "OpenClaw",
+      "url": "https://openclaw.ai/blog/pj-small-business-openclaw/",
+      "summary": "How PJ helps small businesses use OpenClaw - OpenClaw Blog Watch ClawCast Episode 13: How to Use OpenClaw in Your Small Business PJ was educated as an engineer and spent much of his early career working at companies like Lockheed Martin. But at the beginning of 2026, he found himself working with his brother at a pest control company they both owned in Ocala, Florida. Late one night, PJ was doing what engineers do: looking around the internet for things to tinker with. He came across OpenClaw and immediately saw that this was something that needed more of his attention. So he dove deep. He bought a Mac mini and started getting OpenClaw set up, but he was leaving for vacation with his family and had promised his wife he would leave his tinkering at home. On the drive to Texas, he couldn’t stop thinking about OpenClaw. At a rest stop, he ordered a Mac Studio for in-store pickup. As soon as they arrived in San Antonio, they went to the Apple Store at La Cantera to pick it up. When he got ",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
@@ -43734,19 +44526,37 @@
     },
     {
       "kind": "press",
-      "name": "How PJ helps small businesses use OpenClaw",
-      "vendor": "OpenClaw",
-      "url": "https://openclaw.ai/blog/pj-small-business-openclaw/",
-      "summary": "How PJ helps small businesses use OpenClaw - OpenClaw Blog Watch ClawCast Episode 13: How to Use OpenClaw in Your Small Business PJ was educated as an engineer and spent much of his early career working at companies like Lockheed Martin. But at the beginning of 2026, he found himself working with his brother at a pest control company they both owned in Ocala, Florida. Late one night, PJ was doing what engineers do: looking around the internet for things to tinker with. He came across OpenClaw and immediately saw that this was something that needed more of his attention. So he dove deep. He bought a Mac mini and started getting OpenClaw set up, but he was leaving for vacation with his family and had promised his wife he would leave his tinkering at home. On the drive to Texas, he couldn’t stop thinking about OpenClaw. At a rest stop, he ordered a Mac Studio for in-store pickup. As soon as they arrived in San Antonio, they went to the Apple Store at La Cantera to pick it up. When he got ",
+      "name": "Students to compete in Miss Troy University Oct. 15",
+      "vendor": "Troy University",
+      "url": "https://today.troy.edu/news/students-to-compete-in-miss-troy-university-oct-15/",
+      "summary": "Students to compete in Miss Troy University Oct. 15 - Troy Today Skip to content Nineteen students are competing for the title of \"Miss Troy University\" Nineteen Troy University students will compete for the title of Miss Troy University on Thursday, Oct. 15. The pageant will start at 6 p.m. in the Trojan Center Theater on the Troy Campus. Admission is $10. The winner will serve as the University’s ambassador and compete for the title of Miss Alabama. Candidates will be judged in five areas: a private interview, on-stage conversation, health and fitness, talent and evening gown. A live stream of the pageant will be available through TrojanVision. To purchase tickets in advance, visit  https://www.etix.com/ticket/p/59802392/miss-troy-university-troy-trojan-center-theater . Candidates in this year’s pageant are: Gracie Arnold, a sophomore communication arts major minoring in public relations and advertising from Wetumpka, Alabama. Her social impact platform is “Give Us a Stage,” and her ",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
     {
       "kind": "press",
-      "name": "SwitchBot and Nanoleaf Bring Comprehensive Support for Apple HomeView Across the Connected Home",
-      "vendor": "Apple",
-      "url": "https://www.prnewswire.com/news-releases/switchbot-and-nanoleaf-bring-comprehensive-support-for-apple-homeview-across-the-connected-home-302908681.html",
-      "summary": "SwitchBot and Nanoleaf Bring Comprehensive Support for Apple HomeView Across the Connected Home Accessibility Statement Skip Navigation Search Search When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. TOKYO , Oct. 14, 2026 /PRNewswire/ -- Joining forces, SwitchBot and Nanoleaf today announced a dedicated smart home experience featuring compatible SwitchBot and Nanoleaf devices via Apple HomeView. The experience demonstrates how products from both brands can come together through Apple HomeView for more connected living, room by room. Continue Reading SwitchBot and Nanoleaf for Apple HomeView Through Apple HomeView, users can control compatible curtains, blinds, locks, lights, appliances, and other devices, check the status of their home, and create scenes that bring products from both brands into a single routine. With the introduction of",
+      "name": "Gracen Murphy crowned Miss Troy University 2027",
+      "vendor": "Troy University",
+      "url": "https://today.troy.edu/news/gracen-murphy-crowned-miss-troy-university-2027/",
+      "summary": "Gracen Murphy crowned Miss Troy University 2027 - Troy Today Skip to content Gracen Murphy is a junior nursing major from Prattville, Alabama. Gracen Murphy, a junior nursing major from Prattville, Alabama, was crowned Miss Troy University 2027 during the 54th annual pageant on the Troy Campus. As Miss Troy University, Murphy earned a $7,500 scholarship, will serve as an ambassador for the University and will compete for the title of Miss Alabama in June. “This is so surreal. I competed my freshman year and knew I wanted to try again because I grew so much from the experience and I love TROY so much,” she said. “I’m excited to represent TROY well on the Miss Alabama stage, but just to be a representative of the student body for the next year is so exciting. I’m excited to see what new opportunities come my way!”  Her community service initiative, “The Village,” focuses on women’s health. Most recently, she and the Panhellenic Council organized care baskets to be delivered to 47 postpar",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "vendor": "Gamma",
+      "url": "https://www.globenewswire.com/news-release/2026/10/16/3382457/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "summary": "",
+      "source": "press",
+      "discovered_at": "2026-10-17T01:45:15.286871-05:00"
+    },
+    {
+      "kind": "press",
+      "name": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "vendor": "Gamma",
+      "url": "https://www.globenewswire.com/news-release/2026/10/15/3381444/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "summary": "",
       "source": "press",
       "discovered_at": "2026-10-17T01:45:15.286871-05:00"
     },
@@ -61293,15 +62103,6 @@
     },
     {
       "kind": "paper",
-      "name": "Observation-Grounded Self-Predictive Reinforcement Learning for Visual Continuous Control",
-      "vendor": "DeepMind",
-      "url": "http://arxiv.org/abs/2608.05989v1",
-      "summary": null,
-      "source": "arxiv",
-      "discovered_at": "2026-08-10T14:15:35.483744-05:00"
-    },
-    {
-      "kind": "paper",
       "name": "ProDVI: Programmatic Dynamics Priors for Value Network Initialization",
       "vendor": "DeepMind",
       "url": "http://arxiv.org/abs/2608.06015v1",
@@ -61314,6 +62115,15 @@
       "name": "TaskSense: Focusing on What Matters in World Models",
       "vendor": "DeepMind",
       "url": "http://arxiv.org/abs/2608.06544v1",
+      "summary": null,
+      "source": "arxiv",
+      "discovered_at": "2026-08-10T14:15:35.483744-05:00"
+    },
+    {
+      "kind": "paper",
+      "name": "Observation-Grounded Self-Predictive Reinforcement Learning for Visual Continuous Control",
+      "vendor": "DeepMind",
+      "url": "http://arxiv.org/abs/2608.05989v1",
       "summary": null,
       "source": "arxiv",
       "discovered_at": "2026-08-10T14:15:35.483744-05:00"
