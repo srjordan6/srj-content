@@ -1671,7 +1671,17 @@
             "origin": "Hans Moravec, \"Mind Children,\" 1988.",
             "example": "Superhuman chess coexisting with clumsy robot manipulation.",
             "category": "Core Concepts",
-            "definition": "The observation that abstract reasoning is comparatively easy for machines while sensorimotor skills that feel effortless to humans are hard. It explains why chess fell decades before laundry folding."
+            "definition": "The observation that abstract reasoning is comparatively easy for machines while sensorimotor skills that feel effortless to humans are hard. It explains why chess fell decades before laundry folding.",
+            "also_called": [
+                "paradoxe de Moravec"
+            ],
+            "also_called_notes": {
+                "paradoxe de Moravec": {
+                    "lang": "fr",
+                    "evidence": "the French name of the paradox; Bing Webmaster AI Search Queries report dated 2026-11-24 showed searchers asking for it as \"paradoxe de moravec\"; asked for in bridge row 2865 item 5 (Stephen approved, \"send it\", 2026-11-23); written by the srj session 2026-11-30",
+                    "evidence_id": "bridge:2865"
+                }
+            }
         },
         {
             "slug": "narrow-ai-weak-ai",
@@ -2991,7 +3001,16 @@
             "origin": "Community coinage, mid-2020s.",
             "example": "A release topping a leaderboard while users report no improvement.",
             "category": "Slang & Culture",
-            "definition": "Optimizing a model to score well on benchmarks rather than to be genuinely useful. The practice that undermines leaderboard trust: the score improves, the product does not."
+            "definition": "Optimizing a model to score well on benchmarks rather than to be genuinely useful. The practice that undermines leaderboard trust: the score improves, the product does not.",
+            "also_called": [
+                "benchmaxxed"
+            ],
+            "also_called_notes": {
+                "benchmaxxed": {
+                    "evidence": "Bing Webmaster AI Search Queries report dated 2026-11-24 showed searchers asking for this term as \"benchmaxxed\"; asked for in bridge row 2865 item 5 (Stephen approved, \"send it\", 2026-11-23); written by the srj session 2026-11-30",
+                    "evidence_id": "bridge:2865"
+                }
+            }
         },
         {
             "slug": "centaur-chess",
@@ -3156,6 +3175,9 @@
                 }
             ],
             "definition": "A thought experiment in which an AI tasked with making paperclips consumes all resources to fulfill its objective, illustrating goal-alignment risk. The canonical parable that misaligned goals need no malice to be catastrophic. It illustrates the orthogonality thesis and instrumental convergence; it does not prove them.",
+            "also_called": [
+                "paper clip maximiser"
+            ],
             "author_note": "Origin and the illustrates-not-proves sentence added 2026-10-25 (bridge row 1487), from Bostrom 2003, checked at nickbostrom.com/ethics/ai.",
             "related_slugs": [
                 "the-alignment-problem",
@@ -3165,6 +3187,12 @@
                 "corrigibility",
                 "goodharts-law"
             ],
+            "also_called_notes": {
+                "paper clip maximiser": {
+                    "evidence": "Bing Webmaster AI Search Queries report dated 2026-11-24 showed searchers asking for this term as \"paper clip maximiser\" (British spelling, two words); asked for in bridge row 2865 item 5 (Stephen approved, \"send it\", 2026-11-23); written by the srj session 2026-11-30",
+                    "evidence_id": "bridge:2865"
+                }
+            },
             "related_slugs_source": "bridge row 1487 (Stephen 2026-10-25)"
         },
         {
