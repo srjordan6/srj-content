@@ -6115,8 +6115,8 @@
       "category": "intellectual property",
       "status": "Discovery; scheduling dispute puts non-expert cutoff between August and late 2026",
       "status_badge": "Active Litigation",
-      "latest_development": "Leave to File Document Under Seal",
-      "latest_development_date": "2026-11-25",
+      "latest_development": "Review",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
       "executive_summary": "The studios allege Midjourney generates infringing images of protected characters on demand and trained on their catalogs. The first major Hollywood-studio strike at an image generator, framed around output substantial similarity rather than training alone.",
       "why_it_matters": "Moves the battleground from training inputs to outputs that reproduce famous characters, the theory most likely to resonate with juries and to reach video models next.",
@@ -6131,6 +6131,48 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "Review",
+          "doc_no": "288"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "Sealed Motion (Generic sealed motion type event)",
+          "doc_no": "287"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "-Transcript Order Form (G-120)",
+          "doc_no": "286"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "NOTICE OF FILING TRANSCRIPT filed for proceedings 11/23/2026 re Transcript 284 THERE IS NO PDF DOCUMENT ASSOCIATED WITH THIS ENTRY. (ryo) TEXT ONLY ENTRY (Entered: 11/30/2026)",
+          "doc_no": "285"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "-Transcript",
+          "doc_no": "284"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-30",
+          "title": "Notice of Filing Transcript",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-11-25",
+          "title": "SCHEDULING NOTICE AND (IN CHAMBERS) ORDER CONTINUING HEARING ON MOTION FOR REVIEW OF MAGISTRATE JUDGE'S ORDER (DKT. 255 ) by Judge John A. Kronstadt: Defendant has set the motion for a day the Court is not in session. The Court, on its own motion, continues the Motion from December 28, 2026 to Janua",
+          "doc_no": "281"
+        },
         {
           "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
           "date": "2026-11-25",
@@ -7000,42 +7042,6 @@
       "verified_date": "2026-07-30"
     },
     {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
-    },
-    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -7452,6 +7458,42 @@
       "verified_date": "2026-07-30"
     },
     {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
+    },
+    {
       "slug": "umg-v-uncharted-labs-udio",
       "case_name": "UMG Recordings v. Uncharted Labs, Inc. (Udio)",
       "court": "U.S. District Court, S.D. New York",
@@ -7840,8 +7882,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Case Assignment/Reassignment",
-      "latest_development_date": "2026-11-24",
+      "latest_development": "Order",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73641108/sony-music-entertainment-v-uncharted-labs-inc/",
       "executive_summary": "Sony Music Entertainment, Arista Music, Arista Records, LLC, LaFace Records, LLC, Ultra Records, LLC, Zomba Recording, LLC, and other label entities sued Uncharted Labs, Inc. doing business as Udio.com in the United States District Court for the Southern District of New York on July 20, 2026. The docket entries indicate a copyright claim, as shown by the AO 121 copyright case opening submission on July 21, 2026. The case was reassigned to Judge Alvin K. Hellerstein, and Magistrate Judge Sarah L. Cave was designated. As of the newest entry on August 7, 2026, the summons and complaint were served on Uncharted Labs, Inc. on August 6, 2026, and its answer is due August 27, 2026.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -7852,6 +7894,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73641108/sony-music-entertainment-v-uncharted-labs-inc/",
+          "date": "2026-11-30",
+          "title": "Order",
+          "doc_no": "28"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73641108/sony-music-entertainment-v-uncharted-labs-inc/",
           "date": "2026-11-24",
@@ -8566,8 +8614,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Appearance or Withdrawal of Counsel: for attorney Bradley Alexander Kahn counsel for Defendants MiniMax, Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd.. Bradley Kahn is no longer counsel of record for the aforementioned party in this case for the reason indicated in the G-123",
-      "latest_development_date": "2026-11-24",
+      "latest_development": "Notice of Appearance or Withdrawal of Counsel: for attorney Christopher James Slama counsel for Counter Claimant Nanonoble Pte. Ltd., Defendants Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd.. Adding Christopher J. Slama as counsel of record for Shanghai Xiyu Jizhi Technology Co. Ltd. ",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/71357247/disney-enterprises-inc-v-minimax/",
       "executive_summary": "Disney Enterprises, Inc., DC Comics, Dreamworks Animation L.L.C., Hanna-Barbera Productions, Inc., Lucasfilm Ltd. LLC, MVL Film Finance LLC, Marvel Characters, Inc, The Cartoon Network, Inc., and Turner Entertainment Co. sued Minimax, Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd., and Does in the District Court, C.D. California on September 16, 2025. The docket entries do not state the specific claims in the complaint, but they show that Nanonoble Pte. Ltd. and Shanghai Xiyu Jizhi Technology Co. Ltd. moved to dismiss for lack of personal jurisdiction and failure to state a claim, and Nanonoble Pte. Ltd. filed a counterclaim against the plaintiffs. On May 22, 2026, Judge Stanley Blumenfeld, Jr. denied those motions to dismiss, and the defendants filed answers and a counterclaim on June 5, 2026, with the plaintiffs answering the counterclaim on June 26, 2026. As of the newest entry on August 7, 2026, the parties filed a joint stipulation for a protective order.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -8578,6 +8626,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/71357247/disney-enterprises-inc-v-minimax/",
+          "date": "2026-11-30",
+          "title": "Notice of Appearance or Withdrawal of Counsel: for attorney Christopher James Slama counsel for Counter Claimant Nanonoble Pte. Ltd., Defendants Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd.. Adding Christopher J. Slama as counsel of record for Shanghai Xiyu Jizhi Technology Co. Ltd. ",
+          "doc_no": "70"
+        },
         {
           "url": "https://www.courtlistener.com/docket/71357247/disney-enterprises-inc-v-minimax/",
           "date": "2026-11-24",
@@ -8990,8 +9044,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Case Assignment/Reassignment",
-      "latest_development_date": "2026-11-24",
+      "latest_development": "Order on Motion to Adjourn Conference",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/70549282/justice-v-uncharted-labs-inc/",
       "executive_summary": "Anthony Justice, 5th Wheel Records, Inc., and My Heartland Publishing, LLC sued Uncharted Labs, Inc., doing business as Udio.com, in the United States District Court for the Southern District of New York, filed June 16, 2025. The docket entries do not state the specific claims, but they show a Second Amended Complaint and a motion for reconsideration of a memorandum and opinion. As of the newest entry on August 17, 2026, the court denied the plaintiffs' motion for reconsideration.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -9002,6 +9056,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/70549282/justice-v-uncharted-labs-inc/",
+          "date": "2026-11-30",
+          "title": "Order on Motion to Adjourn Conference",
+          "doc_no": "88"
+        },
         {
           "url": "https://www.courtlistener.com/docket/70549282/justice-v-uncharted-labs-inc/",
           "date": "2026-11-24",
@@ -9965,8 +10025,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Summons Issued as to Suno Inc. Issued summons delivered to plaintiff by NEF, filed. (amp4) (Entered: 08/17/2026)",
-      "latest_development_date": "2026-08-17",
+      "latest_development": "Show Cause",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73701949/gawronski-v-suno-inc/",
       "executive_summary": "Nick Gawronski sued Suno Inc. in the District Court, S.D. Texas, with a complaint filed on July 31, 2026. The docket entries do not state the nature of the claim. As of the newest entry on August 6, 2026, Nick Gawronski filed a motion for David I. Mizrahi to appear pro hac vice, and an initial pretrial and scheduling conference is set for December 4, 2026 before Judge Ewing Werlein Jr.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -9977,6 +10037,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73701949/gawronski-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Show Cause",
+          "doc_no": "8"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/73701949/gawronski-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Terminate Deadlines (PUBLIC ENTRY)",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/73701949/gawronski-v-suno-inc/",
           "date": "2026-08-17",
@@ -10294,6 +10366,18 @@
           "date": "2026-10-23",
           "title": "Proposed Documents Submitted to the Court",
           "doc_no": "23"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/73669428/pilavian-v-suno-inc/",
+          "date": "2026-09-24",
+          "title": "Judge Allison D. Burroughs: ELECTRONIC ORDER entered granting 18 Motion for Extension of Time to 10/23/26 to file consolidated class action complaint; granting 18 Motion for Extension of Time to File response to consolidated class action complaint until 60 days after the complaint is filed. (KF) (En",
+          "doc_no": "19"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/73669428/pilavian-v-suno-inc/",
+          "date": "2026-08-24",
+          "title": "Judge Allison D. Burroughs: ELECTRONIC ORDER entered GRANTING 13 Motion to Consolidate Cases. (CAM) (Entered: 08/24/2026)",
+          "doc_no": "16"
         },
         {
           "url": "https://www.courtlistener.com/docket/73669428/pilavian-v-suno-inc/",
@@ -12845,8 +12929,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Amended Complaint",
-      "latest_development_date": "2026-11-24",
+      "latest_development": "Stipulation and Proposed Order",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
       "executive_summary": "Karl Kahn filed a putative class action against Anthropic PBC in the Northern District of California on June 14, 2026, on behalf of Claude subscribers. He alleges that Anthropic sold its Max 5x and Max 20x plans on the promise of five or twenty times the usage of the Pro plan and then delivered far less, citing his own experience since January 2026 and Anthropic's July 2025 emails announcing weekly limits. The claims are under California's Consumers Legal Remedies Act, False Advertising Law and Unfair Competition Law, plus breach of contract and negligent misrepresentation. Anthropic moved to dismiss the amended complaint, and the court entered an order on that motion on October 30, 2026.",
       "why_it_matters": "This is one of several putative class actions that Anthropic's S-1 says accuse it of selling Claude subscriptions through false or misleading advertising. They test whether an AI provider can sell plans on headline usage multiples while keeping discretion to change the underlying limits, a question every subscription AI product faces.",
@@ -12857,6 +12941,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
+          "date": "2026-11-30",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "52"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
           "date": "2026-11-24",
@@ -24808,8 +24898,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Summons Returned Executed",
-      "latest_development_date": "2026-11-20",
+      "latest_development": "Unopposed Application for Extension of Time to Answer Complaint",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/",
       "executive_summary": "Many Worlds 2T Innovations LLC sued OpenAI OpCo, LLC in the District Court for the Eastern District of Texas on August 31, 2026. The docket entries indicate a claim for patent infringement. The case was assigned to District Judge Rodney Gilstrap, and a summons was issued to OpenAI OpCo, LLC c/o CT Corporation System. As of the newest entry on August 31, 2026, Many Worlds 2T Innovations LLC filed a demand for trial by jury.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -24820,6 +24910,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/",
+          "date": "2026-11-30",
+          "title": "Unopposed Application for Extension of Time to Answer Complaint",
+          "doc_no": "15"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/",
+          "date": "2026-11-30",
+          "title": "Clerk's Entry re Unopposed Application for Extension of Time to Answer Complaint",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/",
           "date": "2026-11-20",
@@ -25180,8 +25282,8 @@
       "category": "right of publicity",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "District Judge Angel Kelley: ELECTRONIC ORDER entered. In light of Plaintiff's Amended Complaint, Defendant Suno, Inc.'s Motion to Dismiss [Dkt. 29] is DENIED. (CEH) (Entered: 11/25/2026)",
-      "latest_development_date": "2026-11-25",
+      "latest_development": "Notice of Withdrawal of Appearance",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74728439/lowery-v-suno-inc/",
       "executive_summary": "David Lowery, Jason Isbell, Eduardo Calle, and Guy Forsyth sued Suno, Inc. and Unknown Defendants in the District Court for the District of Massachusetts on August 31, 2026. The docket entries do not state the nature of the claims. The newest entry, dated September 11, 2026, shows that the plaintiffs returned an executed waiver of service for Suno, Inc., with the waiver sent on September 4, 2026 and an answer due November 3, 2026. The case remains in its early pleading stage.",
       "why_it_matters": null,
@@ -25192,6 +25294,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74728439/lowery-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Notice of Withdrawal of Appearance",
+          "doc_no": "35"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74728439/lowery-v-suno-inc/",
           "date": "2026-11-25",
@@ -26892,8 +27000,8 @@
       "category": "contract \u0026 business disputes",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Amend/Correct",
-      "latest_development_date": "2026-11-18",
+      "latest_development": "Transcript",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
       "executive_summary": "The caption names x.AI LLC as plaintiff and Darana Hybrid, Inc as defendant in the District Court for the Western District of Tennessee, filed on August 4, 2026. Docket entries also identify Darryl Cuttell and Cuttell Motorsports LLC as defendants, and a motion to consolidate was filed by CTC Property LLC, MZX Tech LLC, and x.AI LLC. The entries do not state the claims, but the newest entry, dated August 27, 2026, is a motion to dismiss for failure to state a claim by all defendants. As of that newest entry, the case remains pending on that motion to dismiss, with earlier pro hac vice admissions and a response opposing consolidation also on the docket.",
       "why_it_matters": null,
@@ -26904,6 +27012,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
+          "date": "2026-11-30",
+          "title": "Transcript",
+          "doc_no": "65"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
           "date": "2026-11-18",
@@ -27132,8 +27246,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Transcript Order",
-      "latest_development_date": "2026-11-23",
+      "latest_development": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
       "executive_summary": "Jane Doe, New Jersey Doe, Ohio Doe, and South Carolina Roe sued X.AI Corp. and related entities in the United States District Court for the Northern District of California, filed on July 30, 2026. The docket entries do not state the specific claims. As of the newest entry on October 2, 2026, the case has proceeded through motions to stay and transfer, which were denied on September 28, 2026, and a notice of appearance was filed for the plaintiffs.",
       "why_it_matters": null,
@@ -27144,6 +27258,30 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-11-30",
+          "title": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-11-30",
+          "title": "NOTICE of Withdrawal filed by Joel Kurtzberg, no longer appearing on behalf of SpaceXAI Corp, SpaceXAI LLC in this case (Kurtzberg, Joel) (Filed on 11/30/2026) (Entered: 11/30/2026)",
+          "doc_no": "111"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-11-30",
+          "title": "NOTICE of Withdrawal filed by Ivan Torres, no longer appearing on behalf of SpaceXAI Corp, SpaceXAI LLC in this case (Torres, Ivan) (Filed on 11/30/2026) (Entered: 11/30/2026)",
+          "doc_no": "112"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-11-30",
+          "title": "Order AND ~Util - Set Deadlines/Hearings AND ~Util - Terminate Motions",
+          "doc_no": "110"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
           "date": "2026-11-23",
@@ -28122,8 +28260,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Miscellaneous Relief",
-      "latest_development_date": "2026-11-08",
+      "latest_development": "Declaration in Support",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
       "executive_summary": "Hannah Sues sued Perplexity AI, Inc. in the District Court for the Northern District of California on July 8, 2026. The docket entries do not state the nature of the claim. Magistrate Judge Sallie Kim granted Sues’s motion to proceed in forma pauperis on July 14, 2026, and a summons was issued on July 24, 2026. Sues filed a motion for entry of default on August 20, 2026, but withdrew it on August 21, 2026. As of the newest entry on August 24, 2026, Sues filed a notice to the U.S. Marshals with an amended USM-285 form and updated service address for the registered agent, so service remains pending.",
       "why_it_matters": null,
@@ -28134,6 +28272,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
+          "date": "2026-11-30",
+          "title": "Declaration in Support",
+          "doc_no": "26"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
           "date": "2026-11-08",
@@ -28449,8 +28593,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "DECLARATION re [42] Reply to Response to Motion // Declaration of Brittany N. Lovejoy in Support of Reply Memorandum of Law in Support of Motion to Stay by Suno, Inc.. (Attachments: (1) Exhibit A, (2) Exhibit B, (3) Exhibit C, (4) Exhibit D, (5) Exhibit E, (6) Exhibit F)(Lovejoy, Brittany)",
-      "latest_development_date": "2026-11-25",
+      "latest_development": "STATEMENT OF COUNSEL of Mariah N. Rivera re [39] MOTION to Seal by Alamo Records, LLC, Arista Music, Arista Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, Ultra Records, LLC, Volcano Entertainment III, LLC, Zomba Recording LLC",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74812464/umg-recordings-inc-v-suno-inc/",
       "executive_summary": "On September 18, 2026, UMG Recordings, Inc., Alamo Records, LLC, Arista Music, Arista Records, LLC, Capitol Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, Ultra Records, LLC, and Volcano Entertainment III, LLC filed a complaint in the District Court, D. Massachusetts against Suno, Inc. and John Does 1-10. The docket entries indicate a copyright claim, as shown by the report on the filing of a copyright case and the complaint against all defendants. The case was assigned to District Judge F. Dennis Saylor, IV, and summonses were issued to Suno, Inc. and John Does 1-10. As of the newest entry on September 18, 2026, a copy of the report on the filing of the copyright case was mailed to the Register of Copyrights.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -28461,6 +28605,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74812464/umg-recordings-inc-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "STATEMENT OF COUNSEL of Mariah N. Rivera re [39] MOTION to Seal by Alamo Records, LLC, Arista Music, Arista Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, Ultra Records, LLC, Volcano Entertainment III, LLC, Zomba Recording LLC",
+          "doc_no": "44"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74812464/umg-recordings-inc-v-suno-inc/",
           "date": "2026-11-25",
@@ -30686,8 +30836,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Status Report",
-      "latest_development_date": "2026-11-23",
+      "latest_development": "Order on Proposed Agreed Order",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/68084618/barrows-v-humana-inc/",
       "executive_summary": "Dolly Balani, JoAnne Barrows, the Estate of JoAnne Barrows, Susan Hagood, Lorraine Kohl, and Sharon Merkley sued Humana, Inc. in the District Court, W.D. Kentucky, filed December 12, 2023. The docket entries reference an amended complaint and amended answer but do not state the specific claims. As of the newest entry on September 17, 2026, Judge Rebecca Grady Jennings granted a motion for Margaret Eve Grabau to appear pro hac vice for the plaintiffs. The case remains pending, with prior entries showing an agreed order accepting Humana’s amended answer, a granted motion to amend scheduling deadlines, and joint status reports.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -30698,6 +30848,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68084618/barrows-v-humana-inc/",
+          "date": "2026-11-30",
+          "title": "Order on Proposed Agreed Order",
+          "doc_no": "182"
+        },
         {
           "url": "https://www.courtlistener.com/docket/68084618/barrows-v-humana-inc/",
           "date": "2026-11-23",
@@ -35176,8 +35332,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Subpoena",
-      "latest_development_date": "2026-11-27",
+      "latest_development": "Affidavit/Declaration of Service",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
       "executive_summary": "Character Technologies, Inc. filed a case in the United States Bankruptcy Court for the District of Delaware on 2026-10-12. The docket entries do not state the claims or the relief sought. The newest entries, dated 2026-10-30, are orders approving motions for admission pro hac vice of Darren Azman, Gregg A. Steinman, and Kristin K. Going, an amended notice of appearance by NAAG Client States, and a notice of filing of a revised exhibit to a proposed bidding procedures order. As of the newest entry, the case remains pending in the bankruptcy court.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -35190,9 +35346,93 @@
       "timeline": [
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "270"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "271"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Hearing - Notice",
+          "doc_no": "269"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Deposition - Notice",
+          "doc_no": "268"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Order",
+          "doc_no": "265"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Appear pro hac vice",
+          "doc_no": "266"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Appear pro hac vice",
+          "doc_no": "267"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Appear pro hac vice",
+          "doc_no": "263"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Appear pro hac vice",
+          "doc_no": "264"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Deposition - Notice",
+          "doc_no": "261"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Deposition - Notice",
+          "doc_no": "262"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Withdrawal - Notice",
+          "doc_no": "259"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-30",
+          "title": "Deposition - Notice",
+          "doc_no": "260"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
           "date": "2026-11-27",
           "title": "Subpoena",
           "doc_no": "258"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-11-25",
+          "title": "[SEALED] Objection of the Official Committee of Unsecured Creditors to the Debtor's Motion for an Order (A) Authorizing and Approving the Sale of Assets, (B) Approving the Assumption of the TSA and the Assumption and Assignment of the Assumed Executory Contracts and Unexpired Leases and (C) Granting",
+          "doc_no": "249"
         },
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
@@ -36314,8 +36554,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order Relating Case",
-      "latest_development_date": "2026-11-25",
+      "latest_development": "Order on Motion for Pro Hac Vice",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -36326,6 +36566,30 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Order on Motion for Pro Hac Vice",
+          "doc_no": "24"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Order on Motion for Pro Hac Vice",
+          "doc_no": "25"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-25",
+          "title": "CLERK'S NOTICE ON REASSIGNMENT. You are noticed that the Court has scheduled an Initial Case Management Conference before Judge Rita F. Lin upon reassignment. For a copy of Judge Rita Lin's Standing Order and other information, please refer to the Court's website at www.cand.uscourts.gov. Initial Ca",
+          "doc_no": "22"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-25",
+          "title": "ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Rita F. Lin. Judge Beth Labson Freeman no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded to ",
+          "doc_no": "23"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
           "date": "2026-11-25",
@@ -36343,6 +36607,30 @@
           "date": "2026-11-25",
           "title": "Pro Hac Vice",
           "doc_no": "20"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-24",
+          "title": "NOTICE of Appearance filed by Andrew Michael Gass on behalf of Suno, Inc. (Gass, Andrew) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+          "doc_no": "14"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-24",
+          "title": "NOTICE of Appearance filed by Joseph Richard Wetzel on behalf of Suno, Inc. (Wetzel, Joseph) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+          "doc_no": "15"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-24",
+          "title": "NOTICE of Appearance filed by Brittany Nichole Lovejoy on behalf of Suno, Inc. (Lovejoy, Brittany) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+          "doc_no": "16"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-24",
+          "title": "NOTICE of Appearance filed by Robin L. Gushman on behalf of Suno, Inc. (Gushman, Robin) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+          "doc_no": "17"
         },
         {
           "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
@@ -36373,6 +36661,12 @@
           "date": "2026-11-20",
           "title": "Notice (Other)",
           "doc_no": "12"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
+          "date": "2026-11-19",
+          "title": "CLERKS NOTICE RESETTING CASE MANAGEMENT CONFERENCE FOLLOWING REASSIGNMENT. Joint Case Management Statement due by 5/6/2027. Initial Case Management Conference set for 5/13/2027, at 11:00 AM Videoconference Only before Judge Beth Labson Freeman.See Standing Order for All Judges of the Northern Distri",
+          "doc_no": "10"
         },
         {
           "url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
@@ -36726,8 +37020,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation to EXTEND Time",
-      "latest_development_date": "2026-11-27",
+      "latest_development": "SO ORDERED, re 10 STIPULATION TO EXTEND TIME Respond to the Complaint to January 19, 2027 filed by Anthropic, PBC,-- Reset Answer Deadlines: All Defendants. Signed by Judge Gregory B. Williams on 11/30/2026. (lnb)",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -36738,6 +37032,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
+          "date": "2026-11-30",
+          "title": "SO ORDERED, re 10 STIPULATION TO EXTEND TIME Respond to the Complaint to January 19, 2027 filed by Anthropic, PBC,-- Reset Answer Deadlines: All Defendants. Signed by Judge Gregory B. Williams on 11/30/2026. (lnb)",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
           "date": "2026-11-27",
@@ -36753,8 +37053,20 @@
         {
           "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
           "date": "2026-11-19",
+          "title": "Pro Hac Vice Attorney John P. Poulos for Flinn Artificial Intelligence (AI) Technologies, LLC added for electronic noticing. Pursuant to Local Rule 83.5 (d)., Delaware counsel shall be the registered users of CM/ECF and shall be required to file all papers. (scs)",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
+          "date": "2026-11-19",
           "title": "Order",
           "doc_no": "9"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
+          "date": "2026-11-18",
+          "title": "Pro Hac Vice Fee - Credit Card Payment received for Brett C. Govett, Daniel S. Leventhal, John P. Poulos, and Grayson W. Russell. ( re 7 MOTION for Pro Hac Vice Appearance of Attorney Brett C. Govett, Daniel S. Leventhal, John P. Poulos, and Grayson W. Russell )( Payment of $ 200, receipt number ADE",
+          "doc_no": "8"
         },
         {
           "url": "https://www.courtlistener.com/docket/75107003/flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc/",
@@ -38775,8 +39087,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Clerk's Notice Setting Zoom Hearing",
-      "latest_development_date": "2026-11-23",
+      "latest_development": "Consent/Declination to Proceed Before a US Magistrate Judge",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -38787,6 +39099,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
+          "date": "2026-11-30",
+          "title": "Consent/Declination to Proceed Before a US Magistrate Judge",
+          "doc_no": "13"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
           "date": "2026-11-23",
@@ -39236,8 +39554,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order Relating Case",
-      "latest_development_date": "2026-11-25",
+      "latest_development": "Order on Motion for Pro Hac Vice",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75002053/reservoir-media-management-inc-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -39248,6 +39566,24 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75002053/reservoir-media-management-inc-v-suno-inc/",
+          "date": "2026-11-30",
+          "title": "Order on Motion for Pro Hac Vice",
+          "doc_no": "29"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75002053/reservoir-media-management-inc-v-suno-inc/",
+          "date": "2026-11-25",
+          "title": "CLERK'S NOTICE ON REASSIGNMENT. You are noticed that the Court has scheduled an Initial Case Management Conference before Judge Rita F. Lin upon reassignment. For a copy of Judge Rita Lin's Standing Order and other information, please refer to the Court's website at www.cand.uscourts.gov. Initial Ca",
+          "doc_no": "27"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75002053/reservoir-media-management-inc-v-suno-inc/",
+          "date": "2026-11-25",
+          "title": "ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Rita F. Lin. Judge Haywood S Gilliam, Jr no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded t",
+          "doc_no": "28"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75002053/reservoir-media-management-inc-v-suno-inc/",
           "date": "2026-11-25",
@@ -39616,10 +39952,10 @@
       "plaintiffs": "Encyclopaedia Britannica, Inc.",
       "defendants": "Perplexity AI, Inc.",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Electronic Filing Error",
+      "latest_development_date": "2026-11-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74979362/encyclopaedia-britannica-inc-v-perplexity-ai-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -39629,7 +39965,14 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74979362/encyclopaedia-britannica-inc-v-perplexity-ai-inc/",
+          "date": "2026-11-30",
+          "title": "Electronic Filing Error",
+          "doc_no": ""
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 2892,
@@ -39764,5 +40107,5 @@
       "verified_date": "2026-11-28"
     }
   ],
-  "generated": "2026-11-30T00:37:57Z"
+  "generated": "2026-12-01T01:30:09Z"
 }
