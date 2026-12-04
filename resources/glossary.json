@@ -1,5 +1,5 @@
 {
-    "count": 968,
+    "count": 976,
     "terms": [
         {
             "slug": "agent",
@@ -11262,6 +11262,102 @@
             "authored_on": "2026-12-01",
             "authored_here": true,
             "promoted_from": "synced_glossary_terms id 269989"
+        },
+        {
+            "slug": "slopaganda",
+            "term": "Slopaganda",
+            "example": "Oxford Languages' Casper Grathwohl said such content is often blatant or even bizarre but appeals strongly to emotions.",
+            "category": "Slang & Culture",
+            "definition": "Low quality propaganda made with generative AI and spread widely online, especially on social media. The word blends \"slop\", slang for low quality AI generated material, with \"propaganda\". Oxford University Press named it Word of the Year for 2026 and reported its use rose about 1,300 percent in a year. Generative AI makes such content cheap and fast to produce and easy to aim at specific audiences, and repeated exposure can make a message seem true regardless of the facts.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request (01:23 CST), from this site's story ca924d5e (/ai-news/ca924d5e/), which rests on the Associated Press report of 2026-12-01 (source_url) and 11 other outlets. Figures (1,300 percent, Word of the Year 2026, the Grathwohl remark) are as the story record states them; the Oxford University Press announcement page itself was not read in this session. Related term: Slop.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "example_links": [
+                {
+                    "href": "/ai-news/ca924d5e/",
+                    "kind": "ai-news",
+                    "label": "Oxford Dictionary selects slopaganda as its 2026 word, flagging worries over AI-made propaganda",
+                    "matched_on": "the editor's author_note names this path; the page exists and the label is its headline"
+                }
+            ],
+            "promoted_from": "synced_glossary_terms id 269990"
+        },
+        {
+            "slug": "high-na-euv-lithography",
+            "term": "High-NA EUV Lithography",
+            "example": "Chipmakers are weighing whether High-NA's single exposure is cheaper than printing the same layer two or more times on standard EUV machines.",
+            "category": "Systems & Infrastructure",
+            "definition": "The newest generation of extreme ultraviolet chipmaking machines, which raise the numerical aperture of the optics from 0.33 to 0.55. ASML says this gives 8 nm resolution, so a single exposure can print features 1.7 times smaller and pack transistors 2.9 times more densely than standard EUV machines. Printing in one pass instead of several cuts process steps, which matters for sub 2 nm logic and the memory used in AI accelerators. ASML is the only maker; its machines are the TWINSCAN EXE:5000 and EXE:5200B.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request (pasted summary, 01:47 CST). Figures read on ASML's EXE:5000 and EXE:5200B product pages this session: 0.55 NA, 8 nm resolution, 1.7x smaller features, 2.9x density, anamorphic optics, half-size exposure field. Not used because not verified from a primary source: price per machine, weight, wafers per hour, 0.7 nm overlay, Intel's wafer count, Samsung 2028 and TSMC 2030 dates, the 12 inch photomask pilot line. Related page: EUV lithography systems (08a63e6a).",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269991"
+        },
+        {
+            "slug": "euv-lithography",
+            "term": "EUV Lithography",
+            "example": "Every leading edge AI accelerator made today has its finest layers printed on ASML EUV machines.",
+            "category": "Systems & Infrastructure",
+            "definition": "Extreme ultraviolet lithography: printing chip patterns with light of 13.5 nm wavelength, far shorter than the deep ultraviolet light used before, so much finer features can be drawn on a silicon wafer. It is used for the most advanced logic and memory chips, including AI accelerators. ASML is the only company that makes EUV machines.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. Sole supplier fact as stated on this site's equipment page EUV lithography systems (08a63e6a), from ASML. 13.5 nm is the standard EUV wavelength.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269992"
+        },
+        {
+            "slug": "numerical-aperture-na",
+            "term": "Numerical Aperture (NA)",
+            "example": "Moving from 0.33 NA to 0.55 NA is what lets High-NA EUV print features about 1.7 times smaller.",
+            "category": "Systems & Infrastructure",
+            "definition": "A measure of how wide a cone of light an optical system can gather and focus. In chipmaking, a higher numerical aperture lets a lithography machine print smaller features. Standard EUV machines have an NA of 0.33; High-NA EUV machines have 0.55. The tradeoff is a shallower depth of focus, which demands flatter wafers.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. NA values from ASML's EXE:5000 page.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269993"
+        },
+        {
+            "slug": "anamorphic-optics",
+            "term": "Anamorphic Optics",
+            "example": "Because of anamorphic optics, a very large AI accelerator die may need two High-NA exposures stitched together.",
+            "category": "Systems & Infrastructure",
+            "definition": "Lens or mirror systems that magnify by different amounts in two directions. High-NA EUV machines use anamorphic mirrors, built with ZEISS, so they can collect light at wider angles without distorting the reflection from the mask. The cost is an exposure field half the size of a standard EUV machine's, so large chips must be printed in two halves and stitched together, or printed from larger masks.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. \"Anamorphic optics\" and the half-size field are stated on ASML's EXE:5000 page; ZEISS on the EXE:5200B page.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269994"
+        },
+        {
+            "slug": "photomask",
+            "term": "Photomask",
+            "example": "A single defect on a photomask can ruin the same spot on every chip it prints until the mask is fixed.",
+            "category": "Systems & Infrastructure",
+            "definition": "A master plate carrying one layer of a chip's circuit pattern, which a lithography machine projects onto the wafer, much as a stencil is used to repeat a design. A modern chip needs dozens of masks, one or more per layer. Masks are costly and a defect on one is copied onto every chip printed with it.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. General definition; ASML's lithography principles page as reference.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269995"
+        },
+        {
+            "slug": "photoresist",
+            "term": "Photoresist",
+            "example": "imec has reported extending chemically amplified resists to High-NA EUV printing.",
+            "category": "Systems & Infrastructure",
+            "definition": "A light sensitive coating spread on a wafer before exposure. Where light hits it, the resist changes so the exposed or unexposed part can be washed away, leaving the pattern for etching. Finer EUV and High-NA patterns need new resists, including chemically amplified and metal oxide types, that react sharply without blurring the edges.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. The imec press release is cited as the source for the example; its page was not fetched in this session.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269996"
+        },
+        {
+            "slug": "multi-patterning",
+            "term": "Multi-Patterning",
+            "example": "A layer that needs two exposures on standard EUV might need only one on High-NA EUV.",
+            "category": "Systems & Infrastructure",
+            "definition": "Printing one chip layer in two or more separate exposures and combining them, to draw features finer than a lithography machine can print in one pass. It adds steps, time and chances for defects. High-NA EUV is meant to replace some multi-patterning with a single exposure.",
+            "author_note": "Written by the theworldofai editor 2026-12-02 at Stephen's request. ASML's EXE:5000 page states the single exposure claim.",
+            "authored_on": "2026-12-02",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 269997"
         }
     ],
     "source": {
