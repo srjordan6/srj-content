@@ -6217,8 +6217,8 @@
       "category": "intellectual property",
       "status": "Discovery; scheduling dispute puts non-expert cutoff between August and late 2026",
       "status_badge": "Active Litigation",
-      "latest_development": "Leave to File Document",
-      "latest_development_date": "2026-12-03",
+      "latest_development": "Proof of Service (subsequent documents)",
+      "latest_development_date": "2026-12-04",
       "courtlistener_url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
       "executive_summary": "The studios allege Midjourney generates infringing images of protected characters on demand and trained on their catalogs. The first major Hollywood-studio strike at an image generator, framed around output substantial similarity rather than training alone.",
       "why_it_matters": "Moves the battleground from training inputs to outputs that reproduce famous characters, the theory most likely to resonate with juries and to reach video models next.",
@@ -6233,6 +6233,30 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-12-04",
+          "title": "Proof of Service (subsequent documents)",
+          "doc_no": "301"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-12-04",
+          "title": "Objection/Opposition (Motion related)",
+          "doc_no": "300"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-12-04",
+          "title": "Leave to File Document Under Seal",
+          "doc_no": "298"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-12-04",
+          "title": "Sealed Declaration in Support",
+          "doc_no": "299"
+        },
         {
           "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
           "date": "2026-12-03",
@@ -7204,42 +7228,6 @@
       "verified_date": "2026-07-30"
     },
     {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
-    },
-    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -7660,6 +7648,42 @@
       ],
       "display_order": 100,
       "verified_date": "2026-07-30"
+    },
+    {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
     },
     {
       "slug": "umg-v-uncharted-labs-udio",
@@ -17557,8 +17581,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Answer to Amended Complaint",
-      "latest_development_date": "2026-12-01",
+      "latest_development": "Joinder",
+      "latest_development_date": "2026-12-04",
       "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
       "executive_summary": "Chicken Soup for the Soul, LLC sued Meta Platforms Inc. in the U.S. District Court for the Northern District of California on March 17, 2026. The docket entries do not state the specific claims; they show discovery activity, including motions to appear pro hac vice, a motion to quash an apex deposition, discovery status reports, and case management conferences. As of the newest entry on August 25, 2026, the court scheduled a further case management conference for September 9, 2026, with a case management statement due September 8, 2026.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -17569,6 +17593,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
+          "date": "2026-12-04",
+          "title": "Joinder",
+          "doc_no": "183"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
           "date": "2026-12-01",
@@ -37972,7 +38002,7 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice (Other)",
+      "latest_development": "Objection",
       "latest_development_date": "2026-12-04",
       "courtlistener_url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
       "executive_summary": null,
@@ -37984,6 +38014,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
+          "date": "2026-12-04",
+          "title": "Objection",
+          "doc_no": "38"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
           "date": "2026-12-04",
@@ -41184,8 +41220,8 @@
       "category": "product liability \u0026 wrongful death",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Case Referred to Magistrate Judge for Discovery",
-      "latest_development_date": "2026-12-03",
+      "latest_development": "Clerk's Notice Setting Zoom Hearing",
+      "latest_development_date": "2026-12-05",
       "courtlistener_url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -41196,6 +41232,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
+          "date": "2026-12-05",
+          "title": "Clerk's Notice Setting Zoom Hearing",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
           "date": "2026-12-03",
@@ -41502,7 +41544,36 @@
       "related_slugs": [],
       "display_order": 2922,
       "verified_date": "2026-12-03"
+    },
+    {
+      "slug": "bishop-v-uncharted-labs",
+      "case_name": "Bishop v. Uncharted Labs, Inc. d/b/a Udio.com",
+      "court": "District Court, S.D. Iowa",
+      "docket": "4:26-cv-00528",
+      "judge": null,
+      "filed_date": "2026-12-04",
+      "plaintiffs": "Bishop",
+      "defendants": "Uncharted Labs, Inc. d/b/a Udio.com",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75335316/bishop-v-uncharted-labs-inc-dba-udiocom/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 2932,
+      "verified_date": "2026-12-05"
     }
   ],
-  "generated": "2026-12-05T04:18:20Z"
+  "generated": "2026-12-06T04:18:06Z"
 }
