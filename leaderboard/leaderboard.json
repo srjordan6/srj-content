@@ -1,6 +1,6 @@
 {
  "access_note": "arena.ai publishes no API. Boards are read from LMArena's own dataset on Hugging Face (lmarena-ai/leaderboard-dataset) or from the daily public snapshot mirror at github.com/oolong-tea-2026/arena-ai-leaderboards, whichever carries the newer board; each board names its route in via and the date it carries in as_of.",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-08",
  "boards": [
   {
    "key": "text",
@@ -8,7 +8,7 @@
    "note": "Head-to-head human preference on general conversation. The closest thing the field has to a general-purpose ranking.",
    "scored": true,
    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest",
-   "fetched_at": "2026-12-08T04:13:26Z",
+   "fetched_at": "2026-12-10T04:18:42Z",
    "count": 100,
    "models": [
     {
@@ -129,26 +129,26 @@
    "note": "The same vote mechanic restricted to coding prompts. Ranks differ sharply from the text board, which is the reason to read both.",
    "scored": true,
    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest",
-   "fetched_at": "2026-12-08T04:13:26Z",
+   "fetched_at": "2026-12-10T04:18:42Z",
    "count": 100,
    "models": [
     {
      "rank": 1,
-     "model": "Claude Opus 5.5 (Max)",
-     "vendor": "anthropic",
-     "license": "Proprietary",
-     "score": 1818,
-     "ci": 10,
-     "votes": 5737
-    },
-    {
-     "rank": 2,
      "model": "Claude Fable 5.2 (xHigh)",
      "vendor": "anthropic",
      "license": "Proprietary",
-     "score": 1818,
-     "ci": 14,
-     "votes": 2712
+     "score": 1817,
+     "ci": 13,
+     "votes": 2856
+    },
+    {
+     "rank": 2,
+     "model": "Claude Opus 5.5 (Max)",
+     "vendor": "anthropic",
+     "license": "Proprietary",
+     "score": 1817,
+     "ci": 10,
+     "votes": 5914
     },
     {
      "rank": 3,
@@ -157,91 +157,91 @@
      "license": "Proprietary",
      "score": 1772,
      "ci": 9,
-     "votes": 7715
+     "votes": 7945
     },
     {
      "rank": 4,
      "model": "GPT-6.2 Astra (Max)",
      "vendor": "openai",
      "license": "Proprietary",
-     "score": 1771,
+     "score": 1769,
      "ci": 12,
-     "votes": 3167
+     "votes": 3447
     },
     {
      "rank": 5,
      "model": "GPT-6 Astra (Max)",
      "vendor": "openai",
      "license": "Proprietary",
-     "score": 1763,
+     "score": 1764,
      "ci": 8,
-     "votes": 10294
+     "votes": 10559
     },
     {
      "rank": 6,
-     "model": "Gemini 4 Carbon (High)",
-     "vendor": "google",
-     "license": "Proprietary",
-     "score": 1759,
-     "ci": 11,
-     "votes": 3931
-    },
-    {
-     "rank": 7,
      "model": "Gemini 4 Neon (xHigh)",
      "vendor": "google",
      "license": "Proprietary",
      "score": 1759,
      "ci": 11,
-     "votes": 3678
+     "votes": 3933
+    },
+    {
+     "rank": 7,
+     "model": "Gemini 4 Carbon (High)",
+     "vendor": "google",
+     "license": "Proprietary",
+     "score": 1758,
+     "ci": 11,
+     "votes": 4255
     },
     {
      "rank": 8,
      "model": "GPT-6.2 Sol (Max)",
      "vendor": "openai",
      "license": "Proprietary",
-     "score": 1752,
+     "score": 1753,
      "ci": 12,
-     "votes": 3230
+     "votes": 3481
     },
     {
      "rank": 9,
-     "model": "Qwen4-Max (xHigh)",
-     "vendor": "alibaba",
-     "license": "Proprietary",
-     "score": 1749,
-     "ci": 15,
-     "votes": 2002
-    },
-    {
-     "rank": 10,
      "model": "GPT-6.1 Sol (Max)",
      "vendor": "openai",
      "license": "Proprietary",
      "score": 1747,
      "ci": 9,
-     "votes": 7341
+     "votes": 7556
+    },
+    {
+     "rank": 10,
+     "model": "Qwen4-Max (xHigh)",
+     "vendor": "alibaba",
+     "license": "Proprietary",
+     "score": 1744,
+     "ci": 14,
+     "votes": 2188
     },
     {
      "rank": 11,
      "model": "Claude Fable 5.1 (Max)",
      "vendor": "anthropic",
      "license": "Proprietary",
-     "score": 1742,
+     "score": 1741,
      "ci": 7,
-     "votes": 11391
+     "votes": 11594
     },
     {
      "rank": 12,
      "model": "Muse Wonder Full (Max)",
      "vendor": "meta",
      "license": "Proprietary",
-     "score": 1724,
-     "ci": 15,
-     "votes": 2019
+     "score": 1723,
+     "ci": 14,
+     "votes": 2030
     }
    ],
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "via": "LMArena dataset lmarena-ai/leaderboard-dataset, config webdev"
   },
   {
@@ -250,7 +250,7 @@
    "note": "Image understanding and mixed text-image prompts.",
    "scored": true,
    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision_style_control/latest",
-   "fetched_at": "2026-12-08T04:13:27Z",
+   "fetched_at": "2026-12-10T04:18:42Z",
    "count": 100,
    "models": [
     {
@@ -371,7 +371,7 @@
    "note": "Models answering with live retrieval, where citation quality matters as much as fluency.",
    "scored": true,
    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/search_style_control/latest",
-   "fetched_at": "2026-12-08T04:13:27Z",
+   "fetched_at": "2026-12-10T04:18:43Z",
    "count": 45,
    "models": [
     {
@@ -487,10 +487,10 @@
    "via": "LMArena dataset lmarena-ai/leaderboard-dataset, config search_style_control"
   }
  ],
- "date": "2026-12-04",
- "generated": "2026-12-08T04:13:27Z",
+ "date": "2026-12-08",
+ "generated": "2026-12-10T04:18:43Z",
  "method": "Crowdsourced blind pairwise voting, scored with a Bradley-Terry model and reported as an Elo-style rating with a 95 percent confidence interval. Gaps under roughly 10 points sit inside the noise floor and should not be read as a ranking.",
- "mirror_latest": "2026-12-07",
+ "mirror_latest": "2026-12-09",
  "oldest_board_as_of": "2026-11-19",
  "source": "arena.ai (formerly LMSYS Chatbot Arena)",
  "source_url": "https://arena.ai/leaderboard/"
