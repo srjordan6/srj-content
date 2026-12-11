@@ -3793,8 +3793,8 @@
       "category": "intellectual property",
       "status": "Settled for $1.5 billion; settlement approved by the district court in July 2026",
       "status_badge": "Settled",
-      "latest_development": "Leave to File Document",
-      "latest_development_date": "2026-12-08",
+      "latest_development": "Notice (Other)",
+      "latest_development_date": "2026-12-09",
       "courtlistener_url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
       "executive_summary": "Authors alleged Anthropic trained Claude on pirated copies of their books. Judge Alsup ruled training on lawfully acquired books was fair use but retaining pirated library copies was not, driving the largest publicly reported copyright settlement in U.S. history: $1.5 billion covering roughly 480,000 works, about $3,000 per book.",
       "why_it_matters": "Sets the first concrete per-work price benchmark for AI training data and drew the piracy/licensing bright line every AI developer now navigates.",
@@ -3811,6 +3811,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
+          "date": "2026-12-09",
+          "title": "Notice (Other)",
+          "doc_no": "698"
+        },
         {
           "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
           "date": "2026-12-08",
@@ -4291,8 +4297,8 @@
       "category": "intellectual property",
       "status": "Pleadings stage; runs in parallel with the 2023 case, which it does not replace",
       "status_badge": "Active Litigation",
-      "latest_development": "Amended Complaint",
-      "latest_development_date": "2026-12-04",
+      "latest_development": "NOTICE by ABKCO Legs Music, Inc., ABKCO Music, Inc., Capitol CMG, Inc., Concord Music Group, Inc., Polygram Publishing, Inc., Songs of Universal, Inc., Universal Music MGB NA LLC, Universal Music Z Tunes LLC, Universal Music Corp., Universal Music Publishing AB, Universal Music Publishing BL Ltd., U",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/72199828/concord-music-group-inc-v-anthropic-pbc/",
       "executive_summary": "The publishers' second action expands the works at issue to more than 20,000 songs and seeks approximately $3 billion, alleging continued training on and reproduction of lyrics after the first suit, and naming company leadership personally.",
       "why_it_matters": "Escalation pattern matters: repeat litigation with individual-officer claims signals how rights holders pressure AI companies that keep training during litigation.",
@@ -4307,6 +4313,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72199828/concord-music-group-inc-v-anthropic-pbc/",
+          "date": "2026-12-10",
+          "title": "NOTICE by ABKCO Legs Music, Inc., ABKCO Music, Inc., Capitol CMG, Inc., Concord Music Group, Inc., Polygram Publishing, Inc., Songs of Universal, Inc., Universal Music MGB NA LLC, Universal Music Z Tunes LLC, Universal Music Corp., Universal Music Publishing AB, Universal Music Publishing BL Ltd., U",
+          "doc_no": "150"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72199828/concord-music-group-inc-v-anthropic-pbc/",
           "date": "2026-12-04",
@@ -4858,7 +4870,7 @@
       "category": "intellectual property",
       "status": "Active; heading toward the first U.S. AI copyright jury trial",
       "status_badge": "Active Litigation",
-      "latest_development": "Administrative Motion to File Under Seal",
+      "latest_development": "Miscellaneous Relief",
       "latest_development_date": "2026-12-09",
       "courtlistener_url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
       "executive_summary": "Visual artists allege Stable Diffusion and downstream tools were trained on billions of scraped images including their works, and can generate outputs in their styles. Induced and direct infringement theories survived dismissal.",
@@ -4877,6 +4889,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+          "date": "2026-12-09",
+          "title": "Miscellaneous Relief",
+          "doc_no": "801"
+        },
         {
           "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
           "date": "2026-12-09",
@@ -7426,6 +7444,42 @@
       "verified_date": "2026-07-30"
     },
     {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
+    },
+    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -7848,42 +7902,6 @@
       "verified_date": "2026-07-30"
     },
     {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
-    },
-    {
       "slug": "umg-v-uncharted-labs-udio",
       "case_name": "UMG Recordings v. Uncharted Labs, Inc. (Udio)",
       "court": "U.S. District Court, S.D. New York",
@@ -8135,8 +8153,8 @@
       "category": "intellectual property",
       "status": "Decided February 2025: use of Westlaw headnotes to train a competing legal AI was not fair use; appellate proceedings followed",
       "status_badge": "Decided",
-      "latest_development": "TRANSCRIPT REQUEST by ROSS Intelligence Inc. for proceedings held on 12/05/2024 before Judge Stephanos Bibas, (Moore, David) (Entered: 06/26/2025)",
-      "latest_development_date": "2025-06-26",
+      "latest_development": "USCA Mandate",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/17131648/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
       "executive_summary": "Thomson Reuters alleged Ross trained its legal research AI on Westlaw headnotes obtained through an intermediary after being refused a license. The court held the copying was not transformative and competed directly with Westlaw.",
       "why_it_matters": "The landmark: first merits ruling on AI training, and its market-competition test is the analytical spine courts now apply across the docket.",
@@ -8151,6 +8169,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/17131648/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
+          "date": "2026-12-10",
+          "title": "USCA Mandate",
+          "doc_no": "809"
+        },
         {
           "url": "https://www.courtlistener.com/docket/17131648/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
           "date": "2025-06-26",
@@ -20492,8 +20516,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ORDER RE: STIPULATED DATA INSPECTION PROTOCOL: NOW, THEREFORE, for good cause shown, IT IS HEREBY ORDERED THAT: Any person subject to this Data Inspection Protocolincluding without limitation the Parties to these actions, their representatives, agents, experts and consultants, all third parties prov",
-      "latest_development_date": "2026-12-03",
+      "latest_development": "Endorsed Letter",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/71997720/the-new-york-times-company-v-perplexity-ai-inc/",
       "executive_summary": "The New York Times Company, The Athletic Media Company, and Wirecutter, Inc. sued Perplexity AI, Inc. in the United States District Court for the Southern District of New York on December 5, 2025. The docket entries show a First Amended Complaint and a motion by Perplexity AI, Inc. to dismiss Counts II, III, IV, and V, but the record does not state the specific claims. As of the newest entry on August 7, 2026, Perplexity AI, Inc. filed a letter to Judge Loretta A. Preska about preservation efforts and technical clarifications, while the motion to dismiss appears still pending.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -20504,6 +20528,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/71997720/the-new-york-times-company-v-perplexity-ai-inc/",
+          "date": "2026-12-10",
+          "title": "Endorsed Letter",
+          "doc_no": "108"
+        },
         {
           "url": "https://www.courtlistener.com/docket/71997720/the-new-york-times-company-v-perplexity-ai-inc/",
           "date": "2026-12-03",
@@ -20818,8 +20848,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "LETTER MOTION to Seal Transcript of Proceedings held on November 12, 2026 addressed to Judge Loretta A. Preska from Brett M. Sandford dated December 4, 2026. Document filed by Perplexity AI, Inc.. (Attachments: # 1 Exhibit A - Redacted Transcript of November 12, 2026 Conference, # 2 Affidavit // Cer",
-      "latest_development_date": "2026-12-04",
+      "latest_development": "Order on Motion to Seal",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/71996467/chicago-tribune-company-llc-v-perplexity-ai-inc/",
       "executive_summary": "Chicago Tribune Company, LLC sued Perplexity AI, Inc. in the District Court for the Southern District of New York, filed December 4, 2025. The docket entries show Perplexity AI, Inc. filed a motion to dismiss Counts II and III of the First Amended Complaint, and Chicago Tribune Company, LLC filed an opposition. The record does not state the underlying type of claim. As of the newest entry on June 17, 2026, Chicago Tribune Company, LLC filed a notice of supplemental authority in connection with its opposition to the motion to dismiss, so the motion appears pending.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -20830,6 +20860,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/71996467/chicago-tribune-company-llc-v-perplexity-ai-inc/",
+          "date": "2026-12-10",
+          "title": "Order on Motion to Seal",
+          "doc_no": "100"
+        },
         {
           "url": "https://www.courtlistener.com/docket/71996467/chicago-tribune-company-llc-v-perplexity-ai-inc/",
           "date": "2026-12-04",
@@ -23225,8 +23261,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ORDER by Judge Trina L. Thompson Order granting Administrative Motion 79 as modified. In light of the joint stipulation, the Court orders that this action be stayed until January 13, 2027. The parties are ordered to submit a joint status report by January 6, 2027. The Court will determine whether th",
-      "latest_development_date": "2026-10-30",
+      "latest_development": "NOTICE of Withdrawal filed by Brian George Liegel, no longer appearing on behalf of Getty Images (US), Inc. in this case (Liegel, Brian) (Filed on 12/10/2026) (Entered: 12/10/2026)",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
       "executive_summary": "Getty Images (US), Inc. sued Stability AI, Ltd. in the District Court, N.D. California on August 14, 2025. Stability AI US Services Corporation and Stability AI, Inc. also appear as defendants in later docket entries. The docket entries show a complaint, an answer, an amended answer, a motion to dismiss, discovery orders, a protective order, and an ESI protocol, but they do not state the specific claims. On April 23, 2026, Judge Trina L. Thompson granted in part and denied in part the defendants' motion to dismiss. As of the newest entry on August 27, 2026, attorney Aditya Vijay Kamdar filed a notice of withdrawal and no longer appears for the Stability AI defendants, and a revised scheduling order set a dispositive motion hearing for August 31, 2027.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -23237,6 +23273,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
+          "date": "2026-12-10",
+          "title": "NOTICE of Withdrawal filed by Brian George Liegel, no longer appearing on behalf of Getty Images (US), Inc. in this case (Liegel, Brian) (Filed on 12/10/2026) (Entered: 12/10/2026)",
+          "doc_no": "82"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
+          "date": "2026-12-10",
+          "title": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
           "date": "2026-10-30",
@@ -28320,8 +28368,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice (Other)",
-      "latest_development_date": "2026-12-01",
+      "latest_development": "Stipulation and Proposed Order",
+      "latest_development_date": "2026-12-09",
       "courtlistener_url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
       "executive_summary": "Jane Doe, New Jersey Doe, Ohio Doe, and South Carolina Roe sued X.AI Corp. and related entities in the United States District Court for the Northern District of California, filed on July 30, 2026. The docket entries do not state the specific claims. As of the newest entry on October 2, 2026, the case has proceeded through motions to stay and transfer, which were denied on September 28, 2026, and a notice of appearance was filed for the plaintiffs.",
       "why_it_matters": null,
@@ -28332,6 +28380,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-12-09",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "115"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
           "date": "2026-12-01",
@@ -29340,8 +29394,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Summons Returned Executed",
-      "latest_development_date": "2026-11-30",
+      "latest_development": "Summons Issued",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
       "executive_summary": "Hannah Sues sued Perplexity AI, Inc. in the District Court for the Northern District of California on July 8, 2026. The docket entries do not state the nature of the claim. Magistrate Judge Sallie Kim granted Sues’s motion to proceed in forma pauperis on July 14, 2026, and a summons was issued on July 24, 2026. Sues filed a motion for entry of default on August 20, 2026, but withdrew it on August 21, 2026. As of the newest entry on August 24, 2026, Sues filed a notice to the U.S. Marshals with an amended USM-285 form and updated service address for the registered agent, so service remains pending.",
       "why_it_matters": null,
@@ -29352,6 +29406,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
+          "date": "2026-12-10",
+          "title": "Summons Issued",
+          "doc_no": "29"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73595240/sues-v-perplexity-ai-inc/",
           "date": "2026-11-30",
@@ -32498,7 +32558,7 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Setting Letter - Teams",
+      "latest_development": "Setting Letter for Teams Hearing",
       "latest_development_date": "2026-12-08",
       "courtlistener_url": "https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/",
       "executive_summary": "Robert Carter and Sabrina Anderson filed a complaint against X.AI Corp. and MZX Tech LLC in the District Court for the Western District of Tennessee on September 23, 2026. The docket entries show a complaint was filed and summonses were issued, but the record does not state what the claims are. As of the newest entry, dated September 25, 2026, District Judge Brian C. Lea signed a standing order. The case was assigned to the Standard track under Local Rule 16.2, and the parties were notified of the court's alternate dispute resolution plan and the right to consent to a magistrate judge.",
@@ -32510,6 +32570,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/",
+          "date": "2026-12-08",
+          "title": "Setting Letter for Teams Hearing",
+          "doc_no": "34"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/",
           "date": "2026-12-08",
@@ -32545,6 +32611,12 @@
           "date": "2026-12-04",
           "title": "Notice of Appearance",
           "doc_no": "29"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/",
+          "date": "2026-12-03",
+          "title": "Order on Motion for Leave to Appear Pro Hac Vice",
+          "doc_no": "28"
         },
         {
           "url": "https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/",
@@ -35914,8 +35986,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Appear Pro Hac Vice",
-      "latest_development_date": "2026-12-09",
+      "latest_development": "Order on Motion to Appear Pro Hac Vice",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -35926,6 +35998,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/",
+          "date": "2026-12-10",
+          "title": "Order on Motion to Appear Pro Hac Vice",
+          "doc_no": "135"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/",
+          "date": "2026-12-10",
+          "title": "Notice Regarding Pro Hac Vice Motion",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/",
           "date": "2026-12-09",
@@ -36694,8 +36778,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Deposition - Notice",
-      "latest_development_date": "2026-12-09",
+      "latest_development": "Withdrawal - Notice",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
       "executive_summary": "Character Technologies, Inc. filed a case in the United States Bankruptcy Court for the District of Delaware on 2026-10-12. The docket entries do not state the claims or the relief sought. The newest entries, dated 2026-10-30, are orders approving motions for admission pro hac vice of Darren Azman, Gregg A. Steinman, and Kristin K. Going, an amended notice of appearance by NAAG Client States, and a notice of filing of a revised exhibit to a proposed bidding procedures order. As of the newest entry, the case remains pending in the bankruptcy court.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -36706,6 +36790,54 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Withdrawal - Notice",
+          "doc_no": "354"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Certificate of Mailing",
+          "doc_no": "356"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Certificate of No Objection",
+          "doc_no": "353"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Order",
+          "doc_no": "349"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Omnibus Hearing Dates",
+          "doc_no": "350"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Deposition - Notice",
+          "doc_no": "352"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Objection",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-10",
+          "title": "Agenda of Matters Scheduled for Hearing - Notice",
+          "doc_no": "348"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
           "date": "2026-12-09",
@@ -38316,8 +38448,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order on Motion for Pro Hac Vice",
-      "latest_development_date": "2026-12-09",
+      "latest_development": "Order AND Set Motion and Deadlines/Hearings AND ~Util - Set Deadlines/Hearings AND ~Util - Terminate Motions",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/75087621/elvis-presley-enterprises-llc-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -38328,6 +38460,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75087621/elvis-presley-enterprises-llc-v-suno-inc/",
+          "date": "2026-12-10",
+          "title": "Order AND Set Motion and Deadlines/Hearings AND ~Util - Set Deadlines/Hearings AND ~Util - Terminate Motions",
+          "doc_no": "27"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75087621/elvis-presley-enterprises-llc-v-suno-inc/",
           "date": "2026-12-09",
@@ -42370,7 +42508,7 @@
       "filed_date": "2026-12-04",
       "plaintiffs": "Bishop",
       "defendants": "Uncharted Labs, Inc. d/b/a Udio.com",
-      "category": "unclassified",
+      "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
       "latest_development": "Report regarding Copyright",
@@ -42398,7 +42536,9 @@
           "doc_no": "2"
         }
       ],
-      "tags": [],
+      "tags": [
+        "copyright"
+      ],
       "related_slugs": [],
       "display_order": 2932,
       "verified_date": "2026-12-05"
@@ -42415,8 +42555,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "CIVIL JUDGMENT  in favor of OpenAI OpCo, LLC against Robert James Swint. For the reasons stated in the November 24, 2026, order, this action is dismissed.The Court certifies under 28 U.S.C. § 1915(a)(3) that any appeal from the Courts judgment would not be taken in good faith. See Coppedge v. Unite",
-      "latest_development_date": "2026-11-30",
+      "latest_development": "Notice of Appeal",
+      "latest_development_date": "2026-12-10",
       "courtlistener_url": "https://www.courtlistener.com/docket/75113344/swint-v-openai-opco-llc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -42427,6 +42567,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75113344/swint-v-openai-opco-llc/",
+          "date": "2026-12-10",
+          "title": "Notice of Appeal",
+          "doc_no": "5"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75113344/swint-v-openai-opco-llc/",
+          "date": "2026-12-10",
+          "title": "Appeal Record Sent to USCA - Electronic File",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75113344/swint-v-openai-opco-llc/",
           "date": "2026-11-30",
@@ -42854,10 +43006,10 @@
       "plaintiffs": "Komor",
       "defendants": "Anthropic, PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "COMPLAINT against Anthropic, PBC. Filed by Christian Robert Komor. Consent/Declination due by 12/17/2026. (Attachments: # 1 Civil Cover Sheet, # 2 Envelope) (kmg, COURT STAFF) (Filed on 12/3/2026) (Entered: 12/04/2026)",
+      "latest_development_date": "2026-12-03",
       "courtlistener_url": "https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -42867,7 +43019,14 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/",
+          "date": "2026-12-03",
+          "title": "COMPLAINT against Anthropic, PBC. Filed by Christian Robert Komor. Consent/Declination due by 12/17/2026. (Attachments: # 1 Civil Cover Sheet, # 2 Envelope) (kmg, COURT STAFF) (Filed on 12/3/2026) (Entered: 12/04/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 2965,
@@ -42883,10 +43042,10 @@
       "plaintiffs": "Kao",
       "defendants": "Anthropic, PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Case assigned to Magistrate Judge Joseph C. Spero. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A",
+      "latest_development_date": "2026-11-27",
       "courtlistener_url": "https://www.courtlistener.com/docket/75179028/kao-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -42896,12 +43055,31 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75179028/kao-v-anthropic-pbc/",
+          "date": "2026-11-27",
+          "title": "Case assigned to Magistrate Judge Joseph C. Spero. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A",
+          "doc_no": "3"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75179028/kao-v-anthropic-pbc/",
+          "date": "2026-11-25",
+          "title": "Proposed Summons. (Belong, Gelian Dominique) (Filed on 11/25/2026) (Entered: 11/25/2026)",
+          "doc_no": "2"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75179028/kao-v-anthropic-pbc/",
+          "date": "2026-11-25",
+          "title": "COMPLAINT against Anthropic, PBC ( Filing fee $ 405, receipt number ACANDC-22777315.). Filed by Megan Kao. (Belong, Gelian Dominique) (Filed on 11/25/2026) (Entered: 11/25/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 2975,
       "verified_date": "2026-12-09"
     }
   ],
-  "generated": "2026-12-10T04:18:44Z"
+  "generated": "2026-12-11T01:27:42Z"
 }
