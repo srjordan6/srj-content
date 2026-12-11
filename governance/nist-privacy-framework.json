@@ -1,0 +1,68 @@
+{
+    "slug": "nist-privacy-framework",
+    "howto": {
+        "name": "How to start using the NIST Privacy Framework 1.1",
+        "steps": [
+            {
+                "name": "Map your data processing",
+                "text": "Use the Identify-P Categories to inventory the systems, products and services that process personal data, who is in the data processing ecosystem, and where privacy risk arises."
+            },
+            {
+                "name": "Write a Current Profile",
+                "text": "Select the Core outcomes that apply to you and record how far you achieve each one today. The framework does not prescribe a Profile template."
+            },
+            {
+                "name": "Set a Target Profile and a Tier",
+                "text": "Choose the outcomes you want to reach and the Tier, from Partial to Adaptive, that fits your risk and resources. The Tier definitions now sit in Appendix E on NIST's website."
+            },
+            {
+                "name": "Use it with CSF 2.0",
+                "text": "For cybersecurity-related privacy events, you can use the CSF 2.0 Functions alongside Identify-P, Govern-P, Control-P and Communicate-P rather than Protect-P alone."
+            },
+            {
+                "name": "Cover machine learning systems",
+                "text": "Read Section 1.2.2 and apply the same Core outcomes to training data, models and automated decisions, managed alongside your other enterprise risks."
+            }
+        ]
+    },
+    "short": "NIST's voluntary framework for managing privacy risk. Version 1.1, published December 8, 2026 as CSWP 40, follows the structure of CSF 2.0 and adds a section on privacy risk in machine learning systems.",
+    "title": "NIST Privacy Framework 1.1",
+    "parent": "general-business-governance",
+    "aliases": [
+        "NIST Privacy Framework",
+        "NIST PF 1.1",
+        "NIST CSWP 40"
+    ],
+    "subtitle": "Identify-P, Govern-P, Control-P, Communicate-P, Protect-P",
+    "body_html": "<nav class=\"srjgov-toc\" aria-label=\"On this page\"><p class=\"srjgov-toc-label\">On this page</p><ul><li><a href=\"#where-it-stands\">Where it stands</a></li><li><a href=\"#what-it-is\">What it is</a></li><li><a href=\"#what-changed\">What changed in 1.1</a></li><li><a href=\"#the-core\">The Core: five Functions</a></li><li><a href=\"#machine-learning\">Machine learning and AI</a></li><li><a href=\"#crosswalk\">Crosswalk to CSF 2.0 and the AI RMF</a></li><li><a href=\"#still-coming\">What NIST says is still coming</a></li><li><a href=\"#sources\">Primary sources</a></li></ul></nav>\n\n<div class=\"srjgov-tldr\"><p class=\"srjgov-tldr-label\">The one-paragraph version</p><p>The NIST Privacy Framework helps an organization find and manage the privacy risks that come from processing personal data. Version 1.1 was published on December 8, 2026 as NIST Cybersecurity White Paper (CSWP) 40. It reshapes the Core to follow the structure of the Cybersecurity Framework (CSF) 2.0, so the two can be used together. It also adds a section on privacy risk in machine learning systems, large language models and automated decision-making. Like the rest of NIST's frameworks, it is voluntary.</p></div>\n\n<h2 id=\"where-it-stands\">Where it stands</h2>\n<p>NIST published the final Privacy Framework 1.1 on December 8, 2026, after a public draft in April 2025. The publication is CSWP 40, DOI 10.6028/NIST.CSWP.40. It replaces version 1.0, which NIST released in January 2020. Some material that used to sit inside the document now lives on NIST's website, so NIST can update it faster. That covers the guidance on using the framework (the old Section 3) and Appendices D and E.</p>\n\n<h2 id=\"what-it-is\">What it is</h2>\n<p>The Privacy Framework is a voluntary tool. NIST says it is meant to help organizations identify and manage privacy risk so they can build new products and services while protecting people's privacy. It sets out high-level outcomes rather than required controls, and nothing certifies against it. It has three parts: the Core, Organizational Profiles and Implementation Tiers.</p>\n<p>The Core is a set of privacy outcomes grouped into Functions, Categories and Subcategories. A Profile is an organization's selection from the Core, with a Current Profile showing where it is and a Target Profile showing where it wants to be. The Tiers describe how mature an organization's privacy risk management is: Partial, Risk Informed, Repeatable and Adaptive. The Tier definitions moved to Appendix E on NIST's website in 1.1.</p>\n\n<h2 id=\"what-changed\">What changed in 1.1</h2>\n<ul>\n<li><strong>Alignment with CSF 2.0.</strong> NIST says 1.1 follows the structure of CSF 2.0 so organizations can use both frameworks together. Category names such as Platform Security and Technology Infrastructure Resilience now match CSF 2.0's.</li>\n<li><strong>A new section on innovation and machine learning.</strong> Section 1.2.2, Enabling Innovation through Privacy Risk Management, covers ML systems, LLMs and automated decision-making.</li>\n<li><strong>Content moved online.</strong> The use guideline and Appendices D and E are now web pages, which NIST can revise between editions.</li>\n<li><strong>Supporting material promised.</strong> NIST says most public comments on the draft asked for more supplemental material, and it has published a roadmap for it.</li>\n</ul>\n\n<h2 id=\"the-core\">The Core: five Functions</h2>\n<p>The Core in 1.1 has five Functions. The first four deal with privacy risk from data processing in general. Protect-P is specifically about privacy events that come from cybersecurity incidents, and CSWP 40 says CSF 2.0 can be used to manage those risks further.</p>\n<table>\n<thead><tr><th>Function</th><th>Categories in 1.1</th></tr></thead>\n<tbody>\n<tr><td>Identify-P (ID-P)</td><td>Inventory and Mapping (ID.IM-P); Business Environment (ID.BE-P); Risk Assessment (ID.RA-P)</td></tr>\n<tr><td>Govern-P (GV-P)</td><td>Governance Policies, Processes, and Procedures (GV.PO-P); Risk Management Strategy (GV.RM-P); Oversight (GV.OV-P); Roles, Responsibilities, and Authorities (GV.RR-P); Data Processing Ecosystem Risk Management (GV.DE-P); Awareness and Training (GV.AT-P); Monitoring and Review (GV.MT-P)</td></tr>\n<tr><td>Control-P (CT-P)</td><td>Data Processing Policies, Processes, and Procedures (CT.PO-P); Data Processing Management (CT.DM-P); Disassociated Processing (CT.DP-P)</td></tr>\n<tr><td>Communicate-P (CM-P)</td><td>Communication Policies, Processes, and Procedures (CM.PO-P); Data Processing Awareness (CM.AW-P)</td></tr>\n<tr><td>Protect-P (PR-P)</td><td>Data Protection Policies, Processes, and Procedures (PR.PO-P); Identity Management, Authentication, and Access Control (PR.AA-P); Data Security (PR.DS-P); Platform Security (PR.PS-P); Technology Infrastructure Resilience (PR.IR-P)</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"machine-learning\">Machine learning and AI</h2>\n<p>Section 1.2.2 is the part of 1.1 that speaks to AI. It covers machine learning systems, large language models and automated decision-making technologies. It explains that privacy risks can arise when ML systems are trained on data, and it names risks such as training on data without consent, bias, and attacks that expose personal information. It says those risks can grow with the scale and complexity of the systems.</p>\n<p>NIST's answer is to use the same Core. An organization can pick Core outcomes, such as clear roles, monitoring and privacy-enhancing techniques, to manage ML privacy risk. The section also warns that privacy goals and ML goals can pull against each other, with differential privacy reducing data accuracy as its example. NIST's view is that addressing privacy risk early can help build trustworthy ML systems, and that ML risk should be managed alongside an organization's other enterprise risks.</p>\n<p>CSWP 40 does not mention the <a href=\"/ai-compliance/nist-ai-rmf/\">NIST AI Risk Management Framework</a> by name. It cites ISO/IEC 42001 in a footnote. The mapping to the AI RMF below is our own reading, not a NIST crosswalk.</p>\n\n<h2 id=\"crosswalk\">Crosswalk to CSF 2.0 and the AI RMF</h2>\n<p>The CSF 2.0 column follows CSWP 40's statement that 1.1 follows CSF 2.0's structure and that CSF 2.0 can support Protect-P. The AI RMF column is this site's editorial mapping. NIST has said it will publish a mapping of CSF 2.0 to PF 1.1, and that should take precedence when it appears.</p>\n<table>\n<thead><tr><th>Privacy Framework 1.1</th><th><a href=\"/ai-compliance/nist-csf-ai/\">CSF 2.0</a></th><th><a href=\"/ai-compliance/nist-ai-rmf/\">AI RMF 1.0</a> (our mapping)</th></tr></thead>\n<tbody>\n<tr><td>Identify-P: inventory, business environment, risk assessment</td><td>Identify (ID)</td><td>MAP for context and inventory; MEASURE for assessing the risk</td></tr>\n<tr><td>Govern-P: policy, strategy, oversight, roles, ecosystem, training, monitoring</td><td>Govern (GV)</td><td>GOVERN</td></tr>\n<tr><td>Control-P: data processing management, disassociated processing</td><td>No equivalent Function</td><td>MANAGE, for decisions on how data is used in training and operation</td></tr>\n<tr><td>Communicate-P: transparency and awareness of data processing</td><td>No equivalent Function</td><td>GOVERN and MAP, where they deal with transparency to affected people</td></tr>\n<tr><td>Protect-P: data protection, access control, data security, platform and infrastructure</td><td>Protect (PR); Detect, Respond and Recover for cybersecurity-related privacy events</td><td>MANAGE</td></tr>\n</tbody>\n</table>\n<p>In practice, an organization that already runs CSF 2.0 can reuse its Govern, Identify and Protect work, then add the Control-P and Communicate-P outcomes, which only the Privacy Framework covers. An organization using the AI RMF for its AI systems can use Section 1.2.2 and the Core to fill in the privacy side of that work.</p>\n\n<h2 id=\"still-coming\">What NIST says is still coming</h2>\n<p>NIST has published a PF 1.1 Roadmap for supplemental material. It lists three items as planned, not yet released: implementation guidance for 1.1, an updated small business quick-start guide, and a mapping of CSF 2.0 to PF 1.1. NIST's resource repository already has sections for 1.1 crosswalks, profiles, and guidelines and tools.</p>\n\n<h2 id=\"sources\">Primary sources</h2>\n<p>We keep this page current, but where a decision turns on exact wording, read the source.</p>\n<ul>\n<li><a href=\"https://doi.org/10.6028/NIST.CSWP.40\" target=\"_blank\" rel=\"noopener\">NIST CSWP 40, NIST Privacy Framework 1.1 (December 8, 2026)</a></li>\n<li><a href=\"https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11\" target=\"_blank\" rel=\"noopener\">NIST news release: NIST Finalizes Update to Privacy Framework, Releases Version 1.1</a></li>\n<li><a href=\"https://csrc.nist.gov/News/2026/NIST-Privacy-Framework-1-1\" target=\"_blank\" rel=\"noopener\">NIST Computer Security Resource Center: NIST Privacy Framework 1.1</a></li>\n<li><a href=\"https://www.nist.gov/privacy-framework/using-privacy-framework-11\" target=\"_blank\" rel=\"noopener\">Using the Privacy Framework 1.1 (use guideline)</a></li>\n<li><a href=\"https://www.nist.gov/privacy-framework/privacy-framework/appendix-e\" target=\"_blank\" rel=\"noopener\">Appendix E: Implementation Tiers</a></li>\n<li><a href=\"https://www.nist.gov/document/privacy-framework-11-roadmap\" target=\"_blank\" rel=\"noopener\">PF 1.1 Roadmap</a></li>\n<li><a href=\"https://www.nist.gov/privacy-framework/resource-repository/pf-11-resources/crosswalks\" target=\"_blank\" rel=\"noopener\">PF 1.1 crosswalks in NIST's resource repository</a></li>\n</ul>\n",
+    "citations": [
+        {
+            "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+            "year": "2026",
+            "quote": "The Privacy Framework 1.1 follows the structure of CSF 2.0",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST Cybersecurity White Paper 40, NIST Privacy Framework 1.1 (December 8, 2026)"
+        },
+        {
+            "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+            "year": "2026",
+            "quote": "Proactively addressing privacy risks can be an element towards building trustworthy ML systems",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST CSWP 40, Section 1.2.2, Enabling Innovation through Privacy Risk Management"
+        },
+        {
+            "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+            "year": "2026",
+            "quote": "introduces a new section on enabling innovation through privacy risk management",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1 (news release, December 8, 2026)"
+        }
+    ],
+    "seo_title": "NIST Privacy Framework 1.1: What Changed, the Core, and a Crosswalk to CSF 2.0 and the AI RMF",
+    "legal_class": "voluntary",
+    "legal_label": "Voluntary standard or framework: adopted by choice, with no legal force or penalties of its own",
+    "status_date": "2026-12-08",
+    "focus_keyword": "NIST Privacy Framework 1.1",
+    "instrument_class": "standard",
+    "meta_description": "NIST Privacy Framework 1.1 (CSWP 40, December 8, 2026): what changed from 1.0, the five Functions and their Categories, the new machine learning section, and a crosswalk to CSF 2.0 and the AI RMF."
+}
