@@ -1,5 +1,5 @@
 {
-    "count": 976,
+    "count": 980,
     "terms": [
         {
             "slug": "agent",
@@ -1318,7 +1318,7 @@
                     "label": "The product"
                 }
             ],
-            "definition": "An AI assistant integrated directly into existing software, suggesting rather than acting autonomously. The dominant enterprise adoption pattern because it upgrades a workflow without replacing it."
+            "definition": "An AI assistant integrated directly into existing software, suggesting rather than acting autonomously. It is the dominant enterprise adoption pattern because it upgrades a workflow without replacing it."
         },
         {
             "slug": "data-residency",
@@ -11358,6 +11358,50 @@
             "authored_on": "2026-12-02",
             "authored_here": true,
             "promoted_from": "synced_glossary_terms id 269997"
+        },
+        {
+            "slug": "fp8",
+            "term": "FP8",
+            "example": "Serving a language model in FP8 on an accelerator to fit more requests per chip.",
+            "category": "Systems & Infrastructure",
+            "definition": "An 8-bit floating point number format used by AI chips for training and inference. It comes in two versions: E4M3, with more precision, and E5M2, with more range. It roughly doubles throughput over 16-bit formats and halves memory traffic, usually with under 1 percent accuracy loss.",
+            "author_note": "Written by the theworldofai editor 2026-12-10 at Stephen's request, from his Consensus summary on FP8 and FP4 formats. Formats from Micikevicius et al. 2022 (source_url, research r0001056); under 1 percent loss on Intel Gaudi 2 from Lee et al. 2025 (r0001060). Papers not read in full this session; DOIs queued for check on bridge row 3645. Related: FP4, NVFP4, MXFP4, Quantization.",
+            "authored_on": "2026-12-10",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 277798"
+        },
+        {
+            "slug": "mxfp4",
+            "term": "MXFP4",
+            "example": "A chip maker supporting MXFP4 because it is an open, multi-vendor format.",
+            "category": "Systems & Infrastructure",
+            "definition": "The open microscaling 4-bit format: FP4 values grouped in small blocks that share a power-of-two scale. It is cheaper in silicon than NVFP4 but about 10 percent less accurate on benchmarks before software fixes, which can close most of that gap.",
+            "author_note": "Written by the theworldofai editor 2026-12-10 at Stephen's request, from his Consensus summary on FP8 and FP4. Accuracy gap, chip-area saving and software fixes from Chhugani et al. 2026 (source_url, r0001065); power-of-two scale error from Egiazarian et al. 2026 (r0001066). The OCP Microscaling specification was not read this session, so block size is not stated. Related: FP4, NVFP4.",
+            "authored_on": "2026-12-10",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 277799"
+        },
+        {
+            "slug": "nvfp4",
+            "term": "NVFP4",
+            "example": "A model published in NVFP4 to run on Blackwell-generation GPUs.",
+            "category": "Systems & Infrastructure",
+            "definition": "NVIDIA's 4-bit format: FP4 values in blocks of 16, each block with its own FP8 scale, plus one FP32 scale for the whole tensor. The extra scaling restores range and makes it more accurate than MXFP4, at about 4.5 bits of storage per value.",
+            "author_note": "Written by the theworldofai editor 2026-12-10 at Stephen's request, from his Consensus summary on FP8 and FP4. Structure and 4.5 bits per value from Sen et al. 2026 (source_url, r0001064); accuracy lead over MXFP4 from Chhugani et al. 2026 (r0001065). NVIDIA's own specification page was not read this session. Related: FP4, MXFP4.",
+            "authored_on": "2026-12-10",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 277800"
+        },
+        {
+            "slug": "fp4",
+            "term": "FP4",
+            "example": "A B200 serving a model in FP4 about 2.2 times faster than in BF16 at large batch.",
+            "category": "Systems & Infrastructure",
+            "definition": "A 4-bit floating point number format (E2M1) that stores each value in half the space of FP8. On its own it loses too much accuracy, so it is used with shared scale factors, as in NVFP4 and MXFP4. Gains are largest at big batch sizes; at small batch, memory speed rather than math is the limit.",
+            "author_note": "Written by the theworldofai editor 2026-12-10 at Stephen's request, from his Consensus summary on FP8 and FP4. 2.2x over BF16 and small-batch finding from Egiazarian et al. 2026 (source_url, r0001066); unscaled FP4 collapsing accuracy from Sen et al. 2026 (r0001064). Papers not read in full this session. Related: FP8, NVFP4, MXFP4, Quantization.",
+            "authored_on": "2026-12-10",
+            "authored_here": true,
+            "promoted_from": "synced_glossary_terms id 277801"
         }
     ],
     "source": {
