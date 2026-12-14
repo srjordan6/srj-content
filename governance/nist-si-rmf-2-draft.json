@@ -1,0 +1,86 @@
+{
+    "slug": "nist-si-rmf-2-draft",
+    "howto": {
+        "name": "How to comment on the SI RMF 2.0 draft",
+        "steps": [
+            {
+                "name": "Read the draft",
+                "text": "Download NIST SP 2400-101 ipd from NIST and read the Notes for Reviewers first; they say what NIST most wants feedback on."
+            },
+            {
+                "name": "Compare it with your current program",
+                "text": "Check the subcategories whose wording changed from AI RMF 1.0, chiefly GOVERN 3, MEASURE 2.11, MEASURE 2.12 and MANAGE 2.1, against the practices you run today."
+            },
+            {
+                "name": "Write specific comments",
+                "text": "Cite the section or subcategory number for each point and propose replacement text where you can."
+            },
+            {
+                "name": "Email NIST by February 8, 2027",
+                "text": "Send comments to SIframework@nist.gov with the subject line 'Public Comment on SI RMF 2.0 IPD'. Comments are published, so leave out personal or sensitive information."
+            }
+        ]
+    },
+    "short": "NIST's proposed update to the AI Risk Management Framework, released December 9, 2026 as the Super Intelligence Risk Management Framework (SI RMF 2.0), NIST SP 2400-101 ipd. It keeps Govern, Map, Measure and Manage, adds an eighth trustworthiness characteristic, and is open for comment until February 8, 2027.",
+    "title": "NIST SI RMF 2.0 Draft (Proposed AI RMF 2.0)",
+    "parent": "ai-governance-standards",
+    "aliases": [
+        "SI RMF 2.0",
+        "NIST SP 2400-101",
+        "AI RMF 2.0",
+        "Super Intelligence Risk Management Framework",
+        "NIST RMF 2.0 draft"
+    ],
+    "children": [
+    ],
+    "subtitle": "The draft successor to AI RMF 1.0, open for public comment until February 8, 2027",
+    "body_html": "<nav class=\"srjgov-toc\" aria-label=\"On this page\"><p class=\"srjgov-toc-label\">On this page</p><ul><li><a href=\"#where-it-stands\">Where it stands</a></li><li><a href=\"#what-it-is\">What the draft is</a></li><li><a href=\"#what-changed\">What changed from AI RMF 1.0</a></li><li><a href=\"#trustworthiness\">The eight trustworthiness characteristics</a></li><li><a href=\"#the-core\">The Core: four functions</a></li><li><a href=\"#agents\">Agentic systems</a></li><li><a href=\"#what-it-means\">What it means if you already use the AI RMF</a></li><li><a href=\"#how-to-comment\">How to comment</a></li><li><a href=\"#sources\">Primary sources</a></li></ul></nav>\n\n<div class=\"srjgov-tldr\"><p class=\"srjgov-tldr-label\">The one-paragraph version</p><p>On December 9, 2026, NIST released the initial public draft of the Super Intelligence Risk Management Framework, SI RMF 2.0, published as NIST SP 2400-101 ipd. It is the first full revision of the AI Risk Management Framework that NIST released in January 2023 as NIST AI 100-1. The draft keeps the four functions (Govern, Map, Measure, Manage), swaps \"artificial intelligence\" for \"super intelligence\" to follow Executive Order 14434, and adds an eighth trustworthiness characteristic. NIST is taking comments until February 8, 2027. It is a proposal, not a final framework, and like 1.0 it is voluntary.</p></div>\n\n<h2 id=\"where-it-stands\">Where it stands</h2>\n<p>This is a draft out for public comment. NIST published it on December 9, 2026, and the comment period closes on February 8, 2027. NIST is holding an informational webinar on the draft on December 15, 2026, from 11:30 a.m. to 12:00 p.m. Eastern. Until NIST publishes a final version, <a href=\"/ai-compliance/nist-ai-rmf/\">AI RMF 1.0</a> remains the current framework.</p>\n<p>The draft says NIST plans a formal review of the framework no later than 2028. Its program page says the Roadmap, Crosswalk and Perspectives pages will be revised after the final SI RMF is released.</p>\n\n<h2 id=\"what-it-is\">What the draft is</h2>\n<p>NIST describes the draft as \"intended to be a voluntary and flexible resource\" for managing the risks of designing, developing, using and evaluating SI systems. It updates AI RMF 1.0 and, in NIST's words, responds to the White House's July 2025 AI Action Plan. The introduction also lists a new aim that 1.0 did not have: to promote the adoption of SI systems.</p>\n<p>The draft defines an SI system the way 1.0 defined an AI system, as \"a machine-based system that can, for a given set of defined objectives, make predictions,\" recommendations or decisions. That definition is adapted from the National AI Initiative Act of 2020. The rename itself comes from <a href=\"https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/\" target=\"_blank\" rel=\"noopener\">Executive Order 14434</a> of September 29, 2026, which directed agencies to use \"super intelligence\" in place of \"artificial intelligence.\" In this draft, SI means the same systems AI meant in 1.0, not a new class of more capable systems.</p>\n<p>The legal notices page discloses that Google Gemini helped with brainstorming and wording, and says all content was reviewed and verified by the authors. No individual authors are named.</p>\n\n<h2 id=\"what-changed\">What changed from AI RMF 1.0</h2>\n<p>NIST does not publish a changelog or a line-by-line mapping with the draft. The comparison below sets the draft's text next to the published text of NIST AI 100-1. Where we describe a difference, it is our reading of the two documents.</p>\n<table>\n<thead><tr><th>Item</th><th>AI RMF 1.0 (January 2023)</th><th>SI RMF 2.0 draft (December 2026)</th></tr></thead>\n<tbody>\n<tr><td>Name</td><td>Artificial Intelligence Risk Management Framework</td><td>Super Intelligence Risk Management Framework</td></tr>\n<tr><td>Stated purpose</td><td>Manage AI risk and promote trustworthy AI</td><td>Same, plus promoting the adoption of SI systems</td></tr>\n<tr><td>Trustworthiness characteristics</td><td>Seven</td><td>Eight: adds Accurate, with Systematic Error Managed</td></tr>\n<tr><td>Fairness heading</td><td>Fair, with Harmful Bias Managed</td><td>Fair</td></tr>\n<tr><td>GOVERN 3</td><td>Workforce diversity, equity, inclusion and accessibility processes are prioritized</td><td>Cross-functional expertise, accessibility requirements and broad input from SI actors</td></tr>\n<tr><td>MEASURE 2.11</td><td>Fairness and bias are evaluated</td><td>Fairness and accuracy, including systematic error, are evaluated</td></tr>\n<tr><td>MEASURE 2.12</td><td>Environmental impact and sustainability are assessed</td><td>Resource use, such as energy and compute, is measured to support cost-benefit analysis</td></tr>\n<tr><td>MANAGE 2.1</td><td>Resources are weighed along with viable non-AI alternatives</td><td>Resources are prioritized by risk magnitude or likelihood</td></tr>\n<tr><td>MANAGE 3.2</td><td>Pre-trained models are monitored</td><td>Changes to pre-trained models used in SI development are monitored</td></tr>\n<tr><td>Agentic systems</td><td>Not addressed</td><td>Scope limits, traceable logging and permission controls in Section 3.3</td></tr>\n<tr><td>Core size</td><td>4 functions, 19 categories, 72 subcategories</td><td>4 functions, 19 categories, 72 subcategories</td></tr>\n</tbody>\n</table>\n<p>NIST says the updated functions, categories and subcategories \"are intended to be backwards compatible with mappings\" such as crosswalks and SI RMF Profiles. That means a crosswalk or profile built on 1.0 should still line up by number, though the wording behind several numbers has changed.</p>\n\n<h2 id=\"trustworthiness\">The eight trustworthiness characteristics</h2>\n<p>Section 3 of the draft lists these characteristics of a trustworthy SI system:</p>\n<ul>\n<li>3.1 Valid and Reliable</li>\n<li>3.2 Safe</li>\n<li>3.3 Secure and Resilient</li>\n<li>3.4 Accountable and Transparent</li>\n<li>3.5 Explainable and Interpretable</li>\n<li>3.6 Privacy-Enhanced</li>\n<li>3.7 Fair</li>\n<li>3.8 Accurate, with Systematic Error Managed</li>\n</ul>\n<p>The draft defines fairness this way: \"A fair SI system produces consistent outputs that are neutral and uninfluenced by favoritism or unlawful discrimination.\" Bias now appears mainly under 3.8, which treats it as systematic error, \"a consistent deviation from correct values.\" In 1.0, harmful bias was part of the fairness characteristic itself and covered systemic, computational and human-cognitive bias.</p>\n\n<h2 id=\"the-core\">The Core: four functions</h2>\n<p>The Core keeps the same four functions as 1.0. Counted from Tables 2 to 5 of the draft, they hold 19 categories and 72 subcategories.</p>\n<table>\n<thead><tr><th>Function</th><th>What it covers</th><th>Categories</th><th>Subcategories</th></tr></thead>\n<tbody>\n<tr><td>GOVERN</td><td>Policies, accountability, roles, culture and third-party risk</td><td>6</td><td>19</td></tr>\n<tr><td>MAP</td><td>Context, intended use, business value and impacts</td><td>5</td><td>18</td></tr>\n<tr><td>MEASURE</td><td>Testing, evaluation and tracking of the trustworthiness characteristics</td><td>4</td><td>22</td></tr>\n<tr><td>MANAGE</td><td>Prioritizing, treating, monitoring and responding to risk</td><td>4</td><td>13</td></tr>\n</tbody>\n</table>\n<p>Appendices A to E cover actor tasks, how SI risk differs from ordinary software risk, human-SI interaction, SI RMF attributes and profiles.</p>\n\n<h2 id=\"agents\">Agentic systems</h2>\n<p>The draft is the first version of the framework to speak to AI agents directly. Section 3.3 says \"agentic SI systems may be designed with\" clear scope constraints, traceable logging and permission controls, to prevent unauthorized decisions and resist adversarial use. Appendix B lists generative and agentic SI among the system types that may need further guidance. The draft does not add a separate agent profile.</p>\n\n<h2 id=\"what-it-means\">What it means if you already use the AI RMF</h2>\n<p>Nothing changes until NIST finalizes the framework, and even then it stays voluntary. Because the numbering is meant to stay compatible, most programs will not need to rebuild their control maps. They will need to reread the subcategories whose wording changed, chiefly GOVERN 3, MEASURE 2.11, MEASURE 2.12 and MANAGE 2.1, and decide whether their own practices still match.</p>\n<p>Some state laws and contracts point to \"the NIST AI RMF\" by name. Whether those references move to SI RMF 2.0 once it is final will depend on each law's or contract's wording, and this draft does not settle that. Organizations that also use the <a href=\"/ai-compliance/nist-ai-600-1/\">Generative AI Profile</a> should watch for an updated profile, since NIST's program page says related resources will be revised after the final framework is out.</p>\n\n<h2 id=\"how-to-comment\">How to comment</h2>\n<p>Send comments by email to <a href=\"mailto:SIframework@nist.gov\">SIframework@nist.gov</a> with the subject line \"Public Comment on SI RMF 2.0 IPD.\" The deadline is February 8, 2027. NIST says all comments will be published, so leave out personal or sensitive information.</p>\n\n<h2 id=\"sources\">Primary sources</h2>\n<p>We keep this page current, but where a decision turns on exact wording, read the source.</p>\n<ul>\n<li><a href=\"https://doi.org/10.6028/NIST.SP.2400-101.ipd\" target=\"_blank\" rel=\"noopener\">NIST SP 2400-101 ipd, Super Intelligence Risk Management Framework (SI RMF 2.0), Initial Public Draft (December 9, 2026)</a></li>\n<li><a href=\"https://www.nist.gov/itl/ai-risk-management-framework\" target=\"_blank\" rel=\"noopener\">NIST SI Risk Management Framework program page</a></li>\n<li><a href=\"https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si\" target=\"_blank\" rel=\"noopener\">NIST informational webinar on the SI RMF 2.0 draft (December 15, 2026)</a></li>\n<li><a href=\"https://doi.org/10.6028/NIST.AI.100-1\" target=\"_blank\" rel=\"noopener\">NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0), January 2023</a></li>\n<li><a href=\"https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/\" target=\"_blank\" rel=\"noopener\">Executive Order 14434, Inaugurating the Era of Super Intelligence (September 29, 2026)</a></li>\n</ul>\n",
+    "citations": [
+        {
+            "url": "https://doi.org/10.6028/NIST.SP.2400-101.ipd",
+            "year": "2026",
+            "quote": "intended to be a voluntary and flexible resource",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST SP 2400-101 ipd, Super Intelligence Risk Management Framework (SI RMF 2.0), Initial Public Draft (December 9, 2026)"
+        },
+        {
+            "url": "https://doi.org/10.6028/NIST.SP.2400-101.ipd",
+            "year": "2026",
+            "quote": "A fair SI system produces consistent outputs that are neutral and uninfluenced by favoritism or unlawful discrimination.",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST SP 2400-101 ipd, Section 3.7, Fair"
+        },
+        {
+            "url": "https://doi.org/10.6028/NIST.SP.2400-101.ipd",
+            "year": "2026",
+            "quote": "are intended to be backwards compatible with mappings",
+            "author": "National Institute of Standards and Technology",
+            "journal": "NIST SP 2400-101 ipd, Notes for Reviewers"
+        },
+        {
+            "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+            "year": "2026",
+            "title": "SI Risk Management Framework",
+            "publisher": "NIST"
+        },
+        {
+            "url": "https://doi.org/10.6028/NIST.AI.100-1",
+            "year": "2023",
+            "title": "NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+            "publisher": "NIST"
+        }
+    ],
+    "seo_title": "NIST SI RMF 2.0 Draft: What Changed From the AI RMF and How to Comment",
+    "legal_class": "voluntary",
+    "legal_label": "Voluntary standard or framework: adopted by choice, with no legal force or penalties of its own",
+    "status_date": "2026-12-09",
+    "focus_keyword": "NIST SI RMF 2.0",
+    "standard_meta": {
+        "kind": "framework (voluntary, U.S. federal), initial public draft",
+        "issuer": "National Institute of Standards and Technology (NIST)",
+        "edition": "Initial public draft, December 9, 2026",
+        "issuer_url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    "instrument_class": "standard",
+    "meta_description": "NIST's draft SI RMF 2.0 (SP 2400-101 ipd, December 9, 2026): what changed from AI RMF 1.0, the eight trustworthiness characteristics, the Core, agentic systems, and how to comment by February 8, 2027."
+}
