@@ -1,0 +1,98 @@
+{
+    "slug": "pren-18228",
+    "howto": {
+        "name": "How to prepare for prEN 18228",
+        "steps": [
+            {
+                "name": "Confirm which systems are high-risk",
+                "text": "Classify each AI system against Article 6 and Annexes I and III. Article 9 binds providers of high-risk systems."
+            },
+            {
+                "name": "Build the Article 9 process from the Act",
+                "text": "Work from the text of Article 9 itself, which is final, and use the draft standard as a reference for how to make each step testable."
+            },
+            {
+                "name": "Set acceptability criteria before you test",
+                "text": "Article 9(8) requires prior defined metrics and probabilistic thresholds. Decide them, and who owns them, before testing begins."
+            },
+            {
+                "name": "Reuse impact assessment work",
+                "text": "An ISO/IEC 42005 impact assessment can feed the identification step. Add the estimation, evaluation, measures and testing it does not provide."
+            },
+            {
+                "name": "Re-check against the published text",
+                "text": "When EN 18228 is published and cited, compare your file against the final clauses and its Annex ZA before relying on any presumption."
+            }
+        ]
+    },
+    "short": "prEN 18228 is the draft CEN-CENELEC standard for the risk management system Article 9 of the EU AI Act requires of high-risk AI providers. It went to CEN Enquiry in 2026 and is not yet published or cited in the Official Journal, so its clauses may change.",
+    "title": "prEN 18228, AI Risk Management for the EU AI Act (Draft)",
+    "parent": "ai-governance-standards",
+    "aliases": [
+        "prEN 18228",
+        "EN 18228",
+        "DIN EN 18228",
+        "prEN 18228:2026"
+    ],
+    "children": [
+    ],
+    "subtitle": "The draft European standard for the Article 9 risk management system, still subject to change",
+    "body_html": "<span data-llm=\"drafted\" hidden></span>\n<nav class=\"srjgov-toc\" aria-label=\"On this page\"><p class=\"srjgov-toc-label\">On this page</p><ul>\n<li><a href=\"#what-pren-18228-is\">What prEN 18228 is</a></li>\n<li><a href=\"#where-the-draft-stands\">Where the draft stands</a></li>\n<li><a href=\"#what-article-9-requires\">What Article 9 requires</a></li>\n<li><a href=\"#what-harmonised-status-would-and-would-not-mean\">What harmonised status would and would not mean</a></li>\n<li><a href=\"#how-it-relates-to-other-standards\">How it relates to other standards</a></li>\n<li><a href=\"#frequently-asked-questions-about-pren-18228\">Frequently asked questions</a></li>\n<li><a href=\"#how-this-page-was-written\">How this page was written</a></li>\n<li><a href=\"#primary-sources-on-pren-18228\">Primary sources</a></li>\n</ul></nav>\n<div class=\"srjgov-tldr\"><p class=\"srjgov-tldr-label\">Draft status</p><p>prEN 18228 is a draft. It went to CEN Enquiry in 2026 and has not been published or cited in the Official Journal. Its clause numbers and wording may change before publication, and nothing on this page should be read as a final requirement.</p></div>\n<div class=\"srjgov-tldr\"><p class=\"srjgov-tldr-label\">The one-paragraph answer</p><p><strong>prEN 18228</strong>, <em>AI Risk Management</em>, is the draft European standard that CEN and CENELEC are writing for the risk management system Article 9 of the <a href=\"/ai-compliance/eu-ai-act/\">EU AI Act</a> requires of every provider of a high-risk AI system. It is drafted by the joint technical committee CEN/CLC/JTC 21 under the Commission's standardisation request for the Act. Its catalogue abstract says it sets requirements and guidance for managing risks to health, safety and fundamental rights across an AI system's life cycle, and that it asks providers to set objective risk acceptability criteria without fixing what level of risk is acceptable. If it is published and its reference is cited in the Official Journal, following it would give a presumption of conformity with the Article 9 requirements it covers, and no more.</p></div>\n\n<h2 id=\"what-pren-18228-is\">What <strong>prEN 18228</strong> is</h2>\n<p>The \"pr\" in prEN marks a draft European Norm. prEN 18228 is one of the standards CEN and CENELEC are preparing in response to the Commission's standardisation request for the AI Act, Implementing Decision C(2025) 3871 of 23 June 2025, which amended the 2023 request and is catalogued as mandate M/613. Risk management is one of the subjects that request names. The drafting working group is CEN/CLC/JTC 21/WG 2, Operational aspects, according to the iTeh standards catalogue.</p>\n<p>It is written for providers, the organisations that develop a high-risk AI system or have one developed and place it on the market under their own name. It manages risk to people. It is not a standard for the risks an organisation itself faces, which is the territory of ISO 31000 and <a href=\"/ai-compliance/iso-23894/\">ISO/IEC 23894</a>.</p>\n<p>It sits beside <a href=\"/ai-compliance/en-18286/\">EN 18286:2026</a>, the quality management standard. Article 17(1)(g) of the Act makes the Article 9 risk management system one element of the quality management system, so a provider following both would run the risk process defined in one inside the management system defined in the other.</p>\n\n<h2 id=\"where-the-draft-stands\">Where the draft stands</h2>\n<table class=\"srjgov-table\"><thead><tr><th>Date</th><th>Step</th><th>Source</th></tr></thead><tbody>\n<tr><td>2025-06-23</td><td>Commission standardisation request C(2025) 3871 (M/613) to CEN and CENELEC</td><td>European Commission documents register</td></tr>\n<tr><td>2026 (to end of July)</td><td>CEN Public Enquiry on prEN 18228</td><td>CEN-CENELEC newsletter</td></tr>\n<tr><td>2026</td><td>Enquiry closed; catalogue shows stage 40.60, closure of enquiry</td><td>iTeh standards catalogue</td></tr>\n<tr><td>2026-10</td><td>DIN issues the German and English draft edition, DIN EN 18228</td><td>DIN</td></tr>\n<tr><td>Not yet</td><td>Formal vote, publication as EN 18228, Official Journal citation</td><td>None of these steps has happened</td></tr>\n</tbody></table>\n<p>Practitioners refer to the enquiry text as the May 2026 Enquiry draft. The iTeh catalogue lists a forecast publication date of 28 February 2027, but its enquiry dates are internally inconsistent, so treat any date as a forecast. This is not verified against CEN's own catalogue, which disallows automated reading.</p>\n\n<h2 id=\"what-article-9-requires\">What Article 9 requires</h2>\n<p>The standard's job is to turn Article 9 into requirements an assessor can test. Article 9 itself, in the consolidated text of 27 July 2026, asks for a risk management system that is established, implemented, documented and maintained, and that runs as a continuous, iterative process across the whole life cycle. The points below come from the Act, not the draft.</p>\n<ul>\n<li><strong>Identify and analyse</strong> the known and reasonably foreseeable risks to health, safety or fundamental rights when the system is used for its intended purpose (9(2)(a)).</li>\n<li><strong>Estimate and evaluate</strong> the risks that may emerge in intended use and under reasonably foreseeable misuse (9(2)(b)), and evaluate risks found through post-market monitoring under Article 72 (9(2)(c)).</li>\n<li><strong>Adopt targeted measures</strong> (9(2)(d)), so that the residual risk of each hazard, and the overall residual risk, is judged acceptable (9(5)).</li>\n<li><strong>Follow an order of measures</strong>: eliminate or reduce risk through design and development where technically feasible; then mitigation and control for what cannot be eliminated; then information under Article 13 and, where appropriate, training for deployers (9(5)).</li>\n<li><strong>Test</strong> throughout development and at the latest before the system is placed on the market or put into service, against prior defined metrics and probabilistic thresholds suited to the intended purpose (9(6) to 9(8)).</li>\n<li><strong>Consider persons under 18</strong> and, as appropriate, other vulnerable groups (9(9)).</li>\n<li><strong>Reuse existing processes</strong>: providers already bound by internal risk management rules under other EU law, such as financial institutions, may fold the Article 9 elements into those procedures (9(10)).</li>\n</ul>\n<p>Each of those duties is something a harmonised standard has to make concrete: how severity and likelihood are estimated, who decides what is acceptable, which measures count, and what a test plan must fix before testing starts. That is where prEN 18228 does its work, and where its draft wording is most likely to move before publication.</p>\n\n<h2 id=\"what-harmonised-status-would-and-would-not-mean\">What harmonised status would and would not mean</h2>\n<p>A European Norm gains legal effect under the AI Act only when the Commission publishes its reference in the Official Journal, as it did for EN 18286 through Implementing Decision (EU) 2026/2274 on 14 October 2026. Until that happens for EN 18228, the draft gives no presumption of anything.</p>\n<p>Even after citation, three limits would hold. Using it would be voluntary. Under Article 40(1) the presumption of conformity reaches only the requirements the standard covers, which a harmonised standard declares in its Annex ZA table. And a provider may meet Article 9 another way, carrying the burden of showing how. A presumption is also rebuttable by a market surveillance authority and does not replace the conformity assessment under Article 43.</p>\n<p>Article 9 sits in Chapter III, Section 2 of the Act. In the consolidated text of 27 July 2026, the high-risk requirements apply from 2 December 2027 for Annex III systems and from 2 August 2028 for Annex I systems.</p>\n\n<h2 id=\"how-it-relates-to-other-standards\">How it relates to other standards</h2>\n<ul>\n<li><strong><a href=\"/ai-compliance/iso-42005/\">ISO/IEC 42005:2025</a></strong> is international guidance for AI system impact assessment, written for any organisation that develops, provides or uses AI. It asks many of the same front-end questions as an Article 9 process but judges the answers differently. See our <a href=\"/ai-compliance/iso-42005-vs-pren-18228/\">side-by-side comparison of ISO/IEC 42005 and prEN 18228</a>.</li>\n<li><strong><a href=\"/ai-compliance/iso-42001/\">ISO/IEC 42001</a></strong> is the certifiable AI management system standard. It is not a harmonised standard, and a 42001 certificate does not by itself show that a particular system meets Article 9.</li>\n<li><strong><a href=\"/ai-compliance/iso-23894/\">ISO/IEC 23894</a></strong> applies ISO 31000 enterprise risk management to AI. Its frame is risk to the organisation; Article 9's is risk to people.</li>\n<li><strong><a href=\"/ai-compliance/en-18286/\">EN 18286:2026</a></strong> is the harmonised quality management standard under Article 17, inside which the Article 9 process runs.</li>\n</ul>\n\n<h2 id=\"frequently-asked-questions-about-pren-18228\">Frequently asked questions about <strong>prEN 18228</strong></h2>\n<h3>Is prEN 18228 final?</h3><p>No. It is a draft that has been through CEN Enquiry. Its text can change before the formal vote, and it has not been cited in the Official Journal.</p>\n<h3>Can a provider use the draft today?</h3><p>As a design reference, yes, and many will, because Article 9 applies from December 2027 for Annex III systems. It carries no presumption of conformity, and a provider should expect to re-check its file against the published text.</p>\n<h3>Does it apply to deployers?</h3><p>It is written for providers. A deployer can use it to frame supplier due diligence and to understand what a provider following it will disclose. A deployer that puts its name on a high-risk system, substantially modifies it or changes its intended purpose becomes a provider under Article 25 of the Act. Certain deployers have their own duty, the fundamental rights impact assessment in Article 27.</p>\n<h3>Does an ISO/IEC 42005 assessment satisfy Article 9?</h3><p>Not by itself. It can supply much of the identification and description work, but Article 9 also asks for risk estimation and evaluation, an order of measures, acceptable residual risk and testing against predefined thresholds. Our <a href=\"/ai-compliance/iso-42005-vs-pren-18228/\">comparison page</a> sets out where the two meet and where they part.</p>\n\n<h2 id=\"how-this-page-was-written\">How this page was written</h2>\n<p>This page was drafted with AI assistance on 16 December 2026 from the Article 9 text on the European Commission's AI Act Service Desk (consolidated text of 27 July 2026), the iTeh standards catalogue entry for prEN 18228, a CEN-CENELEC newsletter on the AI Act standards, DIN's draft listing, and Commission Implementing Decision (EU) 2026/2274. We have not read the draft standard, and nothing on this page quotes it. The draft's scope is taken from its catalogue abstract. A practitioner article by Patrick Sullivan of A-LIGN, published on 15 December 2026, prompted the page; we used it as a pointer only.</p>\n\n<h2 id=\"primary-sources-on-pren-18228\">Primary sources on <strong>prEN 18228</strong></h2>\n<ul>\n<li><a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9\" target=\"_blank\" rel=\"noopener\">European Commission, AI Act Service Desk: Article 9, Risk management system</a></li>\n<li><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" target=\"_blank\" rel=\"noopener\">Regulation (EU) 2024/1689, the EU AI Act (EUR-Lex)</a></li>\n<li><a href=\"https://standards.iteh.ai/catalog/standards/cen/2d889f68-9aad-4b4e-96c3-3559ada8a321/pren-18228\" target=\"_blank\" rel=\"noopener\">iTeh standards catalogue: prEN 18228, AI Risk Management</a></li>\n<li><a href=\"https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-73-etuc/\" target=\"_blank\" rel=\"noopener\">CEN-CENELEC: European standards supporting the AI Act</a></li>\n<li><a href=\"https://www.din.de/en/wdc-beuth:din21:405977950\" target=\"_blank\" rel=\"noopener\">DIN: draft DIN EN 18228, German and English version prEN 18228:2026</a></li>\n<li><a href=\"https://ec.europa.eu/transparency/documents-register/api/files/C(2025)3871_0/de00000001072818\" target=\"_blank\" rel=\"noopener\">Commission Implementing Decision C(2025) 3871, standardisation request for the AI Act</a></li>\n<li><a href=\"https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj\" target=\"_blank\" rel=\"noopener\">Commission Implementing Decision (EU) 2026/2274, citing EN 18286:2026</a></li>\n</ul>\n",
+    "citations": [
+        {
+            "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9",
+            "year": "2026",
+            "title": "Article 9: Risk management system (consolidated text of 27 July 2026)",
+            "publisher": "European Commission, AI Act Service Desk"
+        },
+        {
+            "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+            "year": "2024",
+            "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+            "publisher": "EUR-Lex"
+        },
+        {
+            "url": "https://standards.iteh.ai/catalog/standards/cen/2d889f68-9aad-4b4e-96c3-3559ada8a321/pren-18228",
+            "year": "2026",
+            "title": "prEN 18228, AI Risk Management",
+            "publisher": "iTeh Standards (CEN catalogue mirror)"
+        },
+        {
+            "url": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-73-etuc/",
+            "year": "2026",
+            "title": "European standards supporting the AI Act",
+            "publisher": "CEN-CENELEC"
+        },
+        {
+            "url": "https://www.din.de/en/wdc-beuth:din21:405977950",
+            "year": "2026",
+            "title": "DIN EN 18228 draft, AI Risk Management; German and English version prEN 18228:2026",
+            "publisher": "DIN"
+        },
+        {
+            "url": "https://ec.europa.eu/transparency/documents-register/api/files/C(2025)3871_0/de00000001072818",
+            "year": "2025",
+            "title": "Commission Implementing Decision C(2025) 3871 of 23 June 2025 (standardisation request, M/613)",
+            "publisher": "European Commission"
+        },
+        {
+            "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj",
+            "year": "2026",
+            "title": "Commission Implementing Decision (EU) 2026/2274",
+            "publisher": "Official Journal of the European Union"
+        }
+    ],
+    "seo_title": "prEN 18228 Explained: Draft EU AI Act Risk Management Standard",
+    "legal_class": "voluntary",
+    "legal_label": "Voluntary standard or framework: adopted by choice, with no legal force or penalties of its own",
+    "status_date": "2026-12-16",
+    "focus_keyword": "prEN 18228",
+    "standard_meta": {
+        "kind": "draft European Norm (CEN Enquiry stage)",
+        "issuer": "CEN/CLC/JTC 21, Artificial Intelligence",
+        "edition": "Draft, 2026 Enquiry text; not published",
+        "issuer_url": "https://standards.iteh.ai/catalog/standards/cen/2d889f68-9aad-4b4e-96c3-3559ada8a321/pren-18228"
+    },
+    "instrument_class": "standard",
+    "meta_description": "prEN 18228 is the draft CEN-CENELEC standard for EU AI Act Article 9 risk management. Status, what Article 9 requires, and how it relates to ISO 42005 and EN 18286."
+}
