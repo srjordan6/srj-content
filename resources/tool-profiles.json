@@ -25938,6 +25938,101 @@
             "governance_note": "Recording others needs consent; transcripts stored in OneDrive follow tenant retention.",
             "training_optout": "Microsoft 365 data is not used for training."
         },
+        "nvidia-bionemo-agent-toolkit": {
+            "api": "NIM endpoints, hosted on build.nvidia.com or self-hosted containers.",
+            "cons": [
+                "Hosted endpoints are for testing only",
+                "Needs NVIDIA GPUs for production work",
+                "Some workflows, including OpenFold3, are still marked pending validation",
+                "Outputs are predictions that need lab confirmation"
+            ],
+            "name": "NVIDIA BioNeMo Agent Toolkit",
+            "pros": [
+                "Open source and agent agnostic",
+                "Covers the main BioNeMo models in one place",
+                "Runs hosted for testing or on your own GPUs"
+            ],
+            "tags": [
+                "Drug Discovery",
+                "Agents",
+                "NVIDIA",
+                "Biology"
+            ],
+            "as_of": "2026-12",
+            "files": "Protein and molecule formats: FASTA, A3M, CIF, SDF, SMILES.",
+            "value": "Launched on June 23, 2026, the toolkit turns NVIDIA's digital biology stack into tools an AI agent can call. Each capability is a skill file that tells the agent a tool's purpose, inputs, outputs and failure modes, covering structure prediction, docking, molecular generation, protein design, sequence search and genomics. The skills call BioNeMo NIM models such as Boltz-2, OpenFold3, DiffDock, GenMol, ProteinMPNN, RFdiffusion and Evo 2, plus libraries like Parabricks and cuEquivariance. NVIDIA also offers a hosted preview, the Agent for Life Sciences blueprint on build.nvidia.com, and a tutorial for running the skills inside Anthropic's Claude Science.",
+            "access": [
+                "Open Source / Local Deployment",
+                "API",
+                "Cloud"
+            ],
+            "engine": "Any agent runtime that loads skills, such as Claude Code, Claude Science or Codex, calling NVIDIA BioNeMo NIM microservices and open models.",
+            "status": "Active",
+            "vendor": "NVIDIA",
+            "latency": "Depends on the model and GPU; structure prediction and alignment search need a GPU server.",
+            "pricing": [
+                {
+                    "tier": "Toolkit",
+                    "model": "$0 software",
+                    "limits": "Apache 2.0 code, CC BY 4.0 skill text",
+                    "includes": "Skills, workflows, agent plugins"
+                },
+                {
+                    "tier": "Hosted NIM endpoints",
+                    "model": "Trial access with an NVIDIA API key",
+                    "limits": "Small scale development and testing only",
+                    "includes": "build.nvidia.com models"
+                },
+                {
+                    "tier": "Self-hosted NIM",
+                    "model": "Under NVIDIA software licence and product terms",
+                    "limits": "Your own GPU server",
+                    "includes": "NIM containers"
+                }
+            ],
+            "quality": "NVIDIA reports average task completion rising from 57.1% to 100% in its own Codex tests once the skills were loaded; not independently verified.",
+            "sources": [
+                {
+                    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-bionemo-agent-toolkit-giving-ai-agents-the-tools-to-accelerate-scientific-discovery",
+                    "title": "NVIDIA newsroom, June 23, 2026"
+                },
+                {
+                    "url": "https://developer.nvidia.com/blog/build-an-ai-scientist-for-life-science-discovery-with-nvidia-bionemo-agent-toolkit/",
+                    "title": "NVIDIA Technical Blog, June 23, 2026"
+                },
+                {
+                    "url": "https://build.nvidia.com/nvidia/agent-for-life-sciences",
+                    "title": "Agent for Life Sciences blueprint"
+                }
+            ],
+            "tagline": "NVIDIA's open set of skills that let AI agents such as Claude and Codex run drug discovery and biology models.",
+            "audience": [
+                "Researchers",
+                "Dev Teams",
+                "Enterprise"
+            ],
+            "use_cases": [
+                "Virtual screening of generated compounds",
+                "Protein binder design",
+                "Protein structure prediction from alignments",
+                "Genomic variant calling with Parabricks"
+            ],
+            "alternatives": [
+                "Amazon Bio Discovery (AWS)",
+                "Causaly Agentic Research",
+                "Owkin K Pro"
+            ],
+            "catalog_name": "NVIDIA BioNeMo Agent Toolkit",
+            "integrations": [
+                "Claude Code",
+                "Claude Science",
+                "Codex",
+                "NVIDIA NIM",
+                "Parabricks"
+            ],
+            "governance_note": "Each skill pulls external models and data under their own terms, so check the NIM and model licences before production use. Keep a scientist approving what an agent proposes and record its steps, since the work may support patents or filings.",
+            "training_optout": "Self-hosted NIM keeps sequences and molecules in house; hosted endpoints send inputs to NVIDIA under its API trial terms."
+        },
         "microsoft-powerpoint-designer": {
             "api": "No.",
             "cons": [
