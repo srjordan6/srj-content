@@ -25250,8 +25250,17 @@
             "training_optout": "Copilot does not train on user code under GitHub's terms."
         },
         "google-teachable-machine": {
+            "h1": "Teachable Machine by Google",
             "api": "Exports models.",
             "faq": [
+                {
+                    "a": "Teachable Machine is a free web tool from Google, at teachablemachine.withgoogle.com, that lets anyone train a machine learning model to recognize images, sounds or body poses by showing it examples. No code and no account are needed, and training runs in your browser.",
+                    "q": "What is Teachable Machine?"
+                },
+                {
+                    "a": "No. Teachable Machine has no account or login of its own: you open the site and click Get Started. A Google sign-in is asked for only if you save a project to Google Drive.",
+                    "q": "Is there a Teachable Machine login?"
+                },
                 {
                     "a": "Yes. Google lists no price or paid plan, and you need no account: open teachablemachine.withgoogle.com and click Get Started. Saving a project to Google Drive is the one step that needs a Google sign-in.",
                     "q": "Is Google Teachable Machine free?"
@@ -25275,6 +25284,14 @@
                 {
                     "a": "Yes. It needs no accounts, and Google's home page lists lessons built on it, including a K-8 lesson on bias in algorithmic systems and a K-12 unit on classification and societal impact. For a demo with nothing saved, Google suggests the original 2017 version.",
                     "q": "Is Teachable Machine good for classrooms?"
+                },
+                {
+                    "a": "Google released the first Teachable Machine, an image-only experiment trained with a webcam, in 2017. Teachable Machine 2.0 followed on November 7, 2019, adding sound and pose projects, export to websites, apps and physical devices, and saving to Google Drive.",
+                    "q": "When did Teachable Machine come out?"
+                },
+                {
+                    "a": "Both let students train a model from their own examples without writing code. Teachable Machine runs in the browser with no account and exports the model to TensorFlow. Machine Learning for Kids, created by Dale Lane, has students use what they train inside Scratch projects.",
+                    "q": "How does Teachable Machine compare with Machine Learning for Kids?"
                 }
             ],
             "cons": [
@@ -25299,7 +25316,7 @@
             "access": [
                 "Web App"
             ],
-            "answer": "Google Teachable Machine is a free, web-based tool from Google that trains a computer to recognize your own images, sounds or poses without writing code, and with no account or sign-in. Your examples stay in your browser tab while the model trains. You can then export the model as TensorFlow.js, TensorFlow or TensorFlow Lite, or host it at a link, which makes it the standard classroom demonstration of machine learning.",
+            "answer": "Teachable Machine is Google's free, web-based tool at teachablemachine.withgoogle.com that trains a computer to recognize your own images, sounds or poses without writing code, and with no account or login. Your examples stay in your browser tab while the model trains. You can then export the model as TensorFlow.js, TensorFlow or TensorFlow Lite, or host it at a link, which makes it the standard classroom demonstration of machine learning.",
             "engine": "TensorFlow.js in the browser.",
             "how_to": [
                 "Go to teachablemachine.withgoogle.com and click Get Started. There is no account to make and no sign-in.",
@@ -25333,13 +25350,13 @@
                 "Google's For Learning list on the tool's home page includes a K-8 lesson on bias in algorithmic systems, Teachable Machine with PoseBlocks for building interactive systems (K-8), and a K-12 unit on machine learning, classification and societal impact. Google's FAQ also points to Blakeley Payne's AI Ethics curriculum for middle schoolers.",
                 "No sign-ups: students need no account, so a class can start at once. For a quick demonstration with nothing saved, Google suggests the original 2017 version."
             ],
-            "seo_title": "Google Teachable Machine: What It Is, How It Works, Cost",
+            "seo_title": "Teachable Machine by Google: Free, No-Code, How to Use It",
             "use_cases": [
                 "Teaching classification and bias",
                 "Prototyping simple classifiers",
                 "Maker projects"
             ],
-            "review_note": "2026-10-18, bridge row 1113 (srj): seo_title, meta_description and answer (the page's opening 40 to 60 word answer) added to lead with the searched wording. The answer is composed only from this profile's own tagline, value and pricing; name, tagline and every other field are unchanged. The tool page uses these fields when present and falls back to the generated title, description and tagline otherwise. Delete the three keys to return to the generated forms. 2026-10-25, bridge row 1479 (srj): answer (the 70 word lead), meta_description (is it free and how to use it), as_of, the pricing row's limits and includes, alternatives (Wekinator added) and the new fields how_to, how_to_title, classroom, classroom_link (AI in Education, 31028dac), limits_privacy, alternatives_note, faq and verified_sources, every fact checked against Google's own pages fetched with the pipeline's identified client (theworldofai.org-pipeline/1.0 with its From address). The home page and FAQ draw their text with script, so it was read from the site's own English string file, https://teachablemachine.withgoogle.com/assets/i18n/en.json. Google shows no price or paid plan and asks for no account; that is what free means here. The previous profile is in snap_20261025_row1479_site_content.",
+            "review_note": "2026-10-18, bridge row 1113 (srj): seo_title, meta_description and answer (the page's opening 40 to 60 word answer) added to lead with the searched wording. The answer is composed only from this profile's own tagline, value and pricing; name, tagline and every other field are unchanged. The tool page uses these fields when present and falls back to the generated title, description and tagline otherwise. Delete the three keys to return to the generated forms. 2026-10-25, bridge row 1479 (srj): answer (the 70 word lead), meta_description (is it free and how to use it), as_of, the pricing row's limits and includes, alternatives (Wekinator added) and the new fields how_to, how_to_title, classroom, classroom_link (AI in Education, 31028dac), limits_privacy, alternatives_note, faq and verified_sources, every fact checked against Google's own pages fetched with the pipeline's identified client (theworldofai.org-pipeline/1.0 with its From address). The home page and FAQ draw their text with script, so it was read from the site's own English string file, https://teachablemachine.withgoogle.com/assets/i18n/en.json. Google shows no price or paid plan and asks for no account; that is what free means here. The previous profile is in snap_20261025_row1479_site_content. 2026-12-20 (thread Grow Teachable Machine search traffic): Bing suggested keywords put \"teachable machine\" at 139.4K monthly impressions against 15.4K for \"google teachable machine\", and the page had 11 Bing impressions. h1 (new optional field, twoai-site PR 537), seo_title, meta_description and answer now lead with \"Teachable Machine\"; FAQ gained What is Teachable Machine, the login question (Bing shows \"teachable machine login\"), release history (checked against Google's Nov 7 2019 blog post) and Machine Learning for Kids (26.8K related searches). teachablemachine.withgoogle.com was blocked from the session, so as_of is unchanged. Previous profile in site_content_history.",
             "alternatives": [
                 "Machine Learning for Kids",
                 "Code.org",
@@ -25365,7 +25382,7 @@
             ],
             "governance_note": "Data stays in the browser unless exported; ideal for lessons on bias because students see it happen.",
             "training_optout": "Not applicable; local.",
-            "meta_description": "Is Google Teachable Machine free? Yes, no account needed. Add examples, click Train, test, then export to TensorFlow.js or TFLite.",
+            "meta_description": "Teachable Machine is Google's free, no-code tool for training image, sound and pose models in your browser, with no login. How to use it and export it.",
             "verified_sources": [
                 {
                     "url": "https://teachablemachine.withgoogle.com/",
@@ -25374,6 +25391,10 @@
                 {
                     "url": "https://teachablemachine.withgoogle.com/faq",
                     "label": "Teachable Machine FAQ"
+                },
+                {
+                    "url": "https://blog.google/technology/ai/teachable-machine/",
+                    "label": "Google blog, Teachable Machine 2.0 (Nov 7, 2019)"
                 }
             ],
             "alternatives_note": "Google's own FAQ names Wekinator, created by Rebecca Fiebrink in 2009 and one inspiration for Teachable Machine, and Runway, for using models experts have trained inside creative software."
