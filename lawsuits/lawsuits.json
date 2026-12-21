@@ -34868,8 +34868,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
-      "latest_development_date": "2026-12-17",
+      "latest_development": "Stipulation without Proposed Order",
+      "latest_development_date": "2026-12-20",
       "courtlistener_url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
       "executive_summary": "TradeSun, Inc. sued OpenAI OpCo, LLC in the District Court, N.D. California, filed 2026-10-05. The docket entries do not yet show what the claims are. The newest entry is a 2026-10-20 order on a motion for pro hac vice, following a pro hac vice entry on 2026-10-19. The case was assigned to Judge Trina L Thompson on 2026-10-06.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -34880,6 +34880,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
+          "date": "2026-12-20",
+          "title": "Stipulation without Proposed Order",
+          "doc_no": "21"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
           "date": "2026-12-17",
@@ -46860,7 +46866,38 @@
       "related_slugs": [],
       "display_order": 3105,
       "verified_date": "2026-12-19"
+    },
+    {
+      "slug": "gehrs-v-openai-group",
+      "case_name": "Gehrs v. OpenAI Group PBC",
+      "court": "District Court, N.D. Illinois",
+      "docket": "1:26-cv-15757",
+      "judge": null,
+      "filed_date": "2026-12-17",
+      "plaintiffs": "Gehrs",
+      "defendants": "OpenAI Group PBC",
+      "category": "intellectual property",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75542634/gehrs-v-openai-group-pbc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "copyright"
+      ],
+      "related_slugs": [],
+      "display_order": 3115,
+      "verified_date": "2026-12-20"
     }
   ],
-  "generated": "2026-12-20T03:07:06Z"
+  "generated": "2026-12-21T03:53:32Z"
 }
