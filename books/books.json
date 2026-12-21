@@ -1,7 +1,8 @@
 {
-    "note": "Bibliographic facts only. The prose on each book page stays as migrated from WordPress; this file supplies the specs block and the Book/Offer schema, so a status, price, ISBN or page count can never drift from the database again. Regenerated from press_books and press_book_isbns on every pipeline run.",
+    "note": "Bibliographic facts only. The prose on each book page stays as migrated from WordPress; this file supplies the specs block and the Book/Offer schema, so a status, price, ISBN or page count can never drift from the database again. Regenerated from press_books, press_book_isbns and book_identifiers (doi) on every pipeline run.",
     "books": [
         {
+            "doi": "10.5281/zenodo.25434641",
             "isbns": [
                 {
                     "isbn": "979-8-9965658-2-5",
@@ -30,6 +31,7 @@
             "published_on": "2026-05-20"
         },
         {
+            "doi": "10.5281/zenodo.25434645",
             "isbns": [
                 {
                     "isbn": "979-8-9965658-5-6",
@@ -58,6 +60,7 @@
             "published_on": "2026-06-18"
         },
         {
+            "doi": "10.5281/zenodo.25434648",
             "isbns": [
                 {
                     "isbn": "979-8-9965658-8-7",
@@ -86,6 +89,7 @@
             "published_on": "2026-07-02"
         },
         {
+            "doi": "10.5281/zenodo.25434653",
             "isbns": [
                 {
                     "isbn": "979-8-9965658-9-4",
@@ -114,6 +118,7 @@
             "published_on": "2026-07-24"
         },
         {
+            "doi": "10.5281/zenodo.25434657",
             "isbns": [
                 {
                     "isbn": "979-8-9969402-4-0",
@@ -142,6 +147,7 @@
             "published_on": "2026-08-03"
         },
         {
+            "doi": "10.5281/zenodo.25434661",
             "isbns": [
                 {
                     "isbn": "979-8-9969402-7-1",
@@ -170,6 +176,7 @@
             "published_on": "2026-08-24"
         },
         {
+            "doi": "10.5281/zenodo.25434668",
             "isbns": [
                 {
                     "isbn": "979-8-9969402-9-5",
@@ -198,6 +205,7 @@
             "published_on": "2026-09-08"
         },
         {
+            "doi": "10.5281/zenodo.25434680",
             "isbns": [
                 {
                     "isbn": "979-8-9981369-4-8",
@@ -226,6 +234,7 @@
             "published_on": "2026-09-14"
         },
         {
+            "doi": "10.5281/zenodo.25434684",
             "isbns": [
                 {
                     "isbn": "979-8-9981369-5-5",
@@ -254,6 +263,7 @@
             "published_on": "2026-09-23"
         },
         {
+            "doi": "10.5281/zenodo.25434624",
             "isbns": [
                 {
                     "isbn": "9798193104520",
@@ -277,6 +287,7 @@
             "published_on": "2026-08-17"
         },
         {
+            "doi": "10.5281/zenodo.25434697",
             "isbns": [
                 {
                     "isbn": "979-8-9981369-9-3",
@@ -305,5 +316,5 @@
             "published_on": "2026-11-01"
         }
     ],
-    "generated": "2026-12-19"
+    "generated": "2026-12-20"
 }
