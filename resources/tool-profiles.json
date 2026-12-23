@@ -1,6 +1,6 @@
 {
     "as_of": "2026-05",
-    "count": 94,
+    "count": 417,
     "caveat": "Pricing, version numbers, context-window sizes, and compliance certifications change frequently. Where stated they are accurate as of the as_of date and should be confirmed with the vendor before any procurement or compliance decision. Where they could not be stated confidently they are omitted rather than guessed.",
     "source": "SRJ editorial profiles, written from durable public knowledge",
     "profiles": {
@@ -403,6 +403,84 @@
             ],
             "governance_note": "The Pro plan copyright assignment is the governance feature; keep the plan record with the asset.",
             "training_optout": "Not applicable to user content of note."
+        },
+        "clay": {
+            "api": "Yes, API and webhooks.",
+            "cons": [
+                "Costly at scale",
+                "Learning curve",
+                "Personal data raises privacy duties"
+            ],
+            "name": "Clay",
+            "pros": [
+                "Many data sources in one place",
+                "Flexible AI research",
+                "Strong for outbound"
+            ],
+            "tags": [
+                "Sales",
+                "Data Enrichment"
+            ],
+            "as_of": "2026-12",
+            "files": "Lists of companies and people.",
+            "value": "Clay combines dozens of data vendors with an AI research agent in a spreadsheet-like table to find and enrich companies and people. Sales and growth teams use it to build targeted outbound lists.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Third-party LLMs plus data providers.",
+            "status": "Active",
+            "vendor": "Clay",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free trial",
+                    "model": "$0",
+                    "limits": "14 days, 1,000 data credits, 5,000 actions",
+                    "includes": "Most features"
+                },
+                {
+                    "tier": "Flex",
+                    "model": "$50 a month",
+                    "limits": "500 data credits, 3,000 actions",
+                    "includes": "Light use"
+                },
+                {
+                    "tier": "Launch / Growth",
+                    "model": "From $185 / $495 a month",
+                    "limits": "2,500 / 6,000 credits and more",
+                    "includes": "Teams"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "100,000+ credits",
+                    "includes": "Admin"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Data enrichment platform that pulls from many data providers and AI research agents to build lead lists.",
+            "audience": [
+                "Sales",
+                "Marketing"
+            ],
+            "use_cases": [
+                "Building and enriching lead lists",
+                "AI research on target accounts",
+                "Personalized outbound at scale"
+            ],
+            "alternatives": [
+                "Apollo.io",
+                "ZoomInfo",
+                "Lindy"
+            ],
+            "catalog_name": "Clay",
+            "integrations": [
+                "HubSpot",
+                "Salesforce",
+                "Outreach"
+            ],
+            "governance_note": "Enriching personal data has GDPR and CCPA duties; document your lawful basis.",
+            "training_optout": "Confirm training terms."
         },
         "d-id": {
             "api": "Yes.",
@@ -974,6 +1052,88 @@
             ],
             "governance_note": "The hosted service is operated from China, so the usual questions about data location, lawful access and export restrictions apply before any corporate data goes in. Self hosting the open weights avoids the data path question but not the licence and provenance questions a vendor review should still ask.",
             "training_optout": "Hosted use is governed by Moonshot's terms; self hosting sends nothing back. Confirm the current terms if you use the API."
+        },
+        "kiro": {
+            "api": "No general model API; CLI for automation.",
+            "cons": [
+                "Credit spend can be hard to predict",
+                "Spec workflow adds steps for small fixes",
+                "Newer than rivals"
+            ],
+            "name": "Kiro",
+            "pros": [
+                "Specs make agent work reviewable",
+                "Free tier",
+                "Backed by AWS"
+            ],
+            "tags": [
+                "Code Generation",
+                "Agents",
+                "IDE"
+            ],
+            "as_of": "2026-12",
+            "files": "The open project and repository.",
+            "value": "Kiro turns a prompt into a written spec (requirements, design, task list) and then has agents build against it, with hooks that run on file events. It runs as an IDE, a CLI, on the web and on mobile. Plans are sold in credits, with an Auto model router plus Claude, GPT and other models.",
+            "access": [
+                "Desktop Client",
+                "CLI",
+                "Web App",
+                "Mobile App"
+            ],
+            "engine": "Auto router plus Claude, GPT and other frontier models.",
+            "status": "Active",
+            "vendor": "Amazon Web Services",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "50 credits a month",
+                    "includes": "Core agent and specs"
+                },
+                {
+                    "tier": "Pro / Pro+ / Pro Max",
+                    "model": "$20 / $40 / $100 a month",
+                    "limits": "1,000 / 2,000 / 5,000 credits",
+                    "includes": "More credits; add-on credits $0.04 each"
+                },
+                {
+                    "tier": "Power",
+                    "model": "$200 a month",
+                    "limits": "10,000 credits",
+                    "includes": "Heavy use"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "$20 a seat a month",
+                    "limits": "500 credits a seat",
+                    "includes": "Admin controls"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "AWS's agentic coding environment built around specs: requirements, design and tasks before code.",
+            "audience": [
+                "Dev Teams",
+                "Solopreneurs"
+            ],
+            "use_cases": [
+                "Spec-first feature development with written requirements",
+                "Agent hooks that update tests and docs on save",
+                "Larger multi-file changes with a task plan"
+            ],
+            "alternatives": [
+                "Cursor",
+                "Windsurf",
+                "Claude Code"
+            ],
+            "catalog_name": "Kiro",
+            "integrations": [
+                "VS Code extensions",
+                "Model Context Protocol",
+                "GitHub"
+            ],
+            "governance_note": "Specs give a written record of what the agent was asked to build, which helps change review. Confirm which models and regions process code.",
+            "training_optout": "Check AWS's Kiro data terms for your tier; enterprise terms differ from free."
         },
         "luma": {
             "api": "Yes.",
@@ -1700,6 +1860,85 @@
             "governance_note": "Self hosted; secure the endpoint as you would any API and keep the engine patched.",
             "training_optout": "Not applicable."
         },
+        "warp": {
+            "api": "Agent API on Factories plans.",
+            "cons": [
+                "Pricing has several layers",
+                "Heavy agent use gets costly",
+                "Terminal switch for teams"
+            ],
+            "name": "Warp",
+            "pros": [
+                "Strong terminal",
+                "Local and cloud agents",
+                "Zero data retention with model providers"
+            ],
+            "tags": [
+                "Code Generation",
+                "Agents",
+                "Terminal"
+            ],
+            "as_of": "2026-12",
+            "files": "Terminal sessions and repositories.",
+            "value": "Warp started as a modern terminal and now runs coding agents locally and in the cloud, which it calls a software factory. The terminal plans include BYOK; the Factories plans bill cloud agents by the hour.",
+            "access": [
+                "Desktop Client",
+                "CLI"
+            ],
+            "engine": "Frontier models from several vendors, or your own key.",
+            "status": "Active",
+            "vendor": "Warp",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "Bring your own key, pay as you go",
+                    "includes": "Terminal and agents"
+                },
+                {
+                    "tier": "Build / Max",
+                    "model": "$20 / $200 a month",
+                    "limits": "Credit allowances",
+                    "includes": "More agent use"
+                },
+                {
+                    "tier": "Business",
+                    "model": "$50 a user a month",
+                    "limits": "Team limits",
+                    "includes": "Admin, SSO"
+                },
+                {
+                    "tier": "Factories",
+                    "model": "$0 plus $3.50 an agent-hour, or Scale $250 a team",
+                    "limits": "Usage-based",
+                    "includes": "Cloud agents"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "An AI terminal that has grown into a platform for running coding agents.",
+            "audience": [
+                "Dev Teams"
+            ],
+            "use_cases": [
+                "Terminal work with an agent that runs and fixes commands",
+                "Running many coding agents in the cloud",
+                "Explaining and fixing failed builds"
+            ],
+            "alternatives": [
+                "Claude Code",
+                "Cursor",
+                "Gemini CLI"
+            ],
+            "catalog_name": "Warp",
+            "integrations": [
+                "Git",
+                "Model Context Protocol",
+                "Slack"
+            ],
+            "governance_note": "Warp says it has zero-data-retention agreements with its model providers and does not train on customer data; confirm in your contract.",
+            "training_optout": "Warp states no customer data is retained or used for training."
+        },
         "apify": {
             "api": "Yes. REST API, client libraries and an MCP server.",
             "cons": [
@@ -1843,6 +2082,74 @@
             ],
             "governance_note": "Call scoring of employees is monitoring; disclose it in the employee policy.",
             "training_optout": "Confirm in the current terms."
+        },
+        "cline": {
+            "api": "Open source; scriptable CLI.",
+            "cons": [
+                "Costs depend on your model bills",
+                "Ownership changed in Dec 2026; watch the roadmap",
+                "Account data notice: Cline says account user data will be deleted within 60 days after the acquisition"
+            ],
+            "name": "Cline",
+            "pros": [
+                "Open source and auditable",
+                "Any model, including local",
+                "Step-by-step approvals"
+            ],
+            "tags": [
+                "Code Generation",
+                "Agents",
+                "Open Source"
+            ],
+            "as_of": "2026-12",
+            "files": "The open workspace.",
+            "value": "Cline plans and edits code, runs terminal commands and uses a browser, asking approval for each step unless you allow it to act on its own. It is Apache 2.0 open source and works with any model provider key or local models. Replit acquired it on Dec 16 2026 and said it stays open source.",
+            "access": [
+                "Desktop Client",
+                "CLI"
+            ],
+            "engine": "Any provider via your own key, or local models.",
+            "status": "Active",
+            "vendor": "Cline (Replit)",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Open source",
+                    "model": "Free (Apache 2.0)",
+                    "limits": "You pay your model provider",
+                    "includes": "Full agent"
+                },
+                {
+                    "tier": "Cline account",
+                    "model": "Pay as you go for model use",
+                    "limits": "Usage-based",
+                    "includes": "Hosted model access"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Open-source coding agent for VS Code, JetBrains, the terminal and desktop, using your own model keys.",
+            "audience": [
+                "Dev Teams",
+                "Solopreneurs"
+            ],
+            "use_cases": [
+                "Agentic coding with approval at each step",
+                "Using local or self-hosted models for code",
+                "Teams that want an auditable open-source agent"
+            ],
+            "alternatives": [
+                "Roo Code",
+                "Claude Code",
+                "Cursor"
+            ],
+            "catalog_name": "Cline",
+            "integrations": [
+                "VS Code",
+                "JetBrains",
+                "Model Context Protocol"
+            ],
+            "governance_note": "With your own keys, code goes straight to your chosen provider; with local models it can stay on your machine. Re-check terms after the Replit acquisition.",
+            "training_optout": "Depends on the model provider you choose; local models keep code local."
         },
         "deepl": {
             "api": "Yes.",
@@ -2328,6 +2635,157 @@
             "governance_note": "Customer call recording consent and CRM data accuracy.",
             "training_optout": "Confirm in the current terms."
         },
+        "hedra": {
+            "api": "Yes, API.",
+            "cons": [
+                "Free tier non-commercial",
+                "Likeness consent needed",
+                "Long clips cost many credits"
+            ],
+            "name": "Hedra",
+            "pros": [
+                "Expressive lip sync",
+                "Simple workflow",
+                "Free tier"
+            ],
+            "tags": [
+                "Avatar Video",
+                "Video Generation"
+            ],
+            "as_of": "2026-12",
+            "files": "Images, audio, text.",
+            "value": "Hedra animates a face or character to speech with its Character-3 model, and also offers third-party video and image models in the same studio. It is used for talking-head explainers, ads and podcasts.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Hedra Character-3 plus third-party models.",
+            "status": "Active",
+            "vendor": "Hedra",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "300 credits, non-commercial",
+                    "includes": "Try it"
+                },
+                {
+                    "tier": "Lite / Creator",
+                    "model": "$10 / $30 a month",
+                    "limits": "1,000 / 4,000 credits",
+                    "includes": "Commercial use"
+                },
+                {
+                    "tier": "Pro",
+                    "model": "$75 a month",
+                    "limits": "12,000 credits",
+                    "includes": "Heavy use"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Admin"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Character video tool that makes talking, expressive people and characters from an image and a voice track.",
+            "audience": [
+                "Marketing",
+                "Creators"
+            ],
+            "use_cases": [
+                "Talking-head explainers from a photo and voice",
+                "Animated characters for ads",
+                "Podcast video clips"
+            ],
+            "alternatives": [
+                "HeyGen",
+                "Synthesia",
+                "D-ID"
+            ],
+            "catalog_name": "Hedra",
+            "integrations": [
+                "API",
+                "ElevenLabs voices"
+            ],
+            "governance_note": "Get written consent before animating a real person's likeness or voice.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
+        "junie": {
+            "api": "Runs from the CLI and CI; no general model API.",
+            "cons": [
+                "Best fit only for JetBrains users",
+                "Credit costs vary by model",
+                "Product surface changing as the plugin retires"
+            ],
+            "name": "Junie",
+            "pros": [
+                "Native to JetBrains IDEs",
+                "Free model tier",
+                "Runs in CI as well as the editor"
+            ],
+            "tags": [
+                "Code Generation",
+                "Agents",
+                "IDE"
+            ],
+            "as_of": "2026-12",
+            "files": "The open project and repository.",
+            "value": "Junie plans and carries out multi-step coding tasks: it reads the project, edits files, runs tests and reports what it changed. It runs in JetBrains' Air IDE, as a CLI, as a GitHub or GitLab step, and as Junie Local. The older IDE plugin is being retired.",
+            "access": [
+                "Desktop Client",
+                "CLI"
+            ],
+            "engine": "A JetBrains Junie Lite model, plus frontier models through credits or your own API key.",
+            "status": "Active",
+            "vendor": "JetBrains",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "Junie Lite model only",
+                    "includes": "Agent tasks with the free model"
+                },
+                {
+                    "tier": "JetBrains AI Pro / Ultimate",
+                    "model": "Monthly subscription with credits",
+                    "limits": "Credit allowance",
+                    "includes": "Frontier models"
+                },
+                {
+                    "tier": "Bring your own key",
+                    "model": "$0 to JetBrains, then provider rates",
+                    "limits": "Provider billing",
+                    "includes": "Any supported provider model"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "JetBrains' coding agent, running in its IDEs, a CLI and CI pipelines.",
+            "audience": [
+                "Dev Teams"
+            ],
+            "use_cases": [
+                "Agentic feature work and refactors inside JetBrains IDEs",
+                "Running coding tasks in CI on pull requests",
+                "Writing and fixing tests across a codebase"
+            ],
+            "alternatives": [
+                "Cursor",
+                "GitHub Copilot",
+                "Claude Code"
+            ],
+            "catalog_name": "Junie",
+            "integrations": [
+                "JetBrains IDEs",
+                "GitHub",
+                "GitLab",
+                "Model Context Protocol"
+            ],
+            "governance_note": "Code goes to whichever model provider is selected, so map that path in vendor review. BYOK moves the data relationship to your own provider contract.",
+            "training_optout": "JetBrains publishes AI data terms; confirm training and retention settings for your plan."
+        },
         "kling": {
             "api": "Yes. Direct API and through aggregators.",
             "cons": [
@@ -2467,6 +2925,80 @@
             ],
             "governance_note": "Botless recording still records; participants must be told under consent laws. Accent conversion applied to staff should be voluntary and disclosed.",
             "training_optout": "Krisp states audio is processed locally and not used for training; notes transcripts follow its terms."
+        },
+        "lindy": {
+            "api": "Webhooks and API.",
+            "cons": [
+                "Free only as a 7-day trial",
+                "Credit costs add up",
+                "Agents need monitoring"
+            ],
+            "name": "Lindy",
+            "pros": [
+                "Plain-language agent building",
+                "Many integrations",
+                "BAA on Enterprise"
+            ],
+            "tags": [
+                "Agents",
+                "Automation"
+            ],
+            "as_of": "2026-12",
+            "files": "Email, calendars, documents.",
+            "value": "Lindy lets you build agents in plain language or from templates that read email, book meetings, take notes and update CRMs. Agents run on triggers across thousands of app integrations.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Third-party frontier models.",
+            "status": "Active",
+            "vendor": "Lindy",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free trial",
+                    "model": "$0",
+                    "limits": "$50 of credits for 7 days",
+                    "includes": "Full product"
+                },
+                {
+                    "tier": "Team",
+                    "model": "Per seat, with credits added to a shared pool",
+                    "limits": "Credits",
+                    "includes": "Agents"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "BAA, SSO, SCIM, audit logs"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "No-code builder for AI agents that handle email, scheduling, meetings and sales tasks.",
+            "audience": [
+                "Sales",
+                "Solopreneurs"
+            ],
+            "use_cases": [
+                "Inbox triage and email drafts",
+                "Meeting scheduling and notes",
+                "Lead follow-up into the CRM"
+            ],
+            "alternatives": [
+                "Gumloop",
+                "Zapier",
+                "n8n"
+            ],
+            "catalog_name": "Lindy",
+            "integrations": [
+                "Gmail",
+                "Outlook",
+                "Slack",
+                "HubSpot",
+                "Salesforce"
+            ],
+            "governance_note": "Agents act on live accounts; start them in draft-only mode.",
+            "training_optout": "See Lindy's security page; confirm training terms."
         },
         "manus": {
             "api": "Yes. Task submission and results.",
@@ -4233,6 +4765,84 @@
             "governance_note": "Brand voice and knowledge bases centralise what the model may say about the company, which is a control worth using; keep humans on anything regulated such as claims and pricing.",
             "training_optout": "Jasper states customer data is not used to train models; confirm."
         },
+        "julius": {
+            "api": "No general API.",
+            "cons": [
+                "Results need checking",
+                "Credits run out on big files",
+                "Data uploads to the cloud"
+            ],
+            "name": "Julius",
+            "pros": [
+                "Runs real code",
+                "Good charts",
+                "Free tier"
+            ],
+            "tags": [
+                "Data Analysis"
+            ],
+            "as_of": "2026-12",
+            "files": "CSV, Excel, Google Sheets, databases.",
+            "value": "Julius takes a spreadsheet or database connection and answers questions by writing and running analysis code, producing charts and reports. Business plans connect to Postgres, BigQuery and Snowflake.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Several frontier models, chosen by plan.",
+            "status": "Active",
+            "vendor": "Julius AI",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "Daily credits, Lite models",
+                    "includes": "Small projects"
+                },
+                {
+                    "tier": "Plus / Pro",
+                    "model": "$20 / $45 a month",
+                    "limits": "2,000 / 5,000 credits",
+                    "includes": "Frontier models"
+                },
+                {
+                    "tier": "Max / Business",
+                    "model": "$200 / $450 a month",
+                    "limits": "25,000 / 60,000 credits",
+                    "includes": "Database connectors, up to 50 members"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Unlimited",
+                    "includes": "SSO, audit logs"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Chat-based data analyst that runs code on your files and databases and makes charts.",
+            "audience": [
+                "Professionals",
+                "Students"
+            ],
+            "use_cases": [
+                "Analyzing spreadsheets by asking questions",
+                "Charts for reports",
+                "Querying a warehouse in plain English"
+            ],
+            "alternatives": [
+                "ChatGPT",
+                "Hex",
+                "Tableau"
+            ],
+            "catalog_name": "Julius",
+            "integrations": [
+                "Google Drive",
+                "Postgres",
+                "BigQuery",
+                "Snowflake"
+            ],
+            "governance_note": "Uploaded data is processed in the cloud; mask personal data first.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
         "lumen5": {
             "api": "Limited.",
             "cons": [
@@ -4298,6 +4908,220 @@
             ],
             "governance_note": "Brand governance features are the point; use them.",
             "training_optout": "Confirm in the current terms."
+        },
+        "motion": {
+            "api": "Yes, API.",
+            "cons": [
+                "No free plan; trial needs billing details",
+                "Prices from a third-party review",
+                "Learning curve"
+            ],
+            "name": "Motion",
+            "pros": [
+                "Strong auto-scheduling",
+                "Projects and calendar together",
+                "Agents"
+            ],
+            "tags": [
+                "Productivity",
+                "Project Management"
+            ],
+            "as_of": "2026-12",
+            "files": "Calendar, tasks.",
+            "value": "Motion builds a daily schedule from tasks, deadlines and meetings and replans when things change. It also runs projects and AI agents for teams, with AI credits on each plan.",
+            "access": [
+                "Web App",
+                "Desktop Client",
+                "Mobile App"
+            ],
+            "engine": "Third-party LLMs.",
+            "status": "Active",
+            "vendor": "Motion",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Pro AI",
+                    "model": "$19 to $49 a seat a month",
+                    "limits": "AI credits",
+                    "includes": "Planner, projects"
+                },
+                {
+                    "tier": "Business AI",
+                    "model": "$29 to $69 a seat a month",
+                    "limits": "AI credits",
+                    "includes": "Teams, agents"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "AI planner that schedules your tasks and meetings onto your calendar automatically.",
+            "audience": [
+                "Professionals",
+                "Dev Teams"
+            ],
+            "use_cases": [
+                "Auto-scheduling tasks around meetings",
+                "Team project planning",
+                "Replanning when deadlines move"
+            ],
+            "alternatives": [
+                "Reclaim",
+                "Sunsama",
+                "Clockwise"
+            ],
+            "catalog_name": "Motion",
+            "integrations": [
+                "Google Calendar",
+                "Outlook",
+                "Zoom"
+            ],
+            "governance_note": "Calendar access covers meeting details; review for confidential schedules.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
+        "mubert": {
+            "api": "Yes, separate API.",
+            "cons": [
+                "No streaming release",
+                "No Content ID",
+                "Less musical depth than song generators"
+            ],
+            "name": "Mubert",
+            "pros": [
+                "Quick royalty-free tracks",
+                "API",
+                "Clear license tiers"
+            ],
+            "tags": [
+                "Music Generation"
+            ],
+            "as_of": "2026-12",
+            "files": "Prompts, genre and mood settings.",
+            "value": "Mubert Render makes music tracks by genre, mood and length for video, podcasts and apps. Licenses depend on the plan, and streaming releases and Content ID are not allowed.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Mubert's own generative music system.",
+            "status": "Active",
+            "vendor": "Mubert",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "25 tracks, watermark, attribution, non-commercial",
+                    "includes": "Generation"
+                },
+                {
+                    "tier": "Creator",
+                    "model": "$14 a month",
+                    "limits": "Personal channels",
+                    "includes": "No watermark"
+                },
+                {
+                    "tier": "Pro",
+                    "model": "$39 a month",
+                    "limits": "Monetized use",
+                    "includes": "Commercial use"
+                },
+                {
+                    "tier": "Ultra",
+                    "model": "$89 a month",
+                    "limits": "Client work and apps",
+                    "includes": "Broadest license"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "AI music generator for royalty-free background tracks.",
+            "audience": [
+                "Creators",
+                "Marketing"
+            ],
+            "use_cases": [
+                "Background music for video",
+                "Podcast beds",
+                "Music for apps and games"
+            ],
+            "alternatives": [
+                "Suno",
+                "Udio",
+                "Soundraw"
+            ],
+            "catalog_name": "Mubert",
+            "integrations": [
+                "API"
+            ],
+            "governance_note": "Check the license tier against how the track will be used.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
+        "napkin": {
+            "api": "Yes, API.",
+            "cons": [
+                "Limited chart types for data",
+                "Branding on free tier",
+                "Visuals can be generic"
+            ],
+            "name": "Napkin",
+            "pros": [
+                "Fast visuals from text",
+                "Editable output",
+                "Free tier"
+            ],
+            "tags": [
+                "Design",
+                "Presentations"
+            ],
+            "as_of": "2026-12",
+            "files": "Text.",
+            "value": "Napkin reads a paragraph and suggests diagrams, flows and infographics that match it, which you can then restyle and export. It suits slides, docs and posts.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Napkin's own models plus third-party LLMs.",
+            "status": "Active",
+            "vendor": "Napkin AI",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "500 credits a week, Napkin branding",
+                    "includes": "Visuals"
+                },
+                {
+                    "tier": "Plus / Pro",
+                    "model": "$9 / $22 a month",
+                    "limits": "More credits",
+                    "includes": "No branding, brand styles"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Admin"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Turns written text into diagrams, charts and visuals you can edit.",
+            "audience": [
+                "Marketing",
+                "Professionals"
+            ],
+            "use_cases": [
+                "Diagrams for slides and docs",
+                "Visual summaries for posts",
+                "Process and flow graphics"
+            ],
+            "alternatives": [
+                "Gamma",
+                "Canva",
+                "Whimsical"
+            ],
+            "catalog_name": "Napkin",
+            "integrations": [
+                "PowerPoint",
+                "Google Slides export"
+            ],
+            "governance_note": "Self-serve content may be used, anonymized, for training unless you opt out; enterprise data is not used.",
+            "training_optout": "Opt-out on self-serve; enterprise content not used."
         },
         "ollama": {
             "api": "Local REST API that is largely OpenAI-compatible, so most existing code can be repointed with a base-URL change.",
@@ -4819,6 +5643,86 @@
             ],
             "governance_note": "Samples are licensed royalty free for use in your work; the licence does not cover reselling samples as samples. Keep the licence terms with the project.",
             "training_optout": "Not applicable to user content."
+        },
+        "tactiq": {
+            "api": "No.",
+            "cons": [
+                "Chrome only",
+                "Relies on platform captions",
+                "Consent still needed"
+            ],
+            "name": "Tactiq",
+            "pros": [
+                "No bot",
+                "Cheap",
+                "SOC 2, ISO 27001, HIPAA"
+            ],
+            "tags": [
+                "Meetings",
+                "Transcription"
+            ],
+            "as_of": "2026-12",
+            "files": "Meeting captions.",
+            "value": "Tactiq captures live captions from the browser, so no bot joins the call, then writes summaries and action items. It uses the OpenAI enterprise API without training.",
+            "access": [
+                "Browser Extension"
+            ],
+            "engine": "OpenAI enterprise API.",
+            "status": "Active",
+            "vendor": "Tactiq",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "10 transcripts and 5 AI credits a month",
+                    "includes": "Transcripts"
+                },
+                {
+                    "tier": "Pro",
+                    "model": "$8 a month",
+                    "limits": "Unlimited transcripts",
+                    "includes": "More AI"
+                },
+                {
+                    "tier": "Team / Business",
+                    "model": "$16.67 / $29.17 a user a month",
+                    "limits": "Team",
+                    "includes": "Shared, admin"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "SSO"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Chrome extension that transcribes Meet, Zoom and Teams calls without a bot and summarizes them.",
+            "audience": [
+                "Professionals",
+                "Sales"
+            ],
+            "use_cases": [
+                "Transcribing calls without a bot",
+                "Meeting summaries and action items",
+                "Sales call notes"
+            ],
+            "alternatives": [
+                "Granola",
+                "Otter.ai",
+                "Fireflies.ai"
+            ],
+            "catalog_name": "Tactiq",
+            "integrations": [
+                "Google Meet",
+                "Zoom",
+                "Teams",
+                "Notion",
+                "HubSpot"
+            ],
+            "governance_note": "Tell attendees they are being transcribed even though no bot appears.",
+            "training_optout": "Tactiq says it uses OpenAI's enterprise API with no training on your data."
         },
         "vellum": {
             "api": "Yes.",
@@ -5969,6 +6873,148 @@
             ],
             "governance_note": "Entity list status restricts US exports to Zhipu, not use of its open weights, but procurement teams in government and defence supply chains should check policy.",
             "training_optout": "Self hosted or Z.AI terms."
+        },
+        "granola": {
+            "api": "No general API.",
+            "cons": [
+                "Consent still needed for recording",
+                "Free history only 30 days",
+                "Desktop-first"
+            ],
+            "name": "Granola",
+            "pros": [
+                "No bot in the meeting",
+                "Your notes stay central",
+                "Audio not kept"
+            ],
+            "tags": [
+                "Meetings",
+                "Notes",
+                "Transcription"
+            ],
+            "as_of": "2026-12",
+            "files": "Meeting audio, your notes.",
+            "value": "Granola listens through your computer's audio, so no bot joins the call, and turns your rough notes into a clean summary. Audio is deleted after transcription.",
+            "access": [
+                "Desktop Client",
+                "Mobile App"
+            ],
+            "engine": "Third-party LLMs.",
+            "status": "Active",
+            "vendor": "Granola",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Basic",
+                    "model": "$0",
+                    "limits": "30 days of history",
+                    "includes": "Notes"
+                },
+                {
+                    "tier": "Business",
+                    "model": "$14 a user a month",
+                    "limits": "Unlimited history",
+                    "includes": "Team sharing"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "From $35 a user a month",
+                    "limits": "Contract",
+                    "includes": "Admin, SSO"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Meeting notepad that records device audio without a bot joining, then enhances your notes.",
+            "audience": [
+                "Professionals",
+                "Sales"
+            ],
+            "use_cases": [
+                "Notes for calls without a bot",
+                "Sales and investor calls",
+                "Team meeting summaries"
+            ],
+            "alternatives": [
+                "Otter.ai",
+                "Fireflies.ai",
+                "Fathom"
+            ],
+            "catalog_name": "Granola",
+            "integrations": [
+                "Zoom",
+                "Google Meet",
+                "Teams",
+                "Slack",
+                "Notion"
+            ],
+            "governance_note": "No bot means attendees may not know they are being transcribed; tell them. Recording-consent laws still apply.",
+            "training_optout": "Granola trains on anonymized data unless you opt out; third-party providers may not train. Audio is deleted after transcription."
+        },
+        "gumloop": {
+            "api": "Yes, API and webhooks.",
+            "cons": [
+                "No free plan",
+                "Overage credits cost more",
+                "Pricing from a third-party review"
+            ],
+            "name": "Gumloop",
+            "pros": [
+                "Visual and flexible",
+                "BYOK",
+                "VPC option"
+            ],
+            "tags": [
+                "Automation",
+                "Agents"
+            ],
+            "as_of": "2026-12",
+            "files": "Documents, web pages, app data.",
+            "value": "Gumloop lets teams drag together AI steps, scrapers and app actions into workflows, or build chat agents that use them. Enterprise adds VPC deployment and audit logs.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Third-party models; bring your own key.",
+            "status": "Active",
+            "vendor": "Gumloop",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Pro",
+                    "model": "From $37 a month",
+                    "limits": "20,000 credits; 14-day trial needs a card",
+                    "includes": "Unlimited seats"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "RBAC, SAML, audit logs, VPC"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Visual builder for AI workflows and agents that connect your apps.",
+            "audience": [
+                "Marketing",
+                "Dev Teams"
+            ],
+            "use_cases": [
+                "Scraping and enriching data with AI",
+                "Automating marketing ops",
+                "Internal agents over company tools"
+            ],
+            "alternatives": [
+                "Lindy",
+                "Zapier",
+                "n8n"
+            ],
+            "catalog_name": "Gumloop",
+            "integrations": [
+                "Slack",
+                "Google Workspace",
+                "Salesforce"
+            ],
+            "governance_note": "VPC deployment on Enterprise keeps data in your cloud.",
+            "training_optout": "Not stated in what we reviewed; confirm."
         },
         "hirevue": {
             "api": "API for ATS integration.",
@@ -7372,6 +8418,83 @@
             "governance_note": "Scoring participants' engagement and sentiment without their knowledge is a privacy and employment issue; disable it or disclose it.",
             "training_optout": "Confirm in the current terms."
         },
+        "reclaim": {
+            "api": "Limited.",
+            "cons": [
+                "Google and Outlook only",
+                "Less project depth than Motion",
+                "Calendar clutter"
+            ],
+            "name": "Reclaim",
+            "pros": [
+                "Free tier",
+                "Works quietly in the background",
+                "Dropbox backing"
+            ],
+            "tags": [
+                "Productivity"
+            ],
+            "as_of": "2026-12",
+            "files": "Calendars.",
+            "value": "Reclaim, now part of Dropbox, blocks time for tasks, habits and breaks and moves them as meetings change. It also offers scheduling links and team analytics.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "Scheduling algorithms plus AI features.",
+            "status": "Active",
+            "vendor": "Reclaim.ai (Dropbox)",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Lite",
+                    "model": "$0",
+                    "limits": "One user",
+                    "includes": "Core scheduling"
+                },
+                {
+                    "tier": "Starter",
+                    "model": "$10 to $12 a seat a month",
+                    "limits": "Team",
+                    "includes": "More habits and links"
+                },
+                {
+                    "tier": "Business",
+                    "model": "$15 to $18 a seat a month",
+                    "limits": "Team",
+                    "includes": "Analytics"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "$22 a seat a month",
+                    "limits": "Contract",
+                    "includes": "SSO"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "AI scheduling that protects focus time and fits tasks and habits into your calendar.",
+            "audience": [
+                "Professionals"
+            ],
+            "use_cases": [
+                "Protecting focus time",
+                "Scheduling tasks and habits",
+                "Meeting links"
+            ],
+            "alternatives": [
+                "Motion",
+                "Clockwise",
+                "Calendly"
+            ],
+            "catalog_name": "Reclaim",
+            "integrations": [
+                "Google Calendar",
+                "Outlook",
+                "Asana",
+                "Todoist"
+            ],
+            "governance_note": "Needs calendar read and write access.",
+            "training_optout": "Confirm training terms."
+        },
         "recraft": {
             "api": "Yes.",
             "cons": [
@@ -8496,6 +9619,84 @@
                 }
             ]
         },
+        "cartesia": {
+            "api": "Yes, API-first.",
+            "cons": [
+                "Developer product, not an app",
+                "Free tier non-commercial",
+                "Voice cloning needs consent controls"
+            ],
+            "name": "Cartesia",
+            "pros": [
+                "Very low latency",
+                "On-prem option",
+                "SOC 2 Type II"
+            ],
+            "tags": [
+                "Text to Speech",
+                "Speech to Text",
+                "Voice"
+            ],
+            "as_of": "2026-12",
+            "files": "Text, audio streams.",
+            "value": "Cartesia builds Sonic text-to-speech and Ink speech-to-text models tuned for very fast response, used by developers building voice agents. It also sells managed voice agents billed by the minute.",
+            "access": [
+                "API"
+            ],
+            "engine": "Sonic-3.6 (TTS), Ink-2 (STT).",
+            "status": "Active",
+            "vendor": "Cartesia",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "20,000 credits, non-commercial",
+                    "includes": "API access"
+                },
+                {
+                    "tier": "Pro / Startup",
+                    "model": "$5 / $49 a month",
+                    "limits": "100,000 / 1.25M credits",
+                    "includes": "Commercial use"
+                },
+                {
+                    "tier": "Scale",
+                    "model": "$299 a month",
+                    "limits": "8M credits",
+                    "includes": "Higher limits"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "On-prem or VPC, BAA"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Low-latency speech models for real-time voice agents.",
+            "audience": [
+                "Dev Teams"
+            ],
+            "use_cases": [
+                "Real-time voice agents",
+                "Phone bots with low latency",
+                "Live transcription"
+            ],
+            "alternatives": [
+                "ElevenLabs",
+                "Deepgram",
+                "OpenAI Realtime API"
+            ],
+            "catalog_name": "Cartesia",
+            "integrations": [
+                "LiveKit",
+                "Pipecat",
+                "Twilio"
+            ],
+            "governance_note": "Enterprise offers on-prem or VPC deployment and a BAA, which suits regulated voice data.",
+            "training_optout": "Confirm training terms in your contract."
+        },
         "cerebras": {
             "api": "Yes. OpenAI compatible chat and completions API.",
             "cons": [
@@ -9252,6 +10453,85 @@
             ],
             "governance_note": "Admins can turn AI features off per team and set whether content trains Figma's models; set both deliberately. Figma states its models are not trained on customer content by default for Organization and Enterprise.",
             "training_optout": "Opt out available in admin settings; default varies by plan."
+        },
+        "genspark": {
+            "api": "No public API found.",
+            "cons": [
+                "No public data policy found",
+                "Outputs need fact-checking",
+                "Credit use hard to predict"
+            ],
+            "name": "Genspark",
+            "pros": [
+                "Many output types",
+                "Free daily credits",
+                "Fast drafts"
+            ],
+            "tags": [
+                "Agents",
+                "Presentations",
+                "Research"
+            ],
+            "as_of": "2026-12",
+            "files": "Documents, web pages, files.",
+            "value": "Genspark's Super Agent plans a task, uses many models and tools, and produces finished files such as decks, docs and spreadsheets. It can also make calls on your behalf and build simple sites.",
+            "access": [
+                "Web App",
+                "Mobile App"
+            ],
+            "engine": "Mix of third-party frontier models.",
+            "status": "Active",
+            "vendor": "MainFunc",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "About 100 credits a day",
+                    "includes": "Super Agent"
+                },
+                {
+                    "tier": "Plus",
+                    "model": "$24.99 a month",
+                    "limits": "Credit allowance",
+                    "includes": "More use"
+                },
+                {
+                    "tier": "Pro",
+                    "model": "$249.99 a month",
+                    "limits": "Large allowance",
+                    "includes": "Heavy use"
+                },
+                {
+                    "tier": "Team / Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Admin"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "An all-in-one AI agent that makes slides, documents, sheets, sites and videos, and can place phone calls.",
+            "audience": [
+                "Solopreneurs",
+                "Marketing"
+            ],
+            "use_cases": [
+                "Research reports and slide decks from one prompt",
+                "Spreadsheets built from web research",
+                "Booking or calling businesses"
+            ],
+            "alternatives": [
+                "Manus",
+                "ChatGPT",
+                "Gamma"
+            ],
+            "catalog_name": "Genspark",
+            "integrations": [
+                "Google Drive",
+                "Gmail"
+            ],
+            "governance_note": "We found no published statement on training or retention; avoid confidential material until confirmed.",
+            "training_optout": "No statement found; confirm before use."
         },
         "helicone": {
             "api": "Base-URL swap plus headers. Dashboard covers logs, sessions, user metrics, cost tracking, P95 and P99 latency, alerts, and eval scores.",
@@ -10250,6 +11530,78 @@
             "governance_note": "Viewer analytics on shared decks are personal data; align with your privacy notice.",
             "training_optout": "Confirm in the current terms."
         },
+        "pixverse": {
+            "api": "Yes, separate API.",
+            "cons": [
+                "Free tier is non-commercial",
+                "Prices here come from a third-party review, not PixVerse's own page",
+                "China-based vendor for data review"
+            ],
+            "name": "PixVerse",
+            "pros": [
+                "Fast, cheap clips",
+                "Free daily credits",
+                "Mobile app"
+            ],
+            "tags": [
+                "Video Generation",
+                "Text to Video"
+            ],
+            "as_of": "2026-12",
+            "files": "Images, text prompts.",
+            "value": "PixVerse makes short video clips from a prompt or image, with templates for effects, lip sync and extensions. It runs on web and mobile with its own V-series models, and offers an API separately.",
+            "access": [
+                "Web App",
+                "Mobile App"
+            ],
+            "engine": "PixVerse's own video models (V6, V7).",
+            "status": "Active",
+            "vendor": "AISphere",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Basic",
+                    "model": "$0",
+                    "limits": "60 credits plus 30 a day, 540p, non-commercial",
+                    "includes": "Generation"
+                },
+                {
+                    "tier": "Standard / Pro",
+                    "model": "$10 / $30 a month",
+                    "limits": "1,200 / 6,000 credits",
+                    "includes": "Higher resolution, commercial use"
+                },
+                {
+                    "tier": "Premium / Ultra",
+                    "model": "$60 / $249 a month",
+                    "limits": "15,000 / 30,000 credits",
+                    "includes": "Heavy use"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Text-to-video and image-to-video app with effect templates, popular for short social clips.",
+            "audience": [
+                "Marketing",
+                "Creators"
+            ],
+            "use_cases": [
+                "Short social video clips from a prompt",
+                "Animating a still image",
+                "Effect templates for reels"
+            ],
+            "alternatives": [
+                "Kling",
+                "Runway",
+                "Hailuo"
+            ],
+            "catalog_name": "PixVerse",
+            "integrations": [
+                "API",
+                "Mobile apps"
+            ],
+            "governance_note": "Check where uploads are processed before using customer images or likenesses. Commercial use needs a paid plan.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
         "quillbot": {
             "api": "Limited.",
             "cons": [
@@ -10316,6 +11668,78 @@
             ],
             "governance_note": "In education it sits on the integrity line; policies should say whether paraphrasing tools are permitted. In business, paraphrased legal or contractual text must be checked for meaning drift.",
             "training_optout": "Confirm in the current terms."
+        },
+        "scispace": {
+            "api": "No general API.",
+            "cons": [
+                "Summaries can miss nuance",
+                "Prices from a third-party review",
+                "Citations need checking"
+            ],
+            "name": "SciSpace",
+            "pros": [
+                "Free reading and Q&A",
+                "Large paper index",
+                "Literature-review agent"
+            ],
+            "tags": [
+                "Citations",
+                "Research"
+            ],
+            "as_of": "2026-12",
+            "files": "PDFs, papers.",
+            "value": "SciSpace searches papers, explains sections in plain language and extracts results into tables. Its agent runs longer literature-review tasks on credits.",
+            "access": [
+                "Web App",
+                "Browser Extension"
+            ],
+            "engine": "Third-party LLMs over its paper index.",
+            "status": "Active",
+            "vendor": "PubGenius (Typeset)",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Basic",
+                    "model": "$0",
+                    "limits": "100 agent credits a month",
+                    "includes": "Search, reading, Q&A"
+                },
+                {
+                    "tier": "Premium",
+                    "model": "$20 a month or $12 a month yearly",
+                    "limits": "1,200 agent credits",
+                    "includes": "More agent use"
+                },
+                {
+                    "tier": "Advanced / Max",
+                    "model": "$90 / $200 a month",
+                    "limits": "Unlimited agent credits",
+                    "includes": "Heavy use"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Research assistant for finding, reading and reviewing papers, with an agent for literature reviews.",
+            "audience": [
+                "Students",
+                "Researchers"
+            ],
+            "use_cases": [
+                "Literature reviews",
+                "Explaining dense papers",
+                "Extracting results into tables"
+            ],
+            "alternatives": [
+                "Elicit",
+                "Consensus",
+                "Semantic Scholar"
+            ],
+            "catalog_name": "SciSpace",
+            "integrations": [
+                "Zotero",
+                "Chrome"
+            ],
+            "governance_note": "Check every citation against the paper itself before relying on it.",
+            "training_optout": "Not stated in what we reviewed; confirm."
         },
         "slack-ai": {
             "api": "Slack API; AI features are in product.",
@@ -10936,6 +12360,77 @@
             ],
             "governance_note": "Self hosting answers the data residency question and raises the operations one. If a module calls an external embedding model, that call is a data transfer to the model vendor and belongs in the vendor review.",
             "training_optout": "Self hosted, nothing leaves. Weaviate Cloud does not train on customer data; external model calls follow the model vendor's terms."
+        },
+        "wellsaid": {
+            "api": "Yes, API plan.",
+            "cons": [
+                "Prices not public",
+                "Fewer languages than rivals",
+                "Costlier than consumer TTS"
+            ],
+            "name": "WellSaid",
+            "pros": [
+                "Consented, paid voice actors",
+                "Pronunciation control",
+                "Commercial rights"
+            ],
+            "tags": [
+                "Text to Speech",
+                "Voice"
+            ],
+            "as_of": "2026-12",
+            "files": "Scripts.",
+            "value": "WellSaid makes voiceovers for training videos, explainers and ads with voices from paid, consenting voice actors. It has a studio with pronunciation control and an API.",
+            "access": [
+                "Web App"
+            ],
+            "engine": "WellSaid's own voice models.",
+            "status": "Active",
+            "vendor": "WellSaid Labs",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Maker / Creative",
+                    "model": "Monthly subscription; prices not shown publicly (third-party sources say from about $49 a month)",
+                    "limits": "Plan limits",
+                    "includes": "Commercial use"
+                },
+                {
+                    "tier": "Team / Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Admin, SSO"
+                },
+                {
+                    "tier": "API",
+                    "model": "Custom",
+                    "limits": "Usage-based",
+                    "includes": "API access"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Text-to-speech studio for corporate voiceovers, built on licensed voice actors.",
+            "audience": [
+                "Enterprise Operations",
+                "Marketing"
+            ],
+            "use_cases": [
+                "Narration for e-learning and training",
+                "Explainer and product video voiceovers",
+                "Consistent brand voice"
+            ],
+            "alternatives": [
+                "ElevenLabs",
+                "Murf AI",
+                "Play.ht"
+            ],
+            "catalog_name": "WellSaid",
+            "integrations": [
+                "Adobe",
+                "Articulate"
+            ],
+            "governance_note": "Voice actor consent is a selling point for teams worried about voice rights.",
+            "training_optout": "Not stated in what we reviewed; confirm."
         },
         "windsurf": {
             "api": "No general API; it is an editor.",
@@ -13200,6 +14695,76 @@
             "governance_note": "Local files answer residency; AI features still call partner models, so check what leaves the machine.",
             "training_optout": "Confirm in the current terms."
         },
+        "speechify": {
+            "api": "Yes, voice API.",
+            "cons": [
+                "Annual plan pushed hard",
+                "Premium is costly",
+                "Voice quality varies"
+            ],
+            "name": "Speechify",
+            "pros": [
+                "Many platforms",
+                "Natural voices",
+                "Accessibility help"
+            ],
+            "tags": [
+                "Text to Speech",
+                "Accessibility"
+            ],
+            "as_of": "2026-12",
+            "files": "Documents, PDFs, web pages, photos of text.",
+            "value": "Speechify reads text aloud in natural voices across web, phone and desktop, with scanning of printed pages. It is widely used for accessibility and listening to long reading. A developer voice API is sold separately.",
+            "access": [
+                "Web App",
+                "Mobile App",
+                "Desktop Client",
+                "Browser Extension"
+            ],
+            "engine": "Speechify's own voice models.",
+            "status": "Active",
+            "vendor": "Speechify",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "10 voices, up to 1.5x speed",
+                    "includes": "Basic reading"
+                },
+                {
+                    "tier": "Premium",
+                    "model": "$29 a month or $139 a year",
+                    "limits": "Premium voices, faster speeds",
+                    "includes": "Scanning, more voices"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Text-to-speech app that reads documents, web pages and books aloud.",
+            "audience": [
+                "Students",
+                "Professionals"
+            ],
+            "use_cases": [
+                "Listening to documents and articles",
+                "Reading support for dyslexia",
+                "Proofreading by ear"
+            ],
+            "alternatives": [
+                "NaturalReader",
+                "ElevenLabs",
+                "Microsoft Immersive Reader"
+            ],
+            "catalog_name": "Speechify",
+            "integrations": [
+                "Chrome",
+                "Edge",
+                "iOS",
+                "Android"
+            ],
+            "governance_note": "Documents you load are processed in the cloud; avoid confidential files without a business agreement.",
+            "training_optout": "Not stated in what we reviewed; confirm."
+        },
         "synthesia": {
             "api": "Yes.",
             "cons": [
@@ -14883,6 +16448,85 @@
             "governance_note": "Know which model processed an asset; the licence and training data story differ per model behind the single interface.",
             "training_optout": "Varies by model; confirm."
         },
+        "gemini-cli": {
+            "api": "Gemini API and Vertex AI.",
+            "cons": [
+                "Unpaid personal users moved to Antigravity CLI",
+                "Quota rules differ by sign-in type",
+                "Gemini models only"
+            ],
+            "name": "Gemini CLI",
+            "pros": [
+                "Open source",
+                "Large context",
+                "Generous paid quotas"
+            ],
+            "tags": [
+                "Code Generation",
+                "Agents",
+                "Terminal"
+            ],
+            "as_of": "2026-12",
+            "files": "The working directory.",
+            "value": "Gemini CLI reads a codebase, edits files, runs commands and searches the web from the terminal. It is open source. From June 18 2026 Google moved unpaid and Google One users to Antigravity CLI, so the free quota now applies mainly to API-key and paid users.",
+            "access": [
+                "CLI"
+            ],
+            "engine": "Gemini models.",
+            "status": "Active",
+            "vendor": "Google",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "API key (unpaid)",
+                    "model": "$0",
+                    "limits": "250 requests a day, Flash only",
+                    "includes": "Basic use"
+                },
+                {
+                    "tier": "Google AI Pro / Ultra",
+                    "model": "Subscription",
+                    "limits": "1,500 / 2,000 requests a day",
+                    "includes": "Pro models"
+                },
+                {
+                    "tier": "Code Assist Standard / Enterprise",
+                    "model": "Per seat",
+                    "limits": "1,500 / 2,000 requests a day",
+                    "includes": "Enterprise terms"
+                },
+                {
+                    "tier": "Vertex AI / Gemini API",
+                    "model": "Pay as you go",
+                    "limits": "Usage-based",
+                    "includes": "No daily cap"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Google's open-source coding agent for the terminal, running Gemini models.",
+            "audience": [
+                "Dev Teams",
+                "Solopreneurs"
+            ],
+            "use_cases": [
+                "Coding and debugging from the terminal",
+                "Scripting repo-wide changes in CI",
+                "Quick codebase questions"
+            ],
+            "alternatives": [
+                "Claude Code",
+                "Antigravity CLI",
+                "Warp"
+            ],
+            "catalog_name": "Gemini CLI",
+            "integrations": [
+                "Model Context Protocol",
+                "GitHub Actions",
+                "Vertex AI"
+            ],
+            "governance_note": "Data terms depend on sign-in route: consumer accounts and enterprise Code Assist have different training rules. Use an enterprise route for company code.",
+            "training_optout": "Consumer use may be used to improve Google products; Code Assist Standard and Enterprise do not train on your code. Confirm current terms."
+        },
         "gradescope": {
             "api": "Limited.",
             "cons": [
@@ -14947,6 +16591,77 @@
             ],
             "governance_note": "AI grouping suggests, the instructor grades; keep that division visible in policy. Student work is retained under Turnitin's terms.",
             "training_optout": "Confirm in the institution agreement."
+        },
+        "higgsfield": {
+            "api": "No public API found.",
+            "cons": [
+                "Credits expire monthly",
+                "Prices come from a third-party review",
+                "Model terms vary by underlying vendor"
+            ],
+            "name": "Higgsfield",
+            "pros": [
+                "Many models, one bill",
+                "Camera presets",
+                "Fast iteration"
+            ],
+            "tags": [
+                "Video Generation",
+                "Image Generation"
+            ],
+            "as_of": "2026-12",
+            "files": "Images, prompts.",
+            "value": "Higgsfield gives one credit balance across third-party models such as Kling, Seedance, Veo, Wan and Hailuo plus its own Soul and Cinema Studio tools. It is aimed at creators making ads and social video with named camera moves.",
+            "access": [
+                "Web App",
+                "Mobile App"
+            ],
+            "engine": "Own models plus Kling, Seedance, Veo, Wan, Hailuo.",
+            "status": "Active",
+            "vendor": "Higgsfield AI",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "Small credit allowance",
+                    "includes": "Try models"
+                },
+                {
+                    "tier": "Starter / Plus",
+                    "model": "$19 / $59 a month",
+                    "limits": "270 / 1,200 credits",
+                    "includes": "Paid models"
+                },
+                {
+                    "tier": "Ultra",
+                    "model": "$129 a month",
+                    "limits": "3,000 credits; credits expire monthly",
+                    "includes": "Heavy use"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "A creator studio that bundles many video and image models, with camera-move presets.",
+            "audience": [
+                "Marketing",
+                "Creators"
+            ],
+            "use_cases": [
+                "Ad and social video with cinematic camera moves",
+                "Comparing several video models in one place",
+                "Consistent character images"
+            ],
+            "alternatives": [
+                "Freepik AI",
+                "Krea",
+                "Runway"
+            ],
+            "catalog_name": "Higgsfield",
+            "integrations": [
+                "Third-party video models"
+            ],
+            "governance_note": "Each bundled model has its own provider; content may pass to several vendors.",
+            "training_optout": "Not stated in what we reviewed; confirm."
         },
         "hyperwrite": {
             "api": "Limited.",
@@ -15813,6 +17528,80 @@
             "governance_note": "Respeecher's consent requirements are a model for any voice policy: written permission from the voice owner or estate, scope of use, and term.",
             "training_optout": "Confirm in the current terms."
         },
+        "superhuman": {
+            "api": "No.",
+            "cons": [
+                "No free plan",
+                "Costly",
+                "Gmail and Outlook only"
+            ],
+            "name": "Superhuman",
+            "pros": [
+                "Very fast",
+                "Grammarly included",
+                "Good AI drafting"
+            ],
+            "tags": [
+                "Email",
+                "Writing"
+            ],
+            "as_of": "2026-12",
+            "files": "Email.",
+            "value": "Superhuman Mail is a keyboard-driven email client for Gmail and Outlook with AI drafts, triage and follow-ups. Plans now bundle Grammarly, Superhuman Docs and the Go assistant.",
+            "access": [
+                "Desktop Client",
+                "Web App",
+                "Mobile App"
+            ],
+            "engine": "Third-party LLMs.",
+            "status": "Active",
+            "vendor": "Superhuman (Grammarly)",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Starter",
+                    "model": "$25 a month",
+                    "limits": "Single user",
+                    "includes": "Mail, Grammarly, Docs, Go"
+                },
+                {
+                    "tier": "Business",
+                    "model": "$33 a user a month",
+                    "limits": "Team",
+                    "includes": "Shared features"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Admin, SSO"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Fast email client with AI drafting, now sold in a suite with Grammarly, Docs and Go.",
+            "audience": [
+                "Professionals",
+                "Sales"
+            ],
+            "use_cases": [
+                "Clearing a busy inbox fast",
+                "AI drafts in your tone",
+                "Follow-up reminders"
+            ],
+            "alternatives": [
+                "Shortwave",
+                "Gmail with Gemini",
+                "Spark"
+            ],
+            "catalog_name": "Superhuman",
+            "integrations": [
+                "Gmail",
+                "Outlook",
+                "Grammarly"
+            ],
+            "governance_note": "Grants deep mailbox access; review scopes for company accounts.",
+            "training_optout": "Confirm training terms for your plan."
+        },
         "surfer-seo": {
             "api": "Yes.",
             "cons": [
@@ -15939,6 +17728,163 @@
             ],
             "governance_note": "Generated insights inherit data permissions; verify numbers in any AI summary used in reporting.",
             "training_optout": "Salesforce does not train on customer data."
+        },
+        "topaz-labs": {
+            "api": "Yes, API.",
+            "cons": [
+                "Subscription only now",
+                "Needs a strong GPU",
+                "Results can look over-sharpened"
+            ],
+            "name": "Topaz Labs",
+            "pros": [
+                "Local processing",
+                "Strong upscaling",
+                "Offline enterprise option"
+            ],
+            "tags": [
+                "Video Editing",
+                "Image Editing",
+                "Local AI"
+            ],
+            "as_of": "2026-12",
+            "files": "Photos and video files.",
+            "value": "Topaz's Video, Photo and Gigapixel apps upscale, denoise, de-blur and interpolate frames. The desktop apps render on your own machine without usage limits, and web apps and an enterprise offline option are also sold. It moved to subscriptions only.",
+            "access": [
+                "Desktop Client",
+                "Web App"
+            ],
+            "engine": "Topaz's own enhancement models.",
+            "status": "Active",
+            "vendor": "Topaz Labs",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Studio / Studio Pro",
+                    "model": "$69 / $79 a month, or $499 / $799 a year",
+                    "limits": "Unlimited local renders",
+                    "includes": "All apps"
+                },
+                {
+                    "tier": "Video / Photo / Gigapixel",
+                    "model": "$59 / $39 / $29 a month",
+                    "limits": "Unlimited local renders",
+                    "includes": "Single app"
+                },
+                {
+                    "tier": "Web Image / Web Video",
+                    "model": "$19 / $29 a month",
+                    "limits": "Cloud credits",
+                    "includes": "Browser use"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Offline and air-gapped use"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Desktop and web apps that upscale, sharpen and restore photos and video.",
+            "audience": [
+                "Creators",
+                "Marketing"
+            ],
+            "use_cases": [
+                "Upscaling old or low-resolution footage",
+                "Restoring and denoising photos",
+                "Slow motion by frame interpolation"
+            ],
+            "alternatives": [
+                "Magnific",
+                "Adobe Photoshop",
+                "DaVinci Resolve"
+            ],
+            "catalog_name": "Topaz Labs",
+            "integrations": [
+                "Adobe plug-ins",
+                "API"
+            ],
+            "governance_note": "Local rendering keeps footage on your machine, which suits sensitive material.",
+            "training_optout": "Desktop apps process locally; confirm terms for cloud features."
+        },
+        "wispr-flow": {
+            "api": "No.",
+            "cons": [
+                "Cloud processing",
+                "Free tier capped weekly",
+                "Accuracy drops with jargon"
+            ],
+            "name": "Wispr Flow",
+            "pros": [
+                "Works in every app",
+                "Cleans up speech",
+                "Cross-platform"
+            ],
+            "tags": [
+                "Speech to Text",
+                "Dictation",
+                "Accessibility"
+            ],
+            "as_of": "2026-12",
+            "files": "Speech.",
+            "value": "Wispr Flow turns speech into polished text in whatever app you are in, removing filler words and following your style. It runs on Mac, Windows, Linux, iOS and Android.",
+            "access": [
+                "Desktop Client",
+                "Mobile App"
+            ],
+            "engine": "Wispr's speech and language models.",
+            "status": "Active",
+            "vendor": "Wispr",
+            "latency": "Interactive.",
+            "pricing": [
+                {
+                    "tier": "Free",
+                    "model": "$0",
+                    "limits": "Weekly word limit",
+                    "includes": "Dictation"
+                },
+                {
+                    "tier": "Pro",
+                    "model": "$15 a month, or $12 a month yearly",
+                    "limits": "Unlimited",
+                    "includes": "Personal use"
+                },
+                {
+                    "tier": "Growth",
+                    "model": "$23 to $33 a seat",
+                    "limits": "Team",
+                    "includes": "HIPAA BAA"
+                },
+                {
+                    "tier": "Enterprise",
+                    "model": "Custom",
+                    "limits": "Contract",
+                    "includes": "Training locked off"
+                }
+            ],
+            "quality": "Not independently tested by us; judge on a trial.",
+            "tagline": "Voice dictation that types cleaned-up text into any app as you speak.",
+            "audience": [
+                "Professionals",
+                "Solopreneurs"
+            ],
+            "use_cases": [
+                "Dictating emails and messages",
+                "Writing prompts by voice",
+                "Hands-free notes"
+            ],
+            "alternatives": [
+                "Dragon",
+                "Superwhisper",
+                "Apple Dictation"
+            ],
+            "catalog_name": "Wispr Flow",
+            "integrations": [
+                "All desktop apps"
+            ],
+            "governance_note": "Audio goes to the cloud; use Growth or Enterprise for health data (BAA).",
+            "training_optout": "Users can opt out of training; Enterprise locks training off."
         },
         "workday-ai": {
             "api": "Through Workday APIs.",
