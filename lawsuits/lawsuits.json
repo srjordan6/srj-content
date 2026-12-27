@@ -4003,7 +4003,7 @@
       "category": "intellectual property",
       "status": "Settled for $1.5 billion; settlement approved by the district court in July 2026",
       "status_badge": "Settled",
-      "latest_development": "Settlement",
+      "latest_development": "Order",
       "latest_development_date": "2026-12-23",
       "courtlistener_url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
       "executive_summary": "Authors alleged Anthropic trained Claude on pirated copies of their books. Judge Alsup ruled training on lawfully acquired books was fair use but retaining pirated library copies was not, driving the largest publicly reported copyright settlement in U.S. history: $1.5 billion covering roughly 480,000 works, about $3,000 per book.",
@@ -4021,6 +4021,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
+          "date": "2026-12-23",
+          "title": "Order",
+          "doc_no": "701"
+        },
         {
           "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
           "date": "2026-12-23",
@@ -48419,10 +48425,10 @@
       "plaintiffs": "Zhang",
       "defendants": "Hugging Face, Inc.",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Request for Issuance of Subpoena ( Filing fee $ 58 receipt number ATXSDC-37455451.) filed by Hugging Face, Inc.. (Attachments: # 1 Sworn Statement under 17 U.S.C. § 512(h), # 2 The original takedown request., # 3 Proposed Subpoena (AO 88B)) (Atkinson, David) (Entered: 12/03/2026)",
+      "latest_development_date": "2026-12-03",
       "courtlistener_url": "https://www.courtlistener.com/docket/75309138/zhang-v-hugging-face-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48432,12 +48438,19 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75309138/zhang-v-hugging-face-inc/",
+          "date": "2026-12-03",
+          "title": "Request for Issuance of Subpoena ( Filing fee $ 58 receipt number ATXSDC-37455451.) filed by Hugging Face, Inc.. (Attachments: # 1 Sworn Statement under 17 U.S.C. § 512(h), # 2 The original takedown request., # 3 Proposed Subpoena (AO 88B)) (Atkinson, David) (Entered: 12/03/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3125,
       "verified_date": "2026-12-25"
     }
   ],
-  "generated": "2026-12-26T05:56:19Z"
+  "generated": "2026-12-27T02:47:48Z"
 }
