@@ -12,8 +12,8 @@
       "category": "intellectual property",
       "status": "Discovery; summary judgment briefing closed April 2, 2026; consolidated into MDL 1:25-md-03143",
       "status_badge": "Active Litigation",
-      "latest_development": "Response to Motion",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
       "executive_summary": "The Times alleges OpenAI and Microsoft copied millions of its articles without license to train GPT models, and that ChatGPT can reproduce Times content nearly verbatim. Judge Stein largely denied the motion to dismiss on April 4, 2025, holding fair use could not be resolved on the pleadings.",
       "why_it_matters": "The flagship news-publisher case. If the court reaches a fair use ruling, it could become a leading reference point for training on journalism and for retrieval products that summarize paywalled reporting.",
@@ -32,6 +32,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
           "date": "2026-12-28",
@@ -2382,8 +2388,8 @@
       "category": "intellectual property",
       "status": "Class action in discovery; consolidated into MDL 1:25-md-03143 before Judge Stein",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
       "executive_summary": "Fiction authors allege OpenAI trained GPT models on their books without authorization, including from pirated book datasets. The proposed class covers professional fiction authors whose works were ingested.",
       "why_it_matters": "The books-side companion to the news cases. Class certification and fair use here shape exposure for every text-model developer that trained on book corpora.",
@@ -2401,6 +2407,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
           "date": "2026-12-21",
@@ -6919,7 +6931,7 @@
       "category": "intellectual property",
       "status": "Discovery; scheduling dispute puts non-expert cutoff between August and late 2026",
       "status_badge": "Active Litigation",
-      "latest_development": "-Transcript Order Form (G-120)",
+      "latest_development": "NOTICE OF FILING TRANSCRIPT filed for proceedings 12/15/26 9:36 A.M. re Transcript 326 THERE IS NO PDF DOCUMENT ASSOCIATED WITH THIS ENTRY.(dag) TEXT ONLY ENTRY (Entered: 12/23/2026)",
       "latest_development_date": "2026-12-23",
       "courtlistener_url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
       "executive_summary": "The studios allege Midjourney generates infringing images of protected characters on demand and trained on their catalogs. The first major Hollywood-studio strike at an image generator, framed around output substantial similarity rather than training alone.",
@@ -6935,6 +6947,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
+          "date": "2026-12-23",
+          "title": "NOTICE OF FILING TRANSCRIPT filed for proceedings 12/15/26 9:36 A.M. re Transcript 326 THERE IS NO PDF DOCUMENT ASSOCIATED WITH THIS ENTRY.(dag) TEXT ONLY ENTRY (Entered: 12/23/2026)",
+          "doc_no": "327"
+        },
         {
           "url": "https://www.courtlistener.com/docket/70513159/disney-enterprises-inc-v-midjourney-inc/",
           "date": "2026-12-23",
@@ -8110,6 +8128,42 @@
       "verified_date": "2026-07-30"
     },
     {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
+    },
+    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -8560,42 +8614,6 @@
       ],
       "display_order": 100,
       "verified_date": "2026-07-30"
-    },
-    {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
     },
     {
       "slug": "umg-v-uncharted-labs-udio",
@@ -16222,8 +16240,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order AND ~Util - Terminate Motion and R\u0026R Deadlines/Hearings",
-      "latest_development_date": "2026-10-28",
+      "latest_development": "Order AND ~Util - Set Motion and R\u0026R Deadlines/Hearings",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/73339156/couture-v-openai-global-llc/",
       "executive_summary": "Amargo Couture sued Openai Global, LLC in District Court, S.D. California on May 13, 2026. The docket entries indicate a class action complaint, but the record does not specify the underlying claims. Openai Global, LLC moved to dismiss for failure to state a claim on July 16, 2026. As of the newest entry on August 10, 2026, the court denied that motion as moot after Couture filed a first amended class action complaint on August 5, 2026, and also approved the pro hac vice application of David C. Layden.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -16234,6 +16252,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73339156/couture-v-openai-global-llc/",
+          "date": "2026-12-29",
+          "title": "Order AND ~Util - Set Motion and R\u0026R Deadlines/Hearings",
+          "doc_no": "29"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73339156/couture-v-openai-global-llc/",
           "date": "2026-10-28",
@@ -16550,8 +16574,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ORDER FOR EXPEDITED RESPONSE - Pending before this Court is Defendant Ikner's motion for protective order. ECF No. [89]. The Open AI Defendants shall file an expedited response to the motion for protective order on or before 1/5/2027. Signed by JUDGE MARK E WALKER on 12/28/2026. (baf)",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "ORDER GRANTING EXTENSION- The [91] unopposed motion is GRANTED. The deadline to respond to the motion for protective order is extended to on or before 1/14/2027. Signed by JUDGE MARK E WALKER on 12/29/26. (sjb)",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/",
       "executive_summary": "Vandana Joshi sued OpenAI Foundation and other OpenAI and Aestas entities, including OpenAI Global LLC, OpenAI LLC, and Aestas LLC, in the United States District Court for the Northern District of Florida on May 10, 2026. The docket entries do not state the specific claims. The court entered an initial scheduling order on May 26, 2026, setting discovery due by September 23, 2026, and a May 22, 2026 order extended the defendants' deadline to answer or otherwise respond to July 13, 2026. As of the newest entry on July 2, 2026, the parties filed a Rule 26(f) planning meeting report.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -16562,6 +16586,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "ORDER GRANTING EXTENSION- The [91] unopposed motion is GRANTED. The deadline to respond to the motion for protective order is extended to on or before 1/14/2027. Signed by JUDGE MARK E WALKER on 12/29/26. (sjb)",
+          "doc_no": "92"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "MOTION (Unopposed) to Extend Time to Respond re [90] Order,, Set Deadlines/Hearings, by AESTAS LLC, AESTAS MANAGEMENT COMPANY LLC, OAI CORPORATION, OPENAI FOUNDATION, OPENAI GLOBAL HOLDCO INC, OPENAI GLOBAL LLC, OPENAI GP LLC, OPENAI GROUP PBC, OPENAI HOLDINGS LLC, OPENAI LLC, OPENAI OPCO LLC. (MACH",
+          "doc_no": "91"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/",
           "date": "2026-12-28",
@@ -17566,8 +17602,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
       "executive_summary": "John Carreyrou sued OpenAI, Inc. in the District Court for the Southern District of New York, with the case filed on 2026-05-01. The docket entries do not state what the claims are, though the case is associated with multidistrict litigation numbered 1:25-md-03143-SHS-OTW and a related case numbered 1:26-cv-03625-SHS. As of the newest entry on 2026-09-24, the court granted an extension of time to file, setting a brief deadline of 10/30/2026, responses due 10/23/2026, and replies due 11/20/2026.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -17578,6 +17614,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
           "date": "2026-12-21",
@@ -20055,8 +20097,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
       "executive_summary": "Encyclopaedia Britannica, Inc. sued OpenAI, Inc. in the District Court, S.D. New York, with a filing date of 2026-03-13. The docket entries do not state the nature of the claims; they show requests for issuance of an amended summons, a motion to withdraw as counsel, and discovery-related orders. On 2026-06-02, the court directed OpenAI to produce exhibits forthwith, with sanctions to accrue if not produced by June 3, 2026 at 5pm Eastern. As of the newest entry on 2026-06-23, the court notified attorney Yoonhee Gloria Park to re-file Document No. 40, the request for issuance of an amended summons, because the PDF was deficient.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -20067,6 +20109,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
           "date": "2026-12-21",
@@ -26378,8 +26426,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
       "executive_summary": "wikiHow, Inc. filed a complaint on August 21, 2026 in the U.S. District Court for the Southern District of New York against OpenAI, Inc., OpenAI, L.P., OpenAI GP, LLC, OpenAI, LLC, OpenAI OpCo, LLC, OpenAI Global, LLC, OAI Corporation, LLC, OpenAI Holdings, LLC, and OpenAI Group PBC. The docket entries include an AO 121 copyright case opening submission, indicating a copyright claim. The case was referred to Judge Sidney H. Stein as possibly related to 1:25-md-03143. As of the newest entry on August 25, 2026, electronic summonses were issued to those defendants.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -26390,6 +26438,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
           "date": "2026-12-21",
@@ -29922,8 +29976,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
       "executive_summary": "Michael Sullivan and the other plaintiffs named in the docket entries sued OpenAI Foundation (f/k/a OpenAI Inc.) in the District Court, S.D. New York, filed 2026-08-14. The docket entries do not state the claims. The case was reassigned to Judge Sidney H. Stein, Magistrate Judge Ona T. Wang was designated, and it was accepted as related to and consolidated with MDL 1:25-md-03143-SHS-OTW. On 2026-08-28 the court ordered plaintiffs to show cause by September 11, 2026, why the action should not be stayed pending summary judgment motions in other active cases in that multidistrict litigation, with defendants' response due September 18, 2026; the newest entry, dated 2026-09-02, says a pro hac vice motion for Randolph Gaw was reviewed and has no deficiencies.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -29934,6 +29988,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
           "date": "2026-12-21",
@@ -33357,368 +33417,6 @@
       "verified_date": "2026-09-18"
     },
     {
-      "slug": "woulard-v-uncharted-labs-2",
-      "case_name": "Woulard v. Uncharted Labs, Inc.",
-      "court": "District Court, S.D. New York",
-      "docket": "1:26-cv-07968",
-      "judge": null,
-      "filed_date": "2026-09-12",
-      "plaintiffs": "Woulard",
-      "defendants": "Uncharted Labs, Inc.",
-      "category": "intellectual property",
-      "status": "Filed; docket monitoring active",
-      "status_badge": "Active Litigation",
-      "latest_development": "Letter",
-      "latest_development_date": "2026-12-08",
-      "courtlistener_url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-      "executive_summary": "Woulard sued Uncharted Labs, Inc. in the District Court for the Southern District of New York, filed on September 12, 2026. The docket entries do not yet show what the claims are. As of the newest entry on October 9, 2026, the record shows notices of appearance and a letter, following two orders on motions to appear pro hac vice entered on October 8, 2026.",
-      "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": null,
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-12-08",
-          "title": "Letter",
-          "doc_no": "51"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-29",
-          "title": "Memo Endorsement",
-          "doc_no": "50"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-09",
-          "title": "Notice of Appearance",
-          "doc_no": "47"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-09",
-          "title": "Letter",
-          "doc_no": "48"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-09",
-          "title": "Notice of Appearance",
-          "doc_no": "49"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-08",
-          "title": "Order on Motion to Appear Pro Hac Vice",
-          "doc_no": "45"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-08",
-          "title": "Order on Motion to Appear Pro Hac Vice",
-          "doc_no": "46"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-07",
-          "title": "MOTION for Jon Isaac Loevy to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572975. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arj",
-          "doc_no": "44"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-07",
-          "title": "MOTION for Ross Edward Kimbarovsky to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572824. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael M",
-          "doc_no": "43"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-10-07",
-          "title": "\u003e\u003e\u003eNOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 44 MOTION for Jon Isaac Loevy to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572975. Motion and supporting papers to be reviewed by Clerk's Office staff.. The document has been reviewed and there are no deficienci",
-          "doc_no": ""
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-09-17",
-          "title": "NOTICE OF APPEARANCE by Stephen Stich Match on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Match, Stephen) (Entered: 09/17/2026)",
-          "doc_no": "42"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-09-17",
-          "title": "LETTER addressed to Judge Loretta A. Preska from Andrew H. Schapiro dated 09/17/2026 re: Request to Relate Case. Document filed by Uncharted Labs, Inc...(Schapiro, Andrew) (Entered: 09/17/2026)",
-          "doc_no": "41"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-09-12",
-          "title": "CASE TRANSFERRED IN from the United States District Court - District of Illinois Northern; Case Number: 1:25-cv-12613. Original file certified copy of transfer order and docket entries received. (Entered: 09/12/2026)",
-          "doc_no": "40"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-09-12",
-          "title": "Case Designated ECF. (vba)",
-          "doc_no": ""
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-09-08",
-          "title": "TRANSFERRED to the Southern District of New York the electronic record. (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 09/08/2026)",
-          "doc_no": "39"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-08-03",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants in part and denies in part Defendant Uncharted Labs, Inc.'s motion to dismiss the first amended complaint or in the alternative to transfer venue 30 . The Court grants Defendant's motion to transfer venue and orders the Clerk to trans",
-          "doc_no": "36"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-08-03",
-          "title": "MAILED Copyright report with certified copy of minute order dated 8/03/2026 to Registrar, Washington DC. (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 08/05/2026)",
-          "doc_no": "37"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-08-03",
-          "title": "OPINION and ORDER Signed by the Honorable Sara L. Ellis on 8/3/2026. Mailed notice (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 08/11/2026)",
-          "doc_no": "38"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-07-06",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court strikes the status date set for 7/15/2026 and resets it to 8/5/2026 at 9:30 AM for ruling on Defendant's motion to dismiss. Attorneys/Parties should appear for the hearing by calling the Toll-Free Number: (650) 479-3207, Access Code: 2314 36",
-          "doc_no": "35"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-04-03",
-          "title": "REPLY by Defendant Uncharted Labs, Inc. to motion to dismiss 30 (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 04/03/2026)",
-          "doc_no": "34"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-03-06",
-          "title": "RESPONSE by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulardin Opposition to MOTION by Defendant Uncharted Labs, Inc. to dismiss First Amended Complaint 30 (Kimbarovsky, Ross) [Transferred from Illino",
-          "doc_no": "33"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-10",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court strikes the status date set for 2/11/2026 and resets it to 7/15/2026 at 9:30 AM for ruling on Defendant's motion to dismiss. The Court sets the following briefing schedule on Defendant's motion to dismiss: Plaintiffs' response is due by 3/6/",
-          "doc_no": "32"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-06",
-          "title": "MOTION by Defendant Uncharted Labs, Inc. for leave to file Brief in Support of its Motion to Dismiss the First Amended Complaint, or for Alternative Relief, in Excess of Fifteen Pages (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 02/06/2026)",
-          "doc_no": "28"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-06",
-          "title": "NOTICE of Motion by Andrew H. Schapiro for presentment of motion for leave to file 28 before Honorable Sara L. Ellis on 2/11/2026 at 09:45 AM. (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 02/06/2026)",
-          "doc_no": "29"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-06",
-          "title": "MOTION by Defendant Uncharted Labs, Inc. to dismiss First Amended Complaint (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 02/06/2026)",
-          "doc_no": "30"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-06",
-          "title": "MEMORANDUM by Uncharted Labs, Inc. in support of motion to dismiss 30 (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D, # 5 Exhibit E)(Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 02/06/2026)",
-          "doc_no": "31"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-02-04",
-          "title": "STATUS Report (JOINT REVISED) by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 02/04/2026)",
-          "doc_no": "27"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-01-15",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 24 . Defendant's responsive pleading is due by 2/6/2026. The Court strikes the status date set for 5/12/2026 and resets it to 2/11/2026 at 9:30 AM. The parties shou",
-          "doc_no": "26"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-01-12",
-          "title": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to Respond to Amended Complaint (Agreed) (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/12/2026)",
-          "doc_no": "24"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-01-12",
-          "title": "NOTICE of Motion by Bevin Megan Brennan for presentment of extension of time 24 before Honorable Sara L. Ellis on 1/15/2026 at 01:45 PM. (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/12/2026)",
-          "doc_no": "25"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-01-07",
-          "title": "First AMENDED complaint by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz against All Defendants (Attachments: # 1 Exhibit Exhibit A to First Amended Complaint)(Kimbarovsky, Ross) [Transferred from ",
-          "doc_no": "23"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2026-01-02",
-          "title": "NOTIFICATION of Affiliates pursuant to Local Rule 3.2 by Attack the Sound LLC (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/02/2026)",
-          "doc_no": "22"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-31",
-          "title": "ANNUAL REMINDER: Pursuant to Local Rule 3.2 (Notification of Affiliates), any nongovernmental party, other than an individual or sole proprietorship, must file a statement identifying all its affiliates known to the party after diligent review or, if the party has identified no affiliates, then a st",
-          "doc_no": "21"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-18",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court strikes the status date set for 12/18/2025 and resets it to 5/12/2026 at 9:30 AM for ruling on Defendant's motion to dismiss. The Court sets the following briefing schedule on Defendant's motion to dismiss: Plaintiffs' response is due by 1/2",
-          "doc_no": "18"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-18",
-          "title": "MOTION by Defendant Uncharted Labs, Inc. to dismiss for Lack of Personal Jurisdiction Pursuant to Fed. R. CIV. P. 12(b)(2), or In the Alternative, to Dismiss or Stay Pursuant to The First-Filed Doctrine, Or in The Alternative, to Transfer Venue Pursuant To 28 U.S.C. § 1404(a) (Schapiro, Andrew) [Tr",
-          "doc_no": "19"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-18",
-          "title": "MEMORANDUM by Uncharted Labs, Inc. in support of motion to dismiss, 19 (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D)(Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/18/2025)",
-          "doc_no": "20"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-15",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: Telephone Conference set for 12/17/2025 is stricken and reset to 12/18/2025 at 1:30 PM by agreement of the parties. Attorneys/Parties should appear for the hearing by calling the Toll-Free Number: (650) 479-3207, Access Code: 2314 361 1508. Throughout",
-          "doc_no": "17"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-12-10",
-          "title": "STATUS Report Joint by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/10/2025)",
-          "doc_no": "16"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-11",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 9 . Defendant's responsive pleading is due by 12/18/2025. The parties should include a proposed briefing schedule if any Defendant intends to file a motion to dismi",
-          "doc_no": "15"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-06",
-          "title": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to file answer or respond to Complaint (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/06/2025)",
-          "doc_no": "13"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-06",
-          "title": "NOTICE of Motion by Bevin Megan Brennan for presentment of motion for extension of time to file answer 13 before Honorable Sara L. Ellis on 11/12/2025 at 09:45 AM. (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/06/2025)",
-          "doc_no": "14"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-05",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Plaintiffs' motion to correct the case caption 7 . The Court directs the Clerk to correct the case caption to reflect Defendant as Uncharted Labs, Inc. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered:",
-          "doc_no": "12"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-04",
-          "title": "ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Andrew H. Schapiro (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/04/2025)",
-          "doc_no": "10"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-11-04",
-          "title": "ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Bevin Megan Brennan (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/04/2025)",
-          "doc_no": "11"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-29",
-          "title": "SUMMONS Returned Executed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz as to Unchartered Labs, Inc. on 10/28/2025, answer due 11/18/2025. (Kimbarovsky, Ross) [Transferred from Illinois Northern",
-          "doc_no": "9"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-28",
-          "title": "NOTICE of Motion by Ross Edward Kimbarovsky for presentment of motion for miscellaneous relief, 7 before Honorable Sara L. Ellis on 11/5/2025 at 09:45 AM. (Attachments: # 1 Exhibit Motion, # 2 Exhibit Ex A to Motion)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/",
-          "doc_no": "8"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-21",
-          "title": "NOTICE by All Plaintiffs re complaint, 1 Notice of Errata re: ECF No. 1 (Attachments: # 1 Exhibit Exhibit A)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/21/2025)",
-          "doc_no": "6"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-21",
-          "title": "MOTION by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard to Correct Case Caption And Direct the Clerk to Correct the Docket (Attachments: # 1 Exhibit Exhibit A)(Kimbarovsky, Ross) [Transf",
-          "doc_no": "7"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-20",
-          "title": "SUMMONS Issued (Court Participant) as to Defendant Unchartered Labs, Inc. (axk, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/20/2025)",
-          "doc_no": "5"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-17",
-          "title": "MINUTE entry before the Honorable Sara L. Ellis: The initial telephonic status conference in this matter is set for 12/17/2025 at 9:30 a.m. The parties are directed to review the procedures and requirements for this conference on Judge Ellis's web site and to submit the required Initial Status Repor",
-          "doc_no": "3"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-17",
-          "title": "SUMMONS Submitted (Court Participant) for defendant(s) Uncharted Labs d/b/a Udio.com by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from Illinois North",
-          "doc_no": "4"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-16",
-          "title": "MAILED Copyright report to Registrar, Washington DC (lj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/16/2025)",
-          "doc_no": "2"
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-16",
-          "title": "CASE ASSIGNED to the Honorable Sara L. Ellis. Designated as Magistrate Judge the Honorable Jeannice W. Appenteng. Case assignment: Random assignment. (Civil Category 1). (gmc, ) [Transferred from Illinois Northern on 9/12/2026.]",
-          "doc_no": ""
-        },
-        {
-          "url": "https://www.courtlistener.com/docket/74783623/woulard-v-uncharted-labs-inc/",
-          "date": "2025-10-15",
-          "title": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz; Jury Demand. Filing fee $ 405, receipt number CILNDC-24204184. (Attachments: # 1 Exhibit Exhibit A to Complaint, # 2 Civil Cover Sh",
-          "doc_no": "1"
-        }
-      ],
-      "tags": [
-        "copyright",
-        "music",
-        "training data",
-        "class action",
-        "transferred from N.D. Ill."
-      ],
-      "related_slugs": [
-        "woulard-v-uncharted-labs"
-      ],
-      "display_order": 2237,
-      "verified_date": "2026-09-18"
-    },
-    {
       "slug": "beckham-v-suno-inc",
       "case_name": "Beckham v. Suno, Inc.",
       "court": "District Court, D. Massachusetts",
@@ -34978,8 +34676,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Certificate of Interested Entities, Corporate Disclosure Statement, or Rule 7.1 Disclosures",
-      "latest_development_date": "2026-12-18",
+      "latest_development": "Joint Case Management Statement",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74849434/sytemllabs-v-perplexity-ai-inc/",
       "executive_summary": "SyteMLLabs sued Perplexity AI, Inc. in the District Court, N.D. California, filed 2026-09-24. The docket entries do not yet show what the claims are. As of the newest entry on 2026-10-08, a Certificate/Proof of Service was filed, after a Case Management Scheduling Order and a Case Assigned/Reassigned entry on 2026-10-07.",
       "why_it_matters": null,
@@ -34990,6 +34688,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74849434/sytemllabs-v-perplexity-ai-inc/",
+          "date": "2026-12-29",
+          "title": "Joint Case Management Statement",
+          "doc_no": "40"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74849434/sytemllabs-v-perplexity-ai-inc/",
           "date": "2026-12-18",
@@ -35974,8 +35678,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
       "executive_summary": "USA Today Co., Inc. and numerous other publishing entities sued OpenAI Foundation and related OpenAI entities in the U.S. District Court for the Southern District of New York on October 8, 2026. The docket entries indicate a copyright claim, as shown by a notice regarding a deficient copyright form on October 13, 2026. As of the newest entry on October 16, 2026, the case has been accepted as related to multidistrict litigation 1:25-md-03143-SHS-OTW, and the parties filed a proposed stipulation and order, with waivers of service returned executed and answers due December 14, 2026.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -35986,6 +35690,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
           "date": "2026-12-21",
@@ -40026,8 +39736,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Extend - Motion",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "Certificate of Service",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
       "executive_summary": "Character Technologies, Inc. filed a case in the United States Bankruptcy Court for the District of Delaware on 2026-10-12. The docket entries do not state the claims or the relief sought. The newest entries, dated 2026-10-30, are orders approving motions for admission pro hac vice of Darren Azman, Gregg A. Steinman, and Kristin K. Going, an amended notice of appearance by NAAG Client States, and a notice of filing of a revised exhibit to a proposed bidding procedures order. As of the newest entry, the case remains pending in the bankruptcy court.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -40038,6 +39748,36 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-29",
+          "title": "Certificate of Service",
+          "doc_no": "418"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-29",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "414"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-29",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "415"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-29",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "416"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-29",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "417"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
           "date": "2026-12-28",
@@ -43203,8 +42943,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Discovery Letter Brief",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -43215,6 +42955,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
+          "date": "2026-12-29",
+          "title": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+          "doc_no": "24"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
+          "date": "2026-12-29",
+          "title": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+          "doc_no": "23"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
           "date": "2026-12-28",
@@ -45513,8 +45265,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Proposed Order",
-      "latest_development_date": "2026-12-18",
+      "latest_development": "Order on Stipulation",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/75079330/jane-doe-1-v-stability-ai-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -45525,6 +45277,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75079330/jane-doe-1-v-stability-ai-inc/",
+          "date": "2026-12-29",
+          "title": "Order on Stipulation",
+          "doc_no": "16"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75079330/jane-doe-1-v-stability-ai-inc/",
           "date": "2026-12-18",
@@ -46795,8 +46553,8 @@
       "category": "intellectual property",
       "status": "Remanded by the Second Circuit; leave to amend to be granted",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation and Order",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -46807,6 +46565,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
           "date": "2026-12-21",
@@ -47289,8 +47053,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Add Attorneys - PHV only",
-      "latest_development_date": "2026-12-23",
+      "latest_development": "Order AND ~Util - Set/Reset Answer Deadline",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/75385786/encyclopaedia-britannica-inc-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47301,6 +47065,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75385786/encyclopaedia-britannica-inc-v-anthropic-pbc/",
+          "date": "2026-12-29",
+          "title": "Order AND ~Util - Set/Reset Answer Deadline",
+          "doc_no": "11"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75385786/encyclopaedia-britannica-inc-v-anthropic-pbc/",
           "date": "2026-12-23",
@@ -47915,8 +47685,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Case Assignment/Reassignment",
-      "latest_development_date": "2026-12-22",
+      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47927,6 +47697,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
           "date": "2026-12-22",
@@ -48091,8 +47867,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Affidavit of Service",
-      "latest_development_date": "2026-12-23",
+      "latest_development": "Notice (Other)",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48103,6 +47879,90 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice (Other)",
+          "doc_no": "29"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Summons Request",
+          "doc_no": "30"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice (Other)",
+          "doc_no": "31"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Summons Request",
+          "doc_no": "32"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice (Other)",
+          "doc_no": "33"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Summons Request",
+          "doc_no": "34"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Summons Issued",
+          "doc_no": "35"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Order on Motion to Appear Pro Hac Vice",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "26"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "27"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "28"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice of Appearance",
+          "doc_no": "23"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice of Appearance",
+          "doc_no": "24"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-29",
+          "title": "Notice of Appearance",
+          "doc_no": "25"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
           "date": "2026-12-23",
@@ -48625,8 +48485,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Initial Case Management Scheduling Order with ADR Deadlines",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "Summons Issued",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48637,6 +48497,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
+          "date": "2026-12-29",
+          "title": "Summons Issued",
+          "doc_no": "8"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
           "date": "2026-12-28",
@@ -48848,5 +48714,5 @@
       "verified_date": "2026-12-25"
     }
   ],
-  "generated": "2026-12-29T03:57:26Z"
+  "generated": "2026-12-30T00:35:22Z"
 }
