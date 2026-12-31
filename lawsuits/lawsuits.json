@@ -12,8 +12,8 @@
       "category": "intellectual property",
       "status": "Discovery; summary judgment briefing closed April 2, 2026; consolidated into MDL 1:25-md-03143",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
       "executive_summary": "The Times alleges OpenAI and Microsoft copied millions of its articles without license to train GPT models, and that ChatGPT can reproduce Times content nearly verbatim. Judge Stein largely denied the motion to dismiss on April 4, 2025, holding fair use could not be resolved on the pleadings.",
       "why_it_matters": "The flagship news-publisher case. If the court reaches a fair use ruling, it could become a leading reference point for training on journalism and for retrieval products that summarize paywalled reporting.",
@@ -32,6 +32,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "1970"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "1971"
+        },
         {
           "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
           "date": "2026-12-29",
@@ -2388,8 +2400,8 @@
       "category": "intellectual property",
       "status": "Class action in discovery; consolidated into MDL 1:25-md-03143 before Judge Stein",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
       "executive_summary": "Fiction authors allege OpenAI trained GPT models on their books without authorization, including from pirated book datasets. The proposed class covers professional fiction authors whose works were ingested.",
       "why_it_matters": "The books-side companion to the news cases. Class certification and fair use here shape exposure for every text-model developer that trained on book corpora.",
@@ -2407,6 +2419,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "1608"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "1609"
+        },
         {
           "url": "https://www.courtlistener.com/docket/67810584/authors-guild-v-openai-inc/",
           "date": "2026-12-29",
@@ -8128,42 +8152,6 @@
       "verified_date": "2026-07-30"
     },
     {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
-    },
-    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -8614,6 +8602,42 @@
       ],
       "display_order": 100,
       "verified_date": "2026-07-30"
+    },
+    {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
     },
     {
       "slug": "umg-v-uncharted-labs-udio",
@@ -17602,8 +17626,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
       "executive_summary": "John Carreyrou sued OpenAI, Inc. in the District Court for the Southern District of New York, with the case filed on 2026-05-01. The docket entries do not state what the claims are, though the case is associated with multidistrict litigation numbered 1:25-md-03143-SHS-OTW and a related case numbered 1:26-cv-03625-SHS. As of the newest entry on 2026-09-24, the court granted an extension of time to file, setting a brief deadline of 10/30/2026, responses due 10/23/2026, and replies due 11/20/2026.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -17614,6 +17638,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "196"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "197"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
           "date": "2026-12-29",
@@ -18456,8 +18492,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Appeal to the Ninth Circuit",
-      "latest_development_date": "2026-12-19",
+      "latest_development": "USCA Case Number",
+      "latest_development_date": "2026-12-29",
       "courtlistener_url": "https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/",
       "executive_summary": "Christopher D. Rockman, Jr. sued OpenAI Inc., OpenAI OpCo LLC, Sam Altman, and Greg Brockman in the U.S. District Court for the Northern District of California on April 8, 2026. The docket entries do not state the specific claims, but they show that the defendants filed a motion to dismiss the complaint on May 28, 2026. The plaintiff filed an opposition on June 8, 2026, and the defendants filed a reply on June 18, 2026. As of the newest entry on July 16, 2026, the plaintiff filed a case management statement, and the motion to dismiss hearing and further case management conference are set for August 10, 2026 before Magistrate Judge Sallie Kim.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -18468,6 +18504,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/",
+          "date": "2026-12-29",
+          "title": "USCA Case Number",
+          "doc_no": "63"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/",
           "date": "2026-12-19",
@@ -19297,8 +19339,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order on Stipulation",
-      "latest_development_date": "2026-12-28",
+      "latest_development": "Pro Hac Vice",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
       "executive_summary": "Chicken Soup for the Soul, LLC sued Meta Platforms Inc. in the U.S. District Court for the Northern District of California on March 17, 2026. The docket entries do not state the specific claims; they show discovery activity, including motions to appear pro hac vice, a motion to quash an apex deposition, discovery status reports, and case management conferences. As of the newest entry on August 25, 2026, the court scheduled a further case management conference for September 9, 2026, with a case management statement due September 8, 2026.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -19309,6 +19351,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
+          "date": "2026-12-30",
+          "title": "Pro Hac Vice",
+          "doc_no": "214"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
           "date": "2026-12-28",
@@ -20097,8 +20145,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
       "executive_summary": "Encyclopaedia Britannica, Inc. sued OpenAI, Inc. in the District Court, S.D. New York, with a filing date of 2026-03-13. The docket entries do not state the nature of the claims; they show requests for issuance of an amended summons, a motion to withdraw as counsel, and discovery-related orders. On 2026-06-02, the court directed OpenAI to produce exhibits forthwith, with sanctions to accrue if not produced by June 3, 2026 at 5pm Eastern. As of the newest entry on 2026-06-23, the court notified attorney Yoonhee Gloria Park to re-file Document No. 40, the request for issuance of an amended summons, because the PDF was deficient.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -20109,6 +20157,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "128"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "129"
+        },
         {
           "url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
           "date": "2026-12-29",
@@ -25225,8 +25285,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice of Change of Address",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Clerk's Notice",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
       "executive_summary": "Getty Images (US), Inc. sued Stability AI, Ltd. in the District Court, N.D. California on August 14, 2025. Stability AI US Services Corporation and Stability AI, Inc. also appear as defendants in later docket entries. The docket entries show a complaint, an answer, an amended answer, a motion to dismiss, discovery orders, a protective order, and an ESI protocol, but they do not state the specific claims. On April 23, 2026, Judge Trina L. Thompson granted in part and denied in part the defendants' motion to dismiss. As of the newest entry on August 27, 2026, attorney Aditya Vijay Kamdar filed a notice of withdrawal and no longer appears for the Stability AI defendants, and a revised scheduling order set a dispositive motion hearing for August 31, 2027.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -25237,6 +25297,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
+          "date": "2026-12-30",
+          "title": "Clerk's Notice",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
+          "date": "2026-12-29",
+          "title": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/71112094/getty-images-us-inc-v-stability-ai-ltd/",
           "date": "2026-12-21",
@@ -26426,8 +26498,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
       "executive_summary": "wikiHow, Inc. filed a complaint on August 21, 2026 in the U.S. District Court for the Southern District of New York against OpenAI, Inc., OpenAI, L.P., OpenAI GP, LLC, OpenAI, LLC, OpenAI OpCo, LLC, OpenAI Global, LLC, OAI Corporation, LLC, OpenAI Holdings, LLC, and OpenAI Group PBC. The docket entries include an AO 121 copyright case opening submission, indicating a copyright claim. The case was referred to Judge Sidney H. Stein as possibly related to 1:25-md-03143. As of the newest entry on August 25, 2026, electronic summonses were issued to those defendants.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -26438,6 +26510,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "90"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "91"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/",
           "date": "2026-12-29",
@@ -29976,8 +30060,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
       "executive_summary": "Michael Sullivan and the other plaintiffs named in the docket entries sued OpenAI Foundation (f/k/a OpenAI Inc.) in the District Court, S.D. New York, filed 2026-08-14. The docket entries do not state the claims. The case was reassigned to Judge Sidney H. Stein, Magistrate Judge Ona T. Wang was designated, and it was accepted as related to and consolidated with MDL 1:25-md-03143-SHS-OTW. On 2026-08-28 the court ordered plaintiffs to show cause by September 11, 2026, why the action should not be stayed pending summary judgment motions in other active cases in that multidistrict litigation, with defendants' response due September 18, 2026; the newest entry, dated 2026-09-02, says a pro hac vice motion for Randolph Gaw was reviewed and has no deficiencies.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -29988,6 +30072,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "86"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "87"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74652896/sullivan-v-openai-foundation/",
           "date": "2026-12-29",
@@ -30710,8 +30806,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order on Stipulation",
-      "latest_development_date": "2026-12-10",
+      "latest_development": "Order Transferring Case - - Out of District",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
       "executive_summary": "Jane Doe, New Jersey Doe, Ohio Doe, and South Carolina Roe sued X.AI Corp. and related entities in the United States District Court for the Northern District of California, filed on July 30, 2026. The docket entries do not state the specific claims. As of the newest entry on October 2, 2026, the case has proceeded through motions to stay and transfer, which were denied on September 28, 2026, and a notice of appearance was filed for the plaintiffs.",
       "why_it_matters": null,
@@ -30722,6 +30818,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-12-30",
+          "title": "Order Transferring Case - - Out of District",
+          "doc_no": "117"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-12-30",
+          "title": "Remark",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
           "date": "2026-12-10",
@@ -33492,8 +33600,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice (Other)",
-      "latest_development_date": "2026-12-22",
+      "latest_development": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74725556/gerencia-360-music-inc-v-suno-inc/",
       "executive_summary": "Gerencia 360 Music, Inc. sued Suno, Inc. in District Court, N.D. California on August 31, 2026. The docket entries indicate a copyright claim, as shown by the September 1, 2026 report on the filing or determination of an action regarding copyright. The case was reassigned to Judge Charles R. Breyer, and the court set an initial case management conference for December 4, 2026. As of the newest entry on September 4, 2026, Suno, Inc. waived service, and its answer is due November 2, 2026.",
       "why_it_matters": "Training data copyright suits decide whether building a model on protected work without a licence is infringement or fair use, which sets the cost of every future model and the licensing market around it.",
@@ -33504,6 +33612,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74725556/gerencia-360-music-inc-v-suno-inc/",
+          "date": "2026-12-30",
+          "title": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74725556/gerencia-360-music-inc-v-suno-inc/",
           "date": "2026-12-22",
@@ -34076,8 +34190,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "MINUTE ORDER (Text Only Entry) issued by Courtroom Deputy for District Judge Dale A. Drozd on 12/22/2026: On 9/30/2026, the parties filed a 101 joint stipulation for leave for plaintiffs to file a fourth amended complaint for the limited purpose of adding Michael Mahshigian as a named plaintiff and ",
-      "latest_development_date": "2026-12-22",
+      "latest_development": "Minute Order AND ~Util - 1 Set/Reset Deadlines and Hearings",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
       "executive_summary": "Suzanne Kisting-Leung and other plaintiffs sued Cigna Corporation and Cigna Health and Life Insurance Company in the U.S. District Court for the Eastern District of California on July 24, 2023. The docket entries do not state the nature of the claims; they show pro hac vice admissions, discovery scheduling, and a stipulation dismissing plaintiff Abdulhussein Abbas. As of the newest entry on September 16, 2026, the court granted an application for attorney Margaret Eve Grabau to appear pro hac vice for the plaintiffs.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -34088,6 +34202,24 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
+          "date": "2026-12-30",
+          "title": "Minute Order AND ~Util - 1 Set/Reset Deadlines and Hearings",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
+          "date": "2026-12-29",
+          "title": "STIPULATION and PROPOSED ORDER AUTHORIZING PLAINTIFFS TO FILE CORRECTED FOURTH AMENDED COMPLAINT AND CORRECTED CLASS CERTIFICATION PAPERS by Abdulhussein Abbas, Amanda Bredlow, Samantha Dababneh, Suzanne Kisting-Leung, Randall Rentsch, Ayesha Smiley, Christina Thornhill. (Attachments: # 1 Exhibit A,",
+          "doc_no": "119"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
+          "date": "2026-12-29",
+          "title": "Amended Complaint",
+          "doc_no": "120"
+        },
         {
           "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
           "date": "2026-12-22",
@@ -35264,8 +35396,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Clerk's Notice Setting Zoom Hearing",
-      "latest_development_date": "2026-10-29",
+      "latest_development": "Request for Waiver of Service",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
       "executive_summary": "Emmanuel Bass sued OpenAI, LLC, Sam Altman, Dario Amodei, Anthropic PBC, Elon Musk, OpenAI GP LLC, OpenAI Startup Fund GP I, L.L.C., and xAI Corp. in the U.S. District Court for the Northern District of California on September 28, 2026. The docket entries do not state the nature of the claims. As of the newest entry on October 9, 2026, Bass filed a consent or declination to proceed before a magistrate judge, and an initial case management conference is set for January 8, 2027.",
       "why_it_matters": "Trade secret suits between AI companies show how much of a model's value sits in people and unpublished methods, and how far a court will go to stop both from walking out the door.",
@@ -35276,6 +35408,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
+          "date": "2026-12-30",
+          "title": "Request for Waiver of Service",
+          "doc_no": "10"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
           "date": "2026-10-29",
@@ -35678,8 +35816,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
       "executive_summary": "USA Today Co., Inc. and numerous other publishing entities sued OpenAI Foundation and related OpenAI entities in the U.S. District Court for the Southern District of New York on October 8, 2026. The docket entries indicate a copyright claim, as shown by a notice regarding a deficient copyright form on October 13, 2026. As of the newest entry on October 16, 2026, the case has been accepted as related to multidistrict litigation 1:25-md-03143-SHS-OTW, and the parties filed a proposed stipulation and order, with waivers of service returned executed and answers due December 14, 2026.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -35690,6 +35828,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "107"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "108"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74935682/usa-today-co-inc-v-openai-foundation/",
           "date": "2026-12-29",
@@ -37035,8 +37185,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order on Motion to Stay",
-      "latest_development_date": "2026-12-18",
+      "latest_development": "Order of Dismissal or Administrative Closure",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
       "executive_summary": "The record shows a case filed October 20, 2026 in the United States District Court for the Northern District of Texas, captioned X.AI LLC et al v. St Clair, in which plaintiffs X Corp., X.AI Holdings LLC and X.AI LLC are on the other side from defendant Ashley St Clair. The docket entries do not state what the claims are, so the nature of the claim is not yet shown in this record. Defendant St Clair filed a motion to dismiss on July 20, 2026, the plaintiffs responded on August 10, and she replied on August 24. On October 20, 2026, Chief District Judge Reed O'Connor denied the motion in an opinion and order; an earlier scheduling order set trial for March 1, 2027, and a later order extended the mediation deadline to November 2, 2026.",
       "why_it_matters": null,
@@ -37049,9 +37199,45 @@
       "timeline": [
         {
           "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-30",
+          "title": "Order of Dismissal or Administrative Closure",
+          "doc_no": "83"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-29",
+          "title": "STIPULATION OF DISMISSAL by X Corp., X.AI Holdings LLC, X.AI LLC. (Shuster, Michael) (Entered: 12/29/2026)",
+          "doc_no": "82"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-18",
+          "title": "Joint MOTION to Stay filed by X Corp., X.AI Holdings LLC, X.AI LLC (Attachments: # 1 Proposed Order) (Shuster, Michael) (Entered: 12/18/2026)",
+          "doc_no": "80"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
           "date": "2026-12-18",
           "title": "Order on Motion to Stay",
           "doc_no": "81"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-14",
+          "title": "REPLY filed by X Corp., X.AI Holdings LLC, X.AI LLC re: 65 MOTION for Partial Summary Judgment (Sullivan, Daniel) (Entered: 12/14/2026)",
+          "doc_no": "79"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-10",
+          "title": "MOTION to Modify the Scheduling Order filed by Ashley St Clair with Brief/Memorandum in Support. (Attachments: # 1 Exhibit(s) A - Defendant's Written Discovery Demands, # 2 Exhibit(s) B - Plaintiffs' Responses and Objections to Defendant's Interrogatories \u0026 RFPs, # 3 Proposed Order) (Goldberg, Carri",
+          "doc_no": "78"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
+          "date": "2026-12-09",
+          "title": "(Document Restricted) Sealed Exhibits in Support of 65 Motion for Partial Summary Judgment filed by X Corp., X.AI Holdings LLC, X.AI LLC (Attachments: # 1 Exhibit(s) B, # 2 Exhibit(s) C, # 3 Exhibit(s) D) (Notice: Any required service of this document is the responsibility of the filer.) (jnp) (Ente",
+          "doc_no": "77"
         },
         {
           "url": "https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/",
@@ -39736,8 +39922,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Certificate of Service",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Extend - Motion",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
       "executive_summary": "Character Technologies, Inc. filed a case in the United States Bankruptcy Court for the District of Delaware on 2026-10-12. The docket entries do not state the claims or the relief sought. The newest entries, dated 2026-10-30, are orders approving motions for admission pro hac vice of Darren Azman, Gregg A. Steinman, and Kristin K. Going, an amended notice of appearance by NAAG Client States, and a notice of filing of a revised exhibit to a proposed bidding procedures order. As of the newest entry, the case remains pending in the bankruptcy court.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -39748,6 +39934,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-30",
+          "title": "Extend - Motion",
+          "doc_no": "419"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
           "date": "2026-12-29",
@@ -44859,8 +45051,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Araceli Martinez-Olguin. Magistrate Judge Alex G. Tse no longer assigned to the case. Counsel are instructed that all future filings shall bear t",
-      "latest_development_date": "2026-12-21",
+      "latest_development": "Stipulation and Proposed Order",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -44871,6 +45063,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "18"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75119140/ortiz-colon-v-anthropic-pbc/",
           "date": "2026-12-21",
@@ -45883,8 +46081,8 @@
       "category": "product liability \u0026 wrongful death",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order on Motion for Pro Hac Vice AND Order on Motion for Pro Hac Vice",
-      "latest_development_date": "2026-12-08",
+      "latest_development": "Order Transferring Case - - Out of District",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -45895,6 +46093,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
+          "date": "2026-12-30",
+          "title": "Order Transferring Case - - Out of District",
+          "doc_no": "17"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
+          "date": "2026-12-30",
+          "title": "Remark",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
           "date": "2026-12-08",
@@ -46449,8 +46659,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Summons Returned Executed",
-      "latest_development_date": "2026-12-11",
+      "latest_development": "Extension of Time to Answer",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75335316/bishop-v-uncharted-labs-inc-dba-udiocom/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -46461,6 +46671,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75335316/bishop-v-uncharted-labs-inc-dba-udiocom/",
+          "date": "2026-12-30",
+          "title": "Extension of Time to Answer",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75335316/bishop-v-uncharted-labs-inc-dba-udiocom/",
+          "date": "2026-12-30",
+          "title": "Extension of Time to File Answer",
+          "doc_no": "5"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75335316/bishop-v-uncharted-labs-inc-dba-udiocom/",
           "date": "2026-12-11",
@@ -46553,8 +46775,8 @@
       "category": "intellectual property",
       "status": "Remanded by the Second Circuit; leave to amend to be granted",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -46565,6 +46787,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "521"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "522"
+        },
         {
           "url": "https://www.courtlistener.com/docket/68290709/raw-story-media-inc-v-openai-inc/",
           "date": "2026-12-29",
@@ -47163,8 +47397,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Christian Robert Komor. (bjw, COURT STAFF) (Filed on 12/16/2026) (Entered: 12/21/2026)",
-      "latest_development_date": "2026-12-16",
+      "latest_development": "Proceed In Forma Pauperis",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47175,6 +47409,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Proceed In Forma Pauperis",
+          "doc_no": "8"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/",
           "date": "2026-12-16",
@@ -47307,8 +47547,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Case Assigned/Reassigned",
-      "latest_development_date": "2026-12-24",
+      "latest_development": "Clerk's Notice AND ~Util - Teleconference Zoom",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75127481/umg-recordings-inc-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47319,6 +47559,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75127481/umg-recordings-inc-v-suno-inc/",
+          "date": "2026-12-30",
+          "title": "Clerk's Notice AND ~Util - Teleconference Zoom",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75127481/umg-recordings-inc-v-suno-inc/",
           "date": "2026-12-24",
@@ -47685,8 +47931,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice to Attorney to Re-File Document - Deficient Docket Entry Error",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Withdraw as Attorney",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47697,6 +47943,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Withdraw as Attorney",
+          "doc_no": "15"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Proposed Order for Withdrawal of Attorney",
+          "doc_no": "16"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
           "date": "2026-12-29",
@@ -47867,8 +48125,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Notice (Other)",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Leave to File Amicus Brief",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -47879,6 +48137,66 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Leave to File Amicus Brief",
+          "doc_no": "43"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "44"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Notice of Appearance",
+          "doc_no": "42"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "41"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Order on Motion to Appear Pro Hac Vice",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Notice of Appearance",
+          "doc_no": "36"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "37"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "38"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "39"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-30",
+          "title": "Appear Pro Hac Vice",
+          "doc_no": "40"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
           "date": "2026-12-29",
@@ -48485,8 +48803,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Summons Issued",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Pro Hac Vice",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48497,6 +48815,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
+          "date": "2026-12-30",
+          "title": "Pro Hac Vice",
+          "doc_no": "9"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
+          "date": "2026-12-30",
+          "title": "Pro Hac Vice",
+          "doc_no": "10"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
           "date": "2026-12-29",
@@ -48553,8 +48883,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Initial Case Management Scheduling Order with ADR Deadlines",
-      "latest_development_date": "2026-12-23",
+      "latest_development": "Order on Motion for Pro Hac Vice",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48565,6 +48895,42 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Order on Motion for Pro Hac Vice",
+          "doc_no": "12"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Order on Motion for Pro Hac Vice",
+          "doc_no": "11"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Case Referred to Magistrate Judge for Discovery",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Pro Hac Vice",
+          "doc_no": "8"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Pro Hac Vice",
+          "doc_no": "7"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Order Relating Case AND ~Util - Terminate Motions",
+          "doc_no": "6"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
           "date": "2026-12-23",
@@ -48712,7 +49078,152 @@
       "related_slugs": [],
       "display_order": 3125,
       "verified_date": "2026-12-25"
+    },
+    {
+      "slug": "boswell-v-anthropic-pbc",
+      "case_name": "Boswell v. Anthropic, PBC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-17205",
+      "judge": null,
+      "filed_date": "2026-12-30",
+      "plaintiffs": "Boswell",
+      "defendants": "Anthropic, PBC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3135,
+      "verified_date": "2026-12-30"
+    },
+    {
+      "slug": "komor-v-openai-opco",
+      "case_name": "Komor v. OpenAI OpCo, LLC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-16693",
+      "judge": null,
+      "filed_date": "2026-12-21",
+      "plaintiffs": "Komor",
+      "defendants": "OpenAI OpCo, LLC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75571470/komor-v-openai-opco-llc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3145,
+      "verified_date": "2026-12-30"
+    },
+    {
+      "slug": "tolliver-v-openai-foundation",
+      "case_name": "Tolliver v. Openai Foundation",
+      "court": "District Court, D. Nevada",
+      "docket": "3:26-cv-01000",
+      "judge": null,
+      "filed_date": "2026-12-18",
+      "plaintiffs": "Tolliver",
+      "defendants": "Openai Foundation",
+      "category": "product liability \u0026 wrongful death",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75548202/tolliver-v-openai-foundation/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3155,
+      "verified_date": "2026-12-30"
+    },
+    {
+      "slug": "hernandez-v-openai",
+      "case_name": "Hernandez v. OpenAI",
+      "court": "District Court, D. Utah",
+      "docket": "2:26-cv-01224",
+      "judge": null,
+      "filed_date": "2026-12-09",
+      "plaintiffs": "Hernandez",
+      "defendants": "OpenAI",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75482973/hernandez-v-openai/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3165,
+      "verified_date": "2026-12-30"
+    },
+    {
+      "slug": "komor-v-openai-opco-2",
+      "case_name": "Komor v. OpenAI OpCo, LLC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-15292",
+      "judge": null,
+      "filed_date": "2026-12-03",
+      "plaintiffs": "Komor",
+      "defendants": "OpenAI OpCo, LLC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75460300/komor-v-openai-opco-llc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3175,
+      "verified_date": "2026-12-30"
     }
   ],
-  "generated": "2026-12-30T00:35:22Z"
+  "generated": "2026-12-31T04:00:31Z"
 }
