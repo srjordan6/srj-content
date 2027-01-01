@@ -12,7 +12,7 @@
       "category": "intellectual property",
       "status": "Discovery; summary judgment briefing closed April 2, 2026; consolidated into MDL 1:25-md-03143",
       "status_badge": "Active Litigation",
-      "latest_development": "Withdraw as Attorney",
+      "latest_development": "Reply Memorandum of Law in Support of Motion",
       "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
       "executive_summary": "The Times alleges OpenAI and Microsoft copied millions of its articles without license to train GPT models, and that ChatGPT can reproduce Times content nearly verbatim. Judge Stein largely denied the motion to dismiss on April 4, 2025, holding fair use could not be resolved on the pleadings.",
@@ -32,6 +32,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+          "date": "2026-12-30",
+          "title": "Reply Memorandum of Law in Support of Motion",
+          "doc_no": "1972"
+        },
         {
           "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
           "date": "2026-12-30",
@@ -5236,8 +5242,8 @@
       "category": "intellectual property",
       "status": "Active; heading toward the first U.S. AI copyright jury trial",
       "status_badge": "Active Litigation",
-      "latest_development": "Miscellaneous Relief",
-      "latest_development_date": "2026-12-24",
+      "latest_development": "Order on Stipulation",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
       "executive_summary": "Visual artists allege Stable Diffusion and downstream tools were trained on billions of scraped images including their works, and can generate outputs in their styles. Induced and direct infringement theories survived dismissal.",
       "why_it_matters": "The artist class action. If it reaches a jury verdict, the outcome could become an early reference point for image-model liability and for style-mimicry claims.",
@@ -5255,6 +5261,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+          "date": "2026-12-31",
+          "title": "Order on Stipulation",
+          "doc_no": ""
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+          "date": "2026-12-31",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "812"
+        },
         {
           "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
           "date": "2026-12-24",
@@ -8152,6 +8170,42 @@
       "verified_date": "2026-07-30"
     },
     {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
+    },
+    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -8602,42 +8656,6 @@
       ],
       "display_order": 100,
       "verified_date": "2026-07-30"
-    },
-    {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
     },
     {
       "slug": "umg-v-uncharted-labs-udio",
@@ -14717,8 +14735,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Dismiss",
-      "latest_development_date": "2026-12-15",
+      "latest_development": "Stipulation and Proposed Order",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
       "executive_summary": "Karl Kahn filed a putative class action against Anthropic PBC in the Northern District of California on June 14, 2026, on behalf of Claude subscribers. He alleges that Anthropic sold its Max 5x and Max 20x plans on the promise of five or twenty times the usage of the Pro plan and then delivered far less, citing his own experience since January 2026 and Anthropic's July 2025 emails announcing weekly limits. The claims are under California's Consumers Legal Remedies Act, False Advertising Law and Unfair Competition Law, plus breach of contract and negligent misrepresentation. Anthropic moved to dismiss the amended complaint, and the court entered an order on that motion on October 30, 2026.",
       "why_it_matters": "This is one of several putative class actions that Anthropic's S-1 says accuse it of selling Claude subscriptions through false or misleading advertising. They test whether an AI provider can sell plans on headline usage multiples while keeping discretion to change the underlying limits, a question every subscription AI product faces.",
@@ -14729,6 +14747,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
+          "date": "2026-12-31",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "56"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73482575/kahn-v-anthropic-pbc/",
           "date": "2026-12-15",
@@ -30542,8 +30566,8 @@
       "category": "contract \u0026 business disputes",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Compel",
-      "latest_development_date": "2026-12-23",
+      "latest_development": "Extension of Time to File Response/Reply",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
       "executive_summary": "The caption names x.AI LLC as plaintiff and Darana Hybrid, Inc as defendant in the District Court for the Western District of Tennessee, filed on August 4, 2026. Docket entries also identify Darryl Cuttell and Cuttell Motorsports LLC as defendants, and a motion to consolidate was filed by CTC Property LLC, MZX Tech LLC, and x.AI LLC. The entries do not state the claims, but the newest entry, dated August 27, 2026, is a motion to dismiss for failure to state a claim by all defendants. As of that newest entry, the case remains pending on that motion to dismiss, with earlier pro hac vice admissions and a response opposing consolidation also on the docket.",
       "why_it_matters": null,
@@ -30554,6 +30578,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
+          "date": "2026-12-31",
+          "title": "Extension of Time to File Response/Reply",
+          "doc_no": "69"
+        },
         {
           "url": "https://www.courtlistener.com/docket/73720190/xai-llc-v-darana-hybrid-inc/",
           "date": "2026-12-23",
@@ -30806,8 +30836,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order Transferring Case - - Out of District",
-      "latest_development_date": "2026-12-30",
+      "latest_development": "Remark",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
       "executive_summary": "Jane Doe, New Jersey Doe, Ohio Doe, and South Carolina Roe sued X.AI Corp. and related entities in the United States District Court for the Northern District of California, filed on July 30, 2026. The docket entries do not state the specific claims. As of the newest entry on October 2, 2026, the case has proceeded through motions to stay and transfer, which were denied on September 28, 2026, and a notice of appearance was filed for the plaintiffs.",
       "why_it_matters": null,
@@ -30818,6 +30848,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
+          "date": "2026-12-31",
+          "title": "Remark",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/72185111/doe-v-xai-corp/",
           "date": "2026-12-30",
@@ -34190,7 +34226,7 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Minute Order AND ~Util - 1 Set/Reset Deadlines and Hearings",
+      "latest_development": "MINUTE ORDER issued by Releif Courtroom Deputy for District Judge Dale A. Drozd on 12/30/2026: On 12/29/2026, the parties filed a 119 joint stipulation for leave for plaintiffs to file a corrected fourth amended complaint and corrected class certification papers. Pursuant to that stipulation and goo",
       "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
       "executive_summary": "Suzanne Kisting-Leung and other plaintiffs sued Cigna Corporation and Cigna Health and Life Insurance Company in the U.S. District Court for the Eastern District of California on July 24, 2023. The docket entries do not state the nature of the claims; they show pro hac vice admissions, discovery scheduling, and a stipulation dismissing plaintiff Abdulhussein Abbas. As of the newest entry on September 16, 2026, the court granted an application for attorney Margaret Eve Grabau to appear pro hac vice for the plaintiffs.",
@@ -34202,6 +34238,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
+          "date": "2026-12-30",
+          "title": "MINUTE ORDER issued by Releif Courtroom Deputy for District Judge Dale A. Drozd on 12/30/2026: On 12/29/2026, the parties filed a 119 joint stipulation for leave for plaintiffs to file a corrected fourth amended complaint and corrected class certification papers. Pursuant to that stipulation and goo",
+          "doc_no": "121"
+        },
         {
           "url": "https://www.courtlistener.com/docket/67631023/kisting-leung-v-cigna-corp/",
           "date": "2026-12-30",
@@ -35396,8 +35438,8 @@
       "category": "trade secrets",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Request for Waiver of Service",
-      "latest_development_date": "2026-12-30",
+      "latest_development": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
       "executive_summary": "Emmanuel Bass sued OpenAI, LLC, Sam Altman, Dario Amodei, Anthropic PBC, Elon Musk, OpenAI GP LLC, OpenAI Startup Fund GP I, L.L.C., and xAI Corp. in the U.S. District Court for the Northern District of California on September 28, 2026. The docket entries do not state the nature of the claims. As of the newest entry on October 9, 2026, Bass filed a consent or declination to proceed before a magistrate judge, and an initial case management conference is set for January 8, 2027.",
       "why_it_matters": "Trade secret suits between AI companies show how much of a model's value sits in people and unpublished methods, and how far a court will go to stop both from walking out the door.",
@@ -35408,6 +35450,30 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
+          "date": "2026-12-31",
+          "title": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+          "doc_no": "14"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
+          "date": "2026-12-31",
+          "title": "Stipulation and Proposed Order",
+          "doc_no": "13"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
+          "date": "2026-12-30",
+          "title": "Certificate of Interested Entities, Corporate Disclosure Statement, or Rule 7.1 Disclosures",
+          "doc_no": "12"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
+          "date": "2026-12-30",
+          "title": "Notice of Appearance/Substitution/Change/Withdrawal of Attorney",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/",
           "date": "2026-12-30",
@@ -35538,8 +35604,8 @@
       "category": "intellectual property",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Stipulation without Proposed Order",
-      "latest_development_date": "2026-12-20",
+      "latest_development": "Joint Case Management Statement",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
       "executive_summary": "TradeSun, Inc. sued OpenAI OpCo, LLC in the District Court, N.D. California, filed 2026-10-05. The docket entries do not yet show what the claims are. The newest entry is a 2026-10-20 order on a motion for pro hac vice, following a pro hac vice entry on 2026-10-19. The case was assigned to Judge Trina L Thompson on 2026-10-06.",
       "why_it_matters": "Intellectual property suits over AI decide who owns what a model learned from and what it produces, whether copyrighted training data, patented methods or a protected name, which sets the licensing cost of every future model.",
@@ -35550,6 +35616,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
+          "date": "2026-12-31",
+          "title": "Joint Case Management Statement",
+          "doc_no": "22"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/",
           "date": "2026-12-20",
@@ -39922,8 +39994,8 @@
       "category": "consumer protection",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Extend - Motion",
-      "latest_development_date": "2026-12-30",
+      "latest_development": "Reject Lease or Executory Contract - Motion",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
       "executive_summary": "Character Technologies, Inc. filed a case in the United States Bankruptcy Court for the District of Delaware on 2026-10-12. The docket entries do not state the claims or the relief sought. The newest entries, dated 2026-10-30, are orders approving motions for admission pro hac vice of Darren Azman, Gregg A. Steinman, and Kristin K. Going, an amended notice of appearance by NAAG Client States, and a notice of filing of a revised exhibit to a proposed bidding procedures order. As of the newest entry, the case remains pending in the bankruptcy court.",
       "why_it_matters": "Consumer protection suits apply existing deception law to AI products, which lets a state attorney general act without waiting for an AI statute.",
@@ -39934,6 +40006,36 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-31",
+          "title": "Reject Lease or Executory Contract - Motion",
+          "doc_no": "424"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-31",
+          "title": "Affidavit/Declaration of Service",
+          "doc_no": "422"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-31",
+          "title": "Exhibit",
+          "doc_no": "423"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-31",
+          "title": "Compensation - Application (Attorney)",
+          "doc_no": "420"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+          "date": "2026-12-31",
+          "title": "Exhibit",
+          "doc_no": "421"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
           "date": "2026-12-30",
@@ -42502,8 +42604,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Reply to Opposition/Response",
-      "latest_development_date": "2026-12-24",
+      "latest_development": "Certificate of Interested Entities, Corporate Disclosure Statement, or Rule 7.1 Disclosures",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -42514,6 +42616,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
+          "date": "2026-12-31",
+          "title": "Certificate of Interested Entities, Corporate Disclosure Statement, or Rule 7.1 Disclosures",
+          "doc_no": "42"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75045088/wallace-v-scale-ai-inc/",
           "date": "2026-12-24",
@@ -43135,8 +43243,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
-      "latest_development_date": "2026-12-29",
+      "latest_development": "Administrative Motion per Civil Local Rule 7-11",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -43147,6 +43255,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
+          "date": "2026-12-31",
+          "title": "Administrative Motion per Civil Local Rule 7-11",
+          "doc_no": "25"
+        },
         {
           "url": "https://www.courtlistener.com/docket/74990401/alzuabidi-v-openai-opco-llc/",
           "date": "2026-12-29",
@@ -46081,8 +46195,8 @@
       "category": "product liability \u0026 wrongful death",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Order Transferring Case - - Out of District",
-      "latest_development_date": "2026-12-30",
+      "latest_development": "Remark",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -46093,6 +46207,12 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
+          "date": "2026-12-31",
+          "title": "Remark",
+          "doc_no": ""
+        },
         {
           "url": "https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/",
           "date": "2026-12-30",
@@ -48125,8 +48245,8 @@
       "category": "unclassified",
       "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": "Leave to File Amicus Brief",
-      "latest_development_date": "2026-12-30",
+      "latest_development": "Extension of Time to File Response/Reply",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -48137,6 +48257,18 @@
       "defendant_counsel": null,
       "claims": [],
       "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-31",
+          "title": "Extension of Time to File Response/Reply",
+          "doc_no": "46"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
+          "date": "2026-12-31",
+          "title": "Notice of Appearance",
+          "doc_no": "45"
+        },
         {
           "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/",
           "date": "2026-12-30",
@@ -49089,10 +49221,10 @@
       "plaintiffs": "Boswell",
       "defendants": "Anthropic, PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Proposed Summons. (Cutter, Margot) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -49102,7 +49234,20 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Proposed Summons. (Cutter, Margot) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "2"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "COMPLAINT against All Defendants ( Filing fee $ 411, receipt number ACANDC-22943360.). Filed by Ryan Boswell, James Downey. (Cutter, Margot) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3135,
@@ -49147,10 +49292,10 @@
       "plaintiffs": "Tolliver",
       "defendants": "Openai Foundation",
       "category": "product liability \u0026 wrongful death",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "STATEMENT REGARDING REMOVAL by Defendants OPENAI FOUNDATION (f/k/a OPENAI, INC.), OPENAI GLOBAL, LLC, OPENAI GROUP PBC, OPENAI HOLDINGS, LLC, OPENAI OPCO, LLC, OPENAI, L.L.C. (a/k/a OPENAI, LLC). (Attachments: # 1 Exhibit A - All process, pleadings, and orders in Tolliver, et al. v. OpenAI Foundatio",
+      "latest_development_date": "2026-12-18",
       "courtlistener_url": "https://www.courtlistener.com/docket/75548202/tolliver-v-openai-foundation/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -49160,7 +49305,20 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75548202/tolliver-v-openai-foundation/",
+          "date": "2026-12-18",
+          "title": "STATEMENT REGARDING REMOVAL by Defendants OPENAI FOUNDATION (f/k/a OPENAI, INC.), OPENAI GLOBAL, LLC, OPENAI GROUP PBC, OPENAI HOLDINGS, LLC, OPENAI OPCO, LLC, OPENAI, L.L.C. (a/k/a OPENAI, LLC). (Attachments: # 1 Exhibit A - All process, pleadings, and orders in Tolliver, et al. v. OpenAI Foundatio",
+          "doc_no": "1"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75548202/tolliver-v-openai-foundation/",
+          "date": "2026-12-18",
+          "title": "CERTIFICATE of Interested Parties by OPENAI FOUNDATION (f/k/a OPENAI, INC.), OPENAI GLOBAL, LLC, OPENAI GROUP PBC, OPENAI HOLDINGS, LLC, OPENAI OPCO, LLC, OPENAI, L.L.C. (a/k/a OPENAI, LLC) that identifies all parties that have an interest in the outcome of this case. Other Affiliate OpenAI Foundati",
+          "doc_no": "2"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3155,
@@ -49205,11 +49363,47 @@
       "plaintiffs": "Komor",
       "defendants": "OpenAI OpCo, LLC",
       "category": "unclassified",
+      "status": "Filed; docket monitoring active",
+      "status_badge": "Active Litigation",
+      "latest_development": "COMPLAINT against OpenAI OpCo, LLC. Filed by Christian Robert Komor. Consent/Declination due by 12/17/2026. (Attachments: # 1 Civil Cover Sheet, # 2 Envelope)(kxo, COURT STAFF) (Filed on 12/3/2026) (Entered: 12/08/2026)",
+      "latest_development_date": "2026-12-03",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75460300/komor-v-openai-opco-llc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75460300/komor-v-openai-opco-llc/",
+          "date": "2026-12-03",
+          "title": "COMPLAINT against OpenAI OpCo, LLC. Filed by Christian Robert Komor. Consent/Declination due by 12/17/2026. (Attachments: # 1 Civil Cover Sheet, # 2 Envelope)(kxo, COURT STAFF) (Filed on 12/3/2026) (Entered: 12/08/2026)",
+          "doc_no": "1"
+        }
+      ],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3175,
+      "verified_date": "2026-12-30"
+    },
+    {
+      "slug": "munaim-v-anthropic-pbc",
+      "case_name": "Munaim v. Anthropic, PBC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-17277",
+      "judge": null,
+      "filed_date": "2026-12-31",
+      "plaintiffs": "Munaim",
+      "defendants": "Anthropic, PBC",
+      "category": "unclassified",
       "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
       "status_badge": "Active Litigation",
       "latest_development": null,
       "latest_development_date": null,
-      "courtlistener_url": "https://www.courtlistener.com/docket/75460300/komor-v-openai-opco-llc/",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75596242/munaim-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
       "target_models": [],
@@ -49221,9 +49415,96 @@
       "timeline": [],
       "tags": [],
       "related_slugs": [],
-      "display_order": 3175,
-      "verified_date": "2026-12-30"
+      "display_order": 3185,
+      "verified_date": "2026-12-31"
+    },
+    {
+      "slug": "andrin-v-anthropic-pbc",
+      "case_name": "Andrin v. Anthropic PBC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-17204",
+      "judge": null,
+      "filed_date": "2026-12-30",
+      "plaintiffs": "Andrin",
+      "defendants": "Anthropic PBC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3195,
+      "verified_date": "2026-12-31"
+    },
+    {
+      "slug": "pokala-v-anthropic-pbc",
+      "case_name": "Pokala v. Anthropic, PBC",
+      "court": "District Court, N.D. California",
+      "docket": "3:26-cv-17187",
+      "judge": null,
+      "filed_date": "2026-12-30",
+      "plaintiffs": "Pokala",
+      "defendants": "Anthropic, PBC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3205,
+      "verified_date": "2026-12-31"
+    },
+    {
+      "slug": "doe-i-v-x-ai-3",
+      "case_name": "Doe I et al v. X.AI Corp. et al",
+      "court": "United States District Court Northern District of California",
+      "docket": "",
+      "judge": null,
+      "filed_date": "2026-12-14",
+      "plaintiffs": "Doe I et al",
+      "defendants": "X.AI Corp. et al",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://api.govinfo.gov/packages/USCOURTS-cand-5_26-cv-08567/granules/USCOURTS-cand-5_26-cv-08567-0/summary",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3215,
+      "verified_date": "2026-12-31"
     }
   ],
-  "generated": "2026-12-31T04:00:31Z"
+  "generated": "2027-01-01T04:00:48Z"
 }
