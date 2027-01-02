@@ -8170,42 +8170,6 @@
       "verified_date": "2026-07-30"
     },
     {
-      "slug": "irreplaceable-education-fund-v-anthropic",
-      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
-      "court": "Superior Court of California, County of San Francisco (state court)",
-      "docket": null,
-      "judge": null,
-      "filed_date": "2026-11-12",
-      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
-      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
-      "category": "consumer protection",
-      "status": "Filed 12 November 2026; case number not yet read on the court's site",
-      "status_badge": "Active Litigation",
-      "latest_development": "Complaint filed in San Francisco Superior Court",
-      "latest_development_date": "2026-11-12",
-      "courtlistener_url": null,
-      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
-      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
-      "target_models": [],
-      "disputed_datasets": [],
-      "materials_at_issue": null,
-      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
-      "defendant_counsel": null,
-      "claims": [],
-      "timeline": [],
-      "tags": [
-        "frontier-ai",
-        "ai-safety",
-        "unfair-competition",
-        "injunction"
-      ],
-      "related_slugs": [
-        "office-of-v-openai-global"
-      ],
-      "display_order": 100,
-      "verified_date": "2026-11-13"
-    },
-    {
       "slug": "labels-v-suno",
       "case_name": "UMG Recordings, Sony Music et al. v. Suno, Inc.",
       "court": "U.S. District Court, D. Massachusetts",
@@ -8656,6 +8620,42 @@
       ],
       "display_order": 100,
       "verified_date": "2026-07-30"
+    },
+    {
+      "slug": "irreplaceable-education-fund-v-anthropic",
+      "case_name": "Irreplaceable Education Fund v. Anthropic PBC",
+      "court": "Superior Court of California, County of San Francisco (state court)",
+      "docket": null,
+      "judge": null,
+      "filed_date": "2026-11-12",
+      "plaintiffs": "Irreplaceable Education Fund; Public Citizen, Inc.; Heat Initiative, Inc.; Future Tech Insights Inc. d/b/a The Alliance for Secure AI",
+      "defendants": "Anthropic PBC; Google LLC; Meta Platforms, Inc.; OpenAI Group PBC; OpenAI Foundation; SpaceX Super Intelligence LLC; SpaceX Super Intelligence Corp.",
+      "category": "consumer protection",
+      "status": "Filed 12 November 2026; case number not yet read on the court's site",
+      "status_badge": "Active Litigation",
+      "latest_development": "Complaint filed in San Francisco Superior Court",
+      "latest_development_date": "2026-11-12",
+      "courtlistener_url": null,
+      "executive_summary": "Four nonprofits sued Anthropic, Google, Meta, OpenAI and SpaceX Super Intelligence in San Francisco Superior Court on 12 November 2026 under California's Unfair Competition Law, asking the court to freeze development of their most advanced AI models.",
+      "why_it_matters": "It is the first suit to ask a court to halt frontier model development outright, and it rests on an existing state consumer protection statute rather than any AI-specific law.",
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": "Matthew J. Platkin (Platkin LLP); Tyler Whitmer (Legal Advocates for Safe Science and Technology); Jason Harrow (Gerstein Harrow LLP)",
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [
+        "frontier-ai",
+        "ai-safety",
+        "unfair-competition",
+        "injunction"
+      ],
+      "related_slugs": [
+        "office-of-v-openai-global"
+      ],
+      "display_order": 100,
+      "verified_date": "2026-11-13"
     },
     {
       "slug": "umg-v-uncharted-labs-udio",
@@ -49399,10 +49399,10 @@
       "plaintiffs": "Munaim",
       "defendants": "Anthropic, PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Proposed Summons. (Cardoso, Kristen) (Filed on 12/31/2026) (Entered: 12/31/2026)",
+      "latest_development_date": "2026-12-31",
       "courtlistener_url": "https://www.courtlistener.com/docket/75596242/munaim-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -49412,7 +49412,20 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75596242/munaim-v-anthropic-pbc/",
+          "date": "2026-12-31",
+          "title": "Proposed Summons. (Cardoso, Kristen) (Filed on 12/31/2026) (Entered: 12/31/2026)",
+          "doc_no": "2"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75596242/munaim-v-anthropic-pbc/",
+          "date": "2026-12-31",
+          "title": "COMPLAINT for Class Action against Anthropic, PBC ( Filing fee $ 411, receipt number ACANDC-22948944.). Filed by Murtaza Munaim. (Attachments: # 1 Declaration, # 2 Civil Cover Sheet)(Cardoso, Kristen) (Filed on 12/31/2026) (Entered: 12/31/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3185,
@@ -49428,10 +49441,10 @@
       "plaintiffs": "Andrin",
       "defendants": "Anthropic PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "NOTICE OF REMOVAL from San Francisco County Superior Court. Their case number is CGC-26-644284. (Filing fee $411 receipt number ACANDC-22943334). Filed by Anthropic PBC. (Attachments: # 1 Exhibit A)(Kapoor, Roshni) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -49441,7 +49454,26 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "NOTICE OF REMOVAL from San Francisco County Superior Court. Their case number is CGC-26-644284. (Filing fee $411 receipt number ACANDC-22943334). Filed by Anthropic PBC. (Attachments: # 1 Exhibit A)(Kapoor, Roshni) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "1"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "CERTIFICATE OF SERVICE by Anthropic PBC (Kapoor, Roshni) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "3"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Certificate of Interested Entities by Anthropic PBC identifying Other Affiliate Amazon.com, Inc., Other Affiliate Alphabet, Inc., Other Affiliate Google, LLC for Anthropic PBC. (Kapoor, Roshni) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "2"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3195,
@@ -49457,10 +49489,10 @@
       "plaintiffs": "Pokala",
       "defendants": "Anthropic, PBC",
       "category": "unclassified",
-      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status": "Filed; docket monitoring active",
       "status_badge": "Active Litigation",
-      "latest_development": null,
-      "latest_development_date": null,
+      "latest_development": "Certificate of Interested Entities by Reza Banikazemi, Vishwa Pokala (Sandoval, Victor) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+      "latest_development_date": "2026-12-30",
       "courtlistener_url": "https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/",
       "executive_summary": null,
       "why_it_matters": null,
@@ -49470,7 +49502,26 @@
       "plaintiff_counsel": null,
       "defendant_counsel": null,
       "claims": [],
-      "timeline": [],
+      "timeline": [
+        {
+          "url": "https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Certificate of Interested Entities by Reza Banikazemi, Vishwa Pokala (Sandoval, Victor) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "3"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "Proposed Summons. (Sandoval, Victor) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "2"
+        },
+        {
+          "url": "https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/",
+          "date": "2026-12-30",
+          "title": "COMPLAINT against Anthropic, PBC ( Filing fee $ 411, receipt number ACANDC-22942211.). Filed by Vishwa Pokala, Reza Banikazemi. (Sandoval, Victor) (Filed on 12/30/2026) (Entered: 12/30/2026)",
+          "doc_no": "1"
+        }
+      ],
       "tags": [],
       "related_slugs": [],
       "display_order": 3205,
@@ -49504,7 +49555,36 @@
       "related_slugs": [],
       "display_order": 3215,
       "verified_date": "2026-12-31"
+    },
+    {
+      "slug": "ramirez-v-anthropic-pbc",
+      "case_name": "Ramirez v. Anthropic, PBC",
+      "court": "District Court, N.D. California",
+      "docket": "3:27-cv-00002",
+      "judge": null,
+      "filed_date": "2027-01-01",
+      "plaintiffs": "Ramirez",
+      "defendants": "Anthropic, PBC",
+      "category": "unclassified",
+      "status": "Filed; docket monitoring active, no development recorded yet by this tracker",
+      "status_badge": "Active Litigation",
+      "latest_development": null,
+      "latest_development_date": null,
+      "courtlistener_url": "https://www.courtlistener.com/docket/75597629/ramirez-v-anthropic-pbc/",
+      "executive_summary": null,
+      "why_it_matters": null,
+      "target_models": [],
+      "disputed_datasets": [],
+      "materials_at_issue": null,
+      "plaintiff_counsel": null,
+      "defendant_counsel": null,
+      "claims": [],
+      "timeline": [],
+      "tags": [],
+      "related_slugs": [],
+      "display_order": 3225,
+      "verified_date": "2027-01-01"
     }
   ],
-  "generated": "2027-01-01T04:00:48Z"
+  "generated": "2027-01-02T03:53:14Z"
 }
